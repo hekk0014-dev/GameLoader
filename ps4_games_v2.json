@@ -1,4 +1,5 @@
-{    
+[
+	{
 	"name": "Back 4 Blood",
 	"title_id": "CUSA-14253",
 	"region": "EUR",
@@ -7,19 +8,19 @@
 	"min_fw": "9.00 + HEN: v10 2.1.3b",
 	"pw": "hako",
 	"cover_url": "https://i.imgur.com/xGtUwIJ.jpeg",
-	"url":{
+	"url":[
 		"https://transfer.it/t/jPcrbdkhRJzB",
 		"https://transfer.it/t/TiD5LM1F2DJT",
 		"https://transfer.it/t/YWRHbVljHDhK",
 		"https://transfer.it/t/o2du3EtRyR7B",
-		"https://transfer.it/t/hMm46VszUDhI",
-		}
-	"dlc":{
+		"https://transfer.it/t/hMm46VszUDhI"
+		],
+	"dlc":[
 		"https://transfer.it/t/n5m6eFkhEJZZ",
-		}
-      "dlc_content": "Back 4 Blood - Expansion 1: Tunnels of Terror, Back 4 Blood - Expansion 2: Children of the Worm, Back 4 Blood - Expansion 3: River of Blood, Back 4 Blood - Fort Hope Elite Weapon Skins, Ultimate Edition DLC Content",    
+		],
+      "dlc_content": "Back 4 Blood - Expansion 1: Tunnels of Terror, Back 4 Blood - Expansion 2: Children of the Worm, Back 4 Blood - Expansion 3: River of Blood, Back 4 Blood - Fort Hope Elite Weapon Skins, Ultimate Edition DLC Content"
 },
-{    
+	{    
 	"name": "Metro Exodus - Gold Edition",
 	"title_id": "CUSA-11407",
 	"region": "EUR",
@@ -28,7 +29,7 @@
 	"min_fw": "9.00 + HEN: v10 2.1.3b",
 	"pw": "hako",
 	"cover_url": "https://i.imgur.com/CPvlm9Z.jpeg",
-	"url":{
+	"url":[
 		"http://www.mediafire.com/file/k0jx2ycc5q4n57r/hako-duplex-metro.exodus.ps4.part01.rar",
 		"http://www.mediafire.com/file/qb8dz923jbb2tuk/hako-duplex-metro.exodus.ps4.part02.rar",
 		"http://www.mediafire.com/file/9efu34anb34tdpv/hako-duplex-metro.exodus.ps4.part03.rar",
@@ -37,20 +38,20 @@
 		"http://www.mediafire.com/file/rr2cu87o9wod4wi/hako-duplex-metro.exodus.ps4.part06.rar",
 		"http://www.mediafire.com/file/hztvq4i1dresea9/hako-duplex-metro.exodus.ps4.part07.rar",
 		"http://www.mediafire.com/file/ifo69alkoy2f3f0/hako-duplex-metro.exodus.ps4.part08.rar",
-		"http://www.mediafire.com/file/c6rk3icsfyghh47/hako-duplex-metro.exodus.ps4.part09.rar",
-		}
-	"dlc":{
+		"http://www.mediafire.com/file/c6rk3icsfyghh47/hako-duplex-metro.exodus.ps4.part09.rar"
+		],
+	"dlc":[
 		"https://www.mediafire.com/file/equq8gu88syy4xo/hako-duplex-metro.exodus.sams.story.dlc.ps4.part1.rar",
 		"https://www.mediafire.com/file/6qunxcndmen4lhi/hako-duplex-metro.exodus.sams.story.dlc.ps4.part2.rar",
 		"https://www.mediafire.com/file/2erkicwrvut87yi/hako-duplex-metro.exodus.sams.story.dlc.ps4.part3.rar",
-		"https://www.mediafire.com/file/u6t1u732uj6lx9b/hako-duplex-metro.exodus.sams.story.dlc.ps4.part4.rar",
-		}
+		"https://www.mediafire.com/file/u6t1u732uj6lx9b/hako-duplex-metro.exodus.sams.story.dlc.ps4.part4.rar"
+		],
 	"dlc_content": "Metro Exodus Sams Story",
-	"dlc2":{
-		"https://www.mediafire.com/file/xbc62ya72ho9lfy/hako-duplex-metro.exodus.the.two.colonels.dlc.ps4.rar",
-		}
+	"dlc2":[
+		"https://www.mediafire.com/file/xbc62ya72ho9lfy/hako-duplex-metro.exodus.the.two.colonels.dlc.ps4.rar"
+		],
 	"dlc_content2": "Metro Exodus The Two Colonels",
-	"update":{
+	"update":[
 		"https://www.mediafire.com/file/5jfvyjgqrz5xzph/hako-duplex-metro.exodus.update.v1.08.ps4.part01.rar",
 		"https://www.mediafire.com/file/omvd91ctkviiixp/hako-duplex-metro.exodus.update.v1.08.ps4.part02.rar",
 		"https://www.mediafire.com/file/108upoucm1cs7dy/hako-duplex-metro.exodus.update.v1.08.ps4.part03.rar",
@@ -60,10 +61,10 @@
 		"https://www.mediafire.com/file/z9uzk9hn34g6r7k/hako-duplex-metro.exodus.update.v1.08.ps4.part07.rar",
 		"https://www.mediafire.com/file/y0isqf0oc9uqz9b/hako-duplex-metro.exodus.update.v1.08.ps4.part08.rar",
 		"https://www.mediafire.com/file/mkyyxjnjwukuopr/hako-duplex-metro.exodus.update.v1.08.ps4.part09.rar",
-		"https://www.mediafire.com/file/ngpary6lithrlgh/hako-duplex-metro.exodus.update.v1.08.ps4.part10.rar",
-		}
+		"https://www.mediafire.com/file/ngpary6lithrlgh/hako-duplex-metro.exodus.update.v1.08.ps4.part10.rar"
+		],
 },
-{
+	{
 	"name": "River City Girls 2",
 	"title_id": "CUSA33173",
 	"region": "EUR",
@@ -72,14 +73,15 @@
 	"min_fw": "9.00 + HEN: v10 2.1.3b",
 	"pw": "",
 	"cover_url": "https://www.superpsx.com/wp-content/uploads/2024/09/River-City-Girls-2-PS4-PKG.webp",
-	"url":{
-		"https://vik1ngf1le.online/f/Gf9XVOrztD",
-		}
-	"dlc":{
-		"https://vik1ngf1le.online/f/d0Sw6I2Vyn",
-		}
+	"url":[
+		"https://vik1ngf1le.online/f/Gf9XVOrztD"
+		],
+	"dlc":[
+		"https://vik1ngf1le.online/f/d0Sw6I2Vyn"
+		],
 	"dlc_content": "Double Dragon", 
-	"update":{
-		"https://vik1ngf1le.online/f/8BDFil9sl1",
-		}
+	"update":[
+		"https://vik1ngf1le.online/f/8BDFil9sl1"
+		],
 }
+]
