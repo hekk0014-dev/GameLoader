@@ -79,9 +79,93 @@
 	"dlc":[
 		"https://vik1ngf1le.online/f/d0Sw6I2Vyn"
 		],
-	"dlc_content": "Double Dragon", 
+	"dlc_content": "DLC", 
 	"update":[
 		"https://vik1ngf1le.online/f/8BDFil9sl1"
+		],
+},
+	{
+	"name": "Syphon Filter",
+	"title_id": "CUSA31967",
+	"region": "USA",
+	"version": "01.03",
+ 	"size": "485 MB",
+	"min_fw": "9.00 + HEN: v10 2.1.3b",
+	"pw": "",
+	"cover_url": "https://www.superpsx.com/wp-content/uploads/2024/09/Syphon-Filter-PS4-PKG.webp",
+	"url":[
+		"https://vikingfile.com/f/tAXTp3Q0gp"
+		],
+	"update":[
+		"https://vikingfile.com/f/2hfM5b8kph"
+		],
+},
+	{
+	"name": "The Mortuary Assistant",
+	"title_id": "CUSA43772",
+	"region": "EUR",
+	"version": "01.08",
+ 	"size": "1.64 GB",
+	"min_fw": "9.00 + HEN: v10 2.1.3b",
+	"pw": "",
+	"cover_url": "https://www.superpsx.com/wp-content/uploads/2026/09/THE-MORTUARY-ASSISTANT-PS4-PKG-1.jpg",
+	"url":[
+		"https://vikingfile.com/f/Vo5n6sc5L3"
+		],
+	"update":[
+		"https://vikingfile.com/f/s3ds0uE5v1"
+		],
+},
+{
+	"name": "Blasphemous",
+	"title_id": "CUSA16275",
+	"region": "USA",
+	"version": "01.08",
+ 	"size": "3 GB",
+	"min_fw": "6.72 + HEN: v10 2.1.3b",
+	"pw": "",
+	"cover_url": "https://www.superpsx.com/wp-content/uploads/2026/08/Blasphemous-PS4-PKG.jpg",
+	"url":[
+		"https://vikingfile.com/f/rJU8oQx4w8"
+		],
+	"update":[
+		"https://vikingfile.com/f/J2QEfxIBDU"
+		],
+},
+	{
+	"name": "Million Arthur Arcana Blood",
+	"title_id": "CUSA11716",
+	"region": "JP",
+	"version": "01.21",
+ 	"size": "6.8 GB",
+	"min_fw": "5.05 + HEN: v10 2.1.3b",
+	"pw": "",
+	"cover_url": "https://www.superpsx.com/wp-content/uploads/2026/07/Million-Arthur-Arcana-Blood-PS4-PKG.jpg",
+	"url":[
+		"https://vikingfile.com/f/xqic3RmIGX"
+		],
+	"dlc":[
+		"https://vikingfile.com/f/qJ5TjzSoEo"
+		],
+	"dlc_content": "DLC", 
+	"update":[
+		"https://vikingfile.com/f/oXS5dRMtbc"
+		],
+},
+	{
+	"name": "MediEvil (2019)",
+	"title_id": "CUSA12982",
+	"region": "EUR",
+	"version": "01.02",
+ 	"size": "22 GB",
+	"min_fw": "6.72 + HEN: v10 2.1.3b",
+	"pw": "",
+	"cover_url": "https://www.superpsx.com/wp-content/uploads/2025/08/MediEvil-PS4-PKG.webp",
+	"url":[
+		"https://vikingfile.com/f/yVIOCTY693"
+		],
+	"update":[
+		"https://vikingfile.com/f/123HCvHl5t"
 		],
 }
 ]
