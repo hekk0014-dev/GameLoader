@@ -1,0 +1,541 @@
+[
+	{
+		"name": "X Edge Dash (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/X%20Edge%20Dash%20%28Japan%29.zip",
+		"size": "6477495947",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e82b6ad346eb6c8c5229b6f1c5f35b8c.jpg"
+	},
+	{
+		"name": "X Factor, The (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/X%20Factor%2C%20The%20%28Europe%29.zip",
+		"size": "6989277745",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a4f0b4aa8a955e5c3804bff227c140b5.jpg"
+	},
+	{
+		"name": "X-Blades (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/X-Blades%20%28Japan%29.zip",
+		"size": "7327894835",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0e05d2f97d3ab6fa9661af0723922b94.jpg"
+	},
+	{
+		"name": "X-Blades (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/X-Blades%20%28USA%29.zip",
+		"size": "7238532226",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0e05d2f97d3ab6fa9661af0723922b94.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 01-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2001-2007%20%28Germany%29.zip",
+		"size": "6514434761",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 01-2008 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2001-2008%20%28Germany%29.zip",
+		"size": "6474624020",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 02-2008 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2002-2008%20%28Germany%29.zip",
+		"size": "6375370468",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 03-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2003-2007%20%28Germany%29.zip",
+		"size": "6994687669",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 03-2008 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2003-2008%20%28Germany%29.zip",
+		"size": "6463024177",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 04-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2004-2007%20%28Germany%29.zip",
+		"size": "6151954737",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 04-2008 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2004-2008%20%28Germany%29.zip",
+		"size": "6731303608",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 05-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2005-2007%20%28Germany%29.zip",
+		"size": "6881480295",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 06-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2006-2007%20%28Germany%29.zip",
+		"size": "6334842759",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 07-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2007-2007%20%28Germany%29.zip",
+		"size": "6499992301",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 07-2008 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2007-2008%20%28Germany%29.zip",
+		"size": "6435336861",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 08-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2008-2007%20%28Germany%29.zip",
+		"size": "7103666592",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 09-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2009-2007%20%28Germany%29.zip",
+		"size": "6446786887",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 12-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2012-2007%20%28Germany%29.zip",
+		"size": "6669811094",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 13-2006 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2013-2006%20%28Germany%29.zip",
+		"size": "6504407266",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Den Officiella Xbox-Tidningen Nr 5 - November 06 (Sweden).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Den%20Officiella%20Xbox-Tidningen%20Nr%205%20-%20November%2006%20%28Sweden%29.zip",
+		"size": "6689280592",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Australian Xbox Magazine - Yearbook 2008 (Australia).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Australian%20Xbox%20Magazine%20-%20Yearbook%202008%20%28Australia%29.zip",
+		"size": "6424098933",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Australian Xbox Magazine Issue 17 - July 2007 (Australia).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Australian%20Xbox%20Magazine%20Issue%2017%20-%20July%202007%20%28Australia%29.zip",
+		"size": "6472632988",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Australian Xbox Magazine Issue 44 ~ Xbox 360 - Le Magazine Officiel - Special ete 2009, Numero 2H (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Australian%20Xbox%20Magazine%20Issue%2044%20%7E%20Xbox%20360%20-%20Le%20Magazine%20Officiel%20-%20Special%20ete%202009%2C%20Numero%202H%20%28Europe%2C%20Australia%29.zip",
+		"size": "6696800528",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Australian Xbox Magazine Issue 45 (Australia) (Bonus Disc).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Australian%20Xbox%20Magazine%20Issue%2045%20%28Australia%29%20%28Bonus%20Disc%29.zip",
+		"size": "6334414541",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine - Australia & New Zealand - Issue 53 (Australia, New Zealand).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20-%20Australia%20%26%20New%20Zealand%20-%20Issue%2053%20%28Australia%2C%20New%20Zealand%29.zip",
+		"size": "6886554827",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine - The Action Collection! (Australia).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20-%20The%20Action%20Collection%21%20%28Australia%29.zip",
+		"size": "6360571871",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 09 - July 2006 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2009%20-%20July%202006%20%28Europe%29.zip",
+		"size": "6499211645",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 10 - August 2006 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2010%20-%20August%202006%20%28Europe%29.zip",
+		"size": "7064361763",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 100 - July 2013 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%20100%20-%20July%202013%20%28Europe%2C%20Australia%29.zip",
+		"size": "8276267600",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 101 - August 2013 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%20101%20-%20August%202013%20%28Europe%29.zip",
+		"size": "7168784221",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 12 - October 2006 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2012%20-%20October%202006%20%28Europe%29.zip",
+		"size": "6648074747",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 13 - November 2006 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2013%20-%20November%202006%20%28Europe%29.zip",
+		"size": "6882253521",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 14 - December 2006 (Europe, Australia) (En,Fr,It,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2014%20-%20December%202006%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CIt%2CPt%29.zip",
+		"size": "6478661263",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 15 - Christmas 2006 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2015%20-%20Christmas%202006%20%28Europe%2C%20Australia%29.zip",
+		"size": "6512320492",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 16 - January 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2016%20-%20January%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6851942294",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 17 - February 2007 (Europe, Australia) (En,Fr,Es,It,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2017%20-%20February%202007%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CEs%2CIt%2CPt%29.zip",
+		"size": "6556273364",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 18 - March 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2018%20-%20March%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6338119071",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 19 - April 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2019%20-%20April%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6874099507",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 20 - May 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2020%20-%20May%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6285576707",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 21 - June 2007 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2021%20-%20June%202007%20%28Europe%29.zip",
+		"size": "6471310406",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 22 - July 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2022%20-%20July%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "7103385673",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 23 - August 2007 (Europe, Australia) (En,Fr,Es,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2023%20-%20August%202007%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "6836077139",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 24 - September 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2024%20-%20September%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6690752589",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 25 - October 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2025%20-%20October%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6237070110",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 26 - November 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2026%20-%20November%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6653109477",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 27 - December 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2027%20-%20December%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6561569746",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 28 - Christmas 2007 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2028%20-%20Christmas%202007%20%28Europe%2C%20Australia%29.zip",
+		"size": "6372449878",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 29 - January 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2029%20-%20January%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6417949698",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 30 - February 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2030%20-%20February%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6698491878",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 31 - March 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2031%20-%20March%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6526684324",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 32 - April 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2032%20-%20April%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "7050055737",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 33 - May 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2033%20-%20May%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6429941508",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 34 - June 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2034%20-%20June%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6753867374",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 35 - July 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2035%20-%20July%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6721135894",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 36 - August 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2036%20-%20August%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6861150191",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 37 - September 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2037%20-%20September%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6611123261",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 38 - October 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2038%20-%20October%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6858199100",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 39 - November 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2039%20-%20November%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6818840489",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 40 - December 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2040%20-%20December%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6360812636",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 41 - Christmas 2008 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2041%20-%20Christmas%202008%20%28Europe%2C%20Australia%29.zip",
+		"size": "6725214217",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 42 - January 2009 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2042%20-%20January%202009%20%28Europe%2C%20Australia%29.zip",
+		"size": "6498373802",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 43 - February 2009 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2043%20-%20February%202009%20%28Europe%2C%20Australia%29.zip",
+		"size": "6353209653",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 44 - March 2009 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2044%20-%20March%202009%20%28Europe%2C%20Australia%29.zip",
+		"size": "6655267545",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 45 - April 2009 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2045%20-%20April%202009%20%28Europe%2C%20Australia%29.zip",
+		"size": "6481169706",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 46 - May 2009 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2046%20-%20May%202009%20%28Europe%2C%20Australia%29.zip",
+		"size": "6548860115",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 47 - June 2009 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2047%20-%20June%202009%20%28Europe%2C%20Australia%29.zip",
+		"size": "6740635679",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 48 - July 2009 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2048%20-%20July%202009%20%28Europe%2C%20Australia%29.zip",
+		"size": "6765621197",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 49 - August 2009 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2049%20-%20August%202009%20%28Europe%29.zip",
+		"size": "6726488987",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 50 - September 2009 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%2050%20-%20September%202009%20%28Europe%2C%20Australia%29.zip",
+		"size": "6697339537",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - La Revista Oficial De Xbox - No 02 (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20La%20Revista%20Oficial%20De%20Xbox%20-%20No%2002%20%28Spain%29.zip",
+		"size": "6514178067",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 102 - September 2013 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%20102%20-%20September%202013%20%28Europe%2C%20Australia%29.zip",
+		"size": "7842240838",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 103 - October 2013 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%20103%20-%20October%202013%20%28Europe%2C%20Australia%29.zip",
+		"size": "7605062580",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - The Official Xbox Magazine Issue 104 - November 2013 (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20The%20Official%20Xbox%20Magazine%20Issue%20104%20-%20November%202013%20%28Europe%2C%20Australia%29.zip",
+		"size": "8180186885",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Le Magazine Officiel - Les Demos Jouables - Decembre 2006 - Janvier 2007 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Le%20Magazine%20Officiel%20-%20Les%20Demos%20Jouables%20-%20Decembre%202006%20-%20Janvier%202007%20%28Europe%29.zip",
+		"size": "6684478357",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 02-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2002-2007%20%28Germany%29.zip",
+		"size": "6849092082",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	},
+	{
+		"name": "X-Men - Destiny (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/X-Men%20-%20Destiny%20%28USA%2C%20Europe%29.zip",
+		"size": "8505972099",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3636d84dd596dd83dc16a81270036aeb.jpg"
+	},
+	{
+		"name": "Xbox 360 - Das Offizielle Xbox-Magazin - Demo Disk 10-2007 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_x_part1/Xbox%20360%20-%20Das%20Offizielle%20Xbox-Magazin%20-%20Demo%20Disk%2010-2007%20%28Germany%29.zip",
+		"size": "6691196679",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/274ac461ee77801bbb08dd6e0bf87d9a.jpg"
+	}
+]

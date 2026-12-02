@@ -1,0 +1,632 @@
+[
+	{
+		"name": "Need for Speed - Hot Pursuit (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Hot%20Pursuit%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7251684786",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5835919ffe314c3277b98f9a996c736f.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20%28Europe%29.zip",
+		"size": "5868918589",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20%28Germany%29.zip",
+		"size": "5881109943",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20%28Italy%29.zip",
+		"size": "5880820153",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20%28Japan%29.zip",
+		"size": "6374750396",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20%28USA%29.zip",
+		"size": "5869417903",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - ProStreet (Europe) (En,Nl,Sv,No,Da,Fi,Pl,Cs,Hu).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20ProStreet%20%28Europe%29%20%28En%2CNl%2CSv%2CNo%2CDa%2CFi%2CPl%2CCs%2CHu%29.zip",
+		"size": "6395566820",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg"
+	},
+	{
+		"name": "Need for Speed - ProStreet (Europe) (Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20ProStreet%20%28Europe%29%20%28Es%2CIt%29.zip",
+		"size": "6386058460",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg"
+	},
+	{
+		"name": "Need for Speed - ProStreet (Europe) (Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20ProStreet%20%28Europe%29%20%28Fr%2CDe%29.zip",
+		"size": "6387370151",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg"
+	},
+	{
+		"name": "Need for Speed - ProStreet (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20ProStreet%20%28Japan%29.zip",
+		"size": "6398894918",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg"
+	},
+	{
+		"name": "Need for Speed - ProStreet (UK).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20ProStreet%20%28UK%29.zip",
+		"size": "6395710734",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg"
+	},
+	{
+		"name": "Need for Speed - ProStreet (USA) (En,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20ProStreet%20%28USA%29%20%28En%2CEs%29.zip",
+		"size": "6393864961",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg"
+	},
+	{
+		"name": "Need for Speed - Shift (Europe) (En,Fr,De,Es,It,Nl,Pl,Ru,Cs,Hu).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Shift%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPl%2CRu%2CCs%2CHu%29.zip",
+		"size": "7113369262",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c5116a04beebe9732a79db3192fe3ccd.jpg"
+	},
+	{
+		"name": "Need for Speed - Shift (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Shift%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7115936373",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c5116a04beebe9732a79db3192fe3ccd.jpg"
+	},
+	{
+		"name": "Need for Speed - The Run (Europe) (En,Ja,Fr,De,Es,It,Nl,Zh,Pl,Ru) (264F3B05).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20The%20Run%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CZh%2CPl%2CRu%29%20%28264F3B05%29.zip",
+		"size": "8606382940",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/635d6ac5890c766cfddd67b3e0bafab2.png"
+	},
+	{
+		"name": "Need for Speed - The Run (Europe) (En,Ja,Fr,De,Es,It,Nl,Zh,Pl,Ru) (651050A1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20The%20Run%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CZh%2CPl%2CRu%29%20%28651050A1%29.zip",
+		"size": "8606334721",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/635d6ac5890c766cfddd67b3e0bafab2.png"
+	},
+	{
+		"name": "Need for Speed - Undercover (Europe) (Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Undercover%20%28Europe%29%20%28Es%2CIt%29.zip",
+		"size": "6332154153",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f619679ba92005bcb5c0d31e77fe4055.jpg"
+	},
+	{
+		"name": "Need for Speed - Undercover (Europe) (Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Undercover%20%28Europe%29%20%28Fr%2CDe%29.zip",
+		"size": "6332552426",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f619679ba92005bcb5c0d31e77fe4055.jpg"
+	},
+	{
+		"name": "Need for Speed - Undercover (UK, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Undercover%20%28UK%2C%20Australia%29.zip",
+		"size": "6335937226",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f619679ba92005bcb5c0d31e77fe4055.jpg"
+	},
+	{
+		"name": "Need for Speed - Undercover (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Undercover%20%28USA%29.zip",
+		"size": "6328396494",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f619679ba92005bcb5c0d31e77fe4055.jpg"
+	},
+	{
+		"name": "NFL Head Coach 09 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NFL%20Head%20Coach%2009%20%28USA%29.zip",
+		"size": "7093382979",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/86fc0f2683dbae8bf952736438966f32.jpg"
+	},
+	{
+		"name": "NFL Tour (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NFL%20Tour%20%28Europe%29.zip",
+		"size": "7070023741",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9b836bfc8ddb19f9a89fb71bb647f835.jpg"
+	},
+	{
+		"name": "NFL Tour (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NFL%20Tour%20%28USA%29.zip",
+		"size": "7072272535",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9b836bfc8ddb19f9a89fb71bb647f835.jpg"
+	},
+	{
+		"name": "NHL 07 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2007%20%28Europe%29.zip",
+		"size": "7070462589",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8903ce9aab88be00206ce4e98fcb9a3d.jpg"
+	},
+	{
+		"name": "NHL 07 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2007%20%28USA%29.zip",
+		"size": "7069401869",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8903ce9aab88be00206ce4e98fcb9a3d.jpg"
+	},
+	{
+		"name": "NHL 08 (Europe) (En,De,Sv,Fi).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2008%20%28Europe%29%20%28En%2CDe%2CSv%2CFi%29.zip",
+		"size": "7081514008",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/235ab7a75392bbfb0c170d75861c6c55.jpg"
+	},
+	{
+		"name": "NHL 08 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2008%20%28USA%29.zip",
+		"size": "7091901519",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/235ab7a75392bbfb0c170d75861c6c55.jpg"
+	},
+	{
+		"name": "NHL 09 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2009%20%28Europe%29.zip",
+		"size": "7021709997",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/af6ff3739e3b2d2d06a3ef48f50eb386.jpg"
+	},
+	{
+		"name": "NHL 09 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2009%20%28USA%29.zip",
+		"size": "7022590889",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/af6ff3739e3b2d2d06a3ef48f50eb386.jpg"
+	},
+	{
+		"name": "NHL 10 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2010%20%28Europe%29.zip",
+		"size": "7108543347",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/36248f633edd32e16f75c0e84e664647.jpg"
+	},
+	{
+		"name": "NHL 10 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2010%20%28USA%29.zip",
+		"size": "7110056428",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/36248f633edd32e16f75c0e84e664647.jpg"
+	},
+	{
+		"name": "NHL 11 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2011%20%28Europe%29.zip",
+		"size": "7281282951",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8f8da47fcf991182f274ff566718c039.jpg"
+	},
+	{
+		"name": "NHL 11 (USA) (En,Fr).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2011%20%28USA%29%20%28En%2CFr%29.zip",
+		"size": "7282980910",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8f8da47fcf991182f274ff566718c039.jpg"
+	},
+	{
+		"name": "NHL 12 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2012%20%28USA%29.zip",
+		"size": "7261364004",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9fc7607b06375287c8731c0c2f815049.jpg"
+	},
+	{
+		"name": "NHL 15 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2015%20%28USA%29.zip",
+		"size": "8491099914",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ff0b549cff83610dca394e879052d40d.jpg"
+	},
+	{
+		"name": "NHL 2K6 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%202K6%20%28Europe%29.zip",
+		"size": "5575240587",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/69904abcc17926ca7e178423e8b74037.jpg"
+	},
+	{
+		"name": "NHL 2K7 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%202K7%20%28Europe%29.zip",
+		"size": "5591854077",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0a1ada0801689c7f1f7ac23b992da0fb.jpg"
+	},
+	{
+		"name": "NHL 2K7 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%202K7%20%28USA%29.zip",
+		"size": "5592211456",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0a1ada0801689c7f1f7ac23b992da0fb.jpg"
+	},
+	{
+		"name": "NHL 2K8 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%202K8%20%28Europe%29.zip",
+		"size": "6742940192",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d7c170b5311cac94ef1ffdbe39115972.jpg"
+	},
+	{
+		"name": "NHL 2K8 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%202K8%20%28USA%29.zip",
+		"size": "6743487738",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d7c170b5311cac94ef1ffdbe39115972.jpg"
+	},
+	{
+		"name": "NHL 2K9 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%202K9%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6887195747",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0c9495c1cb1a786eb68a06a55c0a3db8.jpg"
+	},
+	{
+		"name": "Nickelodeon SpongeBob HeroPants (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20SpongeBob%20HeroPants%20%28USA%29.zip",
+		"size": "6817120181",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/00df16cd6a87fdbb0d4dddd1a725fe9e.jpg"
+	},
+	{
+		"name": "Nickelodeon SpongeBob SquarePants - Plankton's Robotic Revenge (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20SpongeBob%20SquarePants%20-%20Plankton%27s%20Robotic%20Revenge%20%28USA%29.zip",
+		"size": "7096268925",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/00df16cd6a87fdbb0d4dddd1a725fe9e.jpg"
+	},
+	{
+		"name": "Nickelodeon SpongeBob SquarePants - SpongeBob's Truth or Square (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20SpongeBob%20SquarePants%20-%20SpongeBob%27s%20Truth%20or%20Square%20%28Europe%29.zip",
+		"size": "6812585842",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/00df16cd6a87fdbb0d4dddd1a725fe9e.jpg"
+	},
+	{
+		"name": "Nickelodeon SpongeBob's Truth or Square (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20SpongeBob%27s%20Truth%20or%20Square%20%28USA%29.zip",
+		"size": "6825570064",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/00df16cd6a87fdbb0d4dddd1a725fe9e.jpg"
+	},
+	{
+		"name": "Nickelodeon Victorious - Time to Shine (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20Victorious%20-%20Time%20to%20Shine%20%28USA%2C%20Europe%29.zip",
+		"size": "6719191670",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0faabf355d10cfe31f2aacf9c67c7cf9.jpg"
+	},
+	{
+		"name": "Nier (USA, Europe) (En,Ja,Fr,De).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nier%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%29.zip",
+		"size": "6248628140",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e6a383f2090d64f1f21166b063a86631.jpg"
+	},
+	{
+		"name": "Night at the Museum - Battle of the Smithsonian - The Video Game (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Night%20at%20the%20Museum%20-%20Battle%20of%20the%20Smithsonian%20-%20The%20Video%20Game%20%28USA%29.zip",
+		"size": "7241293931",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5019ad34182c09a01ef2248134593d5.jpg"
+	},
+	{
+		"name": "Nike+ Kinect Training (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nike%2B%20Kinect%20Training%20%28Europe%29.zip",
+		"size": "8424975349",
+		"cover_url": ""
+	},
+	{
+		"name": "Nike+ Kinect Training (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nike%2B%20Kinect%20Training%20%28Russia%29.zip",
+		"size": "8453649951",
+		"cover_url": ""
+	},
+	{
+		"name": "Nike+ Kinect Training (USA, Asia) (En,Zh).zip",
+		"region": "USA, Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nike%2B%20Kinect%20Training%20%28USA%2C%20Asia%29%20%28En%2CZh%29.zip",
+		"size": "8390361961",
+		"cover_url": ""
+	},
+	{
+		"name": "Ninja Blade (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Ninja%20Blade%20%28Japan%29.zip",
+		"size": "6451856898",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7352a8864d50d0be1b2b8393fdf9ee02.jpg"
+	},
+	{
+		"name": "Ninja Gaiden 3 - Razor's Edge (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Ninja%20Gaiden%203%20-%20Razor%27s%20Edge%20%28USA%29.zip",
+		"size": "8101494254",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/51c902f554a3229bb76f7da62aceaa50.jpg"
+	},
+	{
+		"name": "Ninja Gaiden 3 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Ninja%20Gaiden%203%20%28Europe%29.zip",
+		"size": "8168639290",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/69ebdf54b870eb7a93557eb7ee99296c.jpg"
+	},
+	{
+		"name": "Ninja Gaiden 3 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Ninja%20Gaiden%203%20%28Japan%29.zip",
+		"size": "8168637521",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/69ebdf54b870eb7a93557eb7ee99296c.jpg"
+	},
+	{
+		"name": "Ninja Gaiden 3 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Ninja%20Gaiden%203%20%28USA%29.zip",
+		"size": "8168637771",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/69ebdf54b870eb7a93557eb7ee99296c.jpg"
+	},
+	{
+		"name": "Ninja Gaiden II (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Ninja%20Gaiden%20II%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%29.zip",
+		"size": "4044429913",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/952316a1c27f03d5b6cd9d6d530d1ee2.jpg"
+	},
+	{
+		"name": "No More Heroes - Eiyuu-tachi no Rakuen (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/No%20More%20Heroes%20-%20Eiyuu-tachi%20no%20Rakuen%20%28Japan%29.zip",
+		"size": "5780210867",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2d32d62103c52c8b13f7572bb9cc63b6.jpg"
+	},
+	{
+		"name": "NPPL Championship Paintball 2009 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NPPL%20Championship%20Paintball%202009%20%28USA%29.zip",
+		"size": "7211798664",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3d3a52c49405b9fb0b6a1c22eeab7ce0.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted - A Criterion Game (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20-%20A%20Criterion%20Game%20%28Japan%29.zip",
+		"size": "8501491596",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted - A Criterion Game (USA, Europe) (En,Fr,De,Es,It,Nl,Ar).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20-%20A%20Criterion%20Game%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CAr%29.zip",
+		"size": "8502867072",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - ProStreet (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20ProStreet%20%28Russia%29.zip",
+		"size": "6400812459",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b018c185922d15892813095e6205283a.jpg"
+	},
+	{
+		"name": "No Fate! Only the Power of Will (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/No%20Fate%21%20Only%20the%20Power%20of%20Will%20%28Japan%29.zip",
+		"size": "7078225231",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ca1bd3e081bf1c80f71353ec393b2ff8.jpg"
+	},
+	{
+		"name": "Nobunaga no Yabou - Tendou (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nobunaga%20no%20Yabou%20-%20Tendou%20%28Japan%29.zip",
+		"size": "6600207502",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d31a11e03728c31016232dcee05ebae3.jpg"
+	},
+	{
+		"name": "Nurarihyon no Mago - Hyakki Ryouran Taisen (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nurarihyon%20no%20Mago%20-%20Hyakki%20Ryouran%20Taisen%20%28Japan%29.zip",
+		"size": "7382262551",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2095279ebaf69f2498da909f00fd52a7.jpg"
+	},
+	{
+		"name": "Ninja Gaiden II (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Ninja%20Gaiden%20II%20%28Japan%29.zip",
+		"size": "4044428780",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/952316a1c27f03d5b6cd9d6d530d1ee2.jpg"
+	},
+	{
+		"name": "Need for Speed - Hot Pursuit (Europe) (En,Ja,Fr,De,Es,It,Nl,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Hot%20Pursuit%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CRu%29.zip",
+		"size": "7251683192",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5835919ffe314c3277b98f9a996c736f.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted - A Criterion Game (UK).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20-%20A%20Criterion%20Game%20%28UK%29.zip",
+		"size": "8501492560",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20%28Spain%29.zip",
+		"size": "5871478769",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Need for Speed - Rivals (USA, Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Pl,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Rivals%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CPl%2CRu%29.zip",
+		"size": "8170398154",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/47ce49be6ae7b918bc8744c9260a6d79.jpg"
+	},
+	{
+		"name": "Need for Speed - Shift (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Sv,No,Da,Fi,Zh,Ko,Pl,Ru,Cs,Hu).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Shift%20%28Europe%2C%20Australia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CDa%2CFi%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29.zip",
+		"size": "7116533549",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c5116a04beebe9732a79db3192fe3ccd.jpg"
+	},
+	{
+		"name": "Need for Speed - The Run (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20The%20Run%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "8606437004",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/635d6ac5890c766cfddd67b3e0bafab2.png"
+	},
+	{
+		"name": "Need for Speed - Undercover (Europe) (En,Es,Nl,Sv,No,Da,Fi,Pl,Ru,Cs,Hu).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Undercover%20%28Europe%29%20%28En%2CEs%2CNl%2CSv%2CNo%2CDa%2CFi%2CPl%2CRu%2CCs%2CHu%29.zip",
+		"size": "6330458515",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f619679ba92005bcb5c0d31e77fe4055.jpg"
+	},
+	{
+		"name": "NeverDead (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NeverDead%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "8072351707",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e5c6ec19713bb29ed0c5ed7772748abb.jpg"
+	},
+	{
+		"name": "NHL 13 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2013%20%28USA%2C%20Europe%29.zip",
+		"size": "7248179008",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/62fc08245c86d8a4d9ded22289548225.jpg"
+	},
+	{
+		"name": "NHL Legacy Edition (USA, Europe) (En,Fr,De,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%20Legacy%20Edition%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CRu%29.zip",
+		"size": "8484769883",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7afb8ae63b3672be6ffb0966eeb5d76d.jpg"
+	},
+	{
+		"name": "Nickelodeon Dance (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20Dance%20%28USA%29.zip",
+		"size": "7192426904",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/93b13ae31f4cf09e99b790dd075c3068.jpg"
+	},
+	{
+		"name": "Need for Speed - Shift (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Shift%20%28Japan%29.zip",
+		"size": "7123327292",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c5116a04beebe9732a79db3192fe3ccd.jpg"
+	},
+	{
+		"name": "Nickelodeon Teenage Mutant Ninja Turtles - Danger of the Ooze (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20Teenage%20Mutant%20Ninja%20Turtles%20-%20Danger%20of%20the%20Ooze%20%28USA%2C%20Europe%29.zip",
+		"size": "7398230929",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0faabf355d10cfe31f2aacf9c67c7cf9.jpg"
+	},
+	{
+		"name": "Nickelodeon Teenage Mutant Ninja Turtles (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20Teenage%20Mutant%20Ninja%20Turtles%20%28USA%2C%20Europe%29.zip",
+		"size": "7388340525",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0faabf355d10cfe31f2aacf9c67c7cf9.jpg"
+	},
+	{
+		"name": "Nickelodeon SpongeBob SquarePants - Surf & Skate Roadtrip (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20SpongeBob%20SquarePants%20-%20Surf%20%26%20Skate%20Roadtrip%20%28USA%2C%20Europe%29.zip",
+		"size": "5628494640",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/00df16cd6a87fdbb0d4dddd1a725fe9e.jpg"
+	},
+	{
+		"name": "NHL 14 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%2014%20%28USA%2C%20Europe%29.zip",
+		"size": "7248132786",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c0a5686f6d592694bd2e6d6f2b4f6eb2.jpg"
+	},
+	{
+		"name": "Nickelodeon Avatar - The Last Airbender - The Burning Earth (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20Avatar%20-%20The%20Last%20Airbender%20-%20The%20Burning%20Earth%20%28USA%29.zip",
+		"size": "7096759009",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0faabf355d10cfe31f2aacf9c67c7cf9.jpg"
+	},
+	{
+		"name": "Need for Speed - The Run (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20The%20Run%20%28Russia%29.zip",
+		"size": "8608075305",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/635d6ac5890c766cfddd67b3e0bafab2.png"
+	},
+	{
+		"name": "Ninja Gaiden II (World) (Beta) (2008-03-20).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Ninja%20Gaiden%20II%20%28World%29%20%28Beta%29%20%282008-03-20%29.zip",
+		"size": "3573726367",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/952316a1c27f03d5b6cd9d6d530d1ee2.jpg"
+	},
+	{
+		"name": "Nickelodeon Dance 2 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20Dance%202%20%28Europe%29.zip",
+		"size": "7181571568",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f48aa031b296a4dc5762b37590a9ae0c.jpg"
+	},
+	{
+		"name": "Nickelodeon Nicktoons MLB (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20Nicktoons%20MLB%20%28USA%29.zip",
+		"size": "7048757757",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/00df16cd6a87fdbb0d4dddd1a725fe9e.jpg"
+	},
+	{
+		"name": "NHL 2K6 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/NHL%202K6%20%28USA%29.zip",
+		"size": "5545878896",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/69904abcc17926ca7e178423e8b74037.jpg"
+	},
+	{
+		"name": "Need for Speed - Most Wanted - A Criterion Game (Russia) (En,Pl,Ru).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Need%20for%20Speed%20-%20Most%20Wanted%20-%20A%20Criterion%20Game%20%28Russia%29%20%28En%2CPl%2CRu%29.zip",
+		"size": "8502859669",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcee397c146136f405865adcf1655207.jpg"
+	},
+	{
+		"name": "Nickelodeon Dance 2 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_n_part2/Nickelodeon%20Dance%202%20%28USA%29.zip",
+		"size": "7206994530",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f48aa031b296a4dc5762b37590a9ae0c.jpg"
+	}
+]

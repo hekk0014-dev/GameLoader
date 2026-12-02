@@ -1,0 +1,828 @@
+[
+	{
+		"name": "W.L.O. Sekai Ren'ai Kikou (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/W.L.O.%20Sekai%20Ren%27ai%20Kikou%20%28Japan%29.zip",
+		"size": "6843485905",
+		"cover_url": ""
+	},
+	{
+		"name": "WET (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WET%20%28Germany%29.zip",
+		"size": "6979871149",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc60d6b831c51fa39e7fefd8b7479064.jpg"
+	},
+	{
+		"name": "WET (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WET%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6968491536",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc60d6b831c51fa39e7fefd8b7479064.jpg"
+	},
+	{
+		"name": "WRC - FIA World Rally Championship (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WRC%20-%20FIA%20World%20Rally%20Championship%20%28Europe%29.zip",
+		"size": "7367864408",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e5440eaace5d5541123d7b0d3c39bd2b.jpg"
+	},
+	{
+		"name": "WRC 2 - FIA World Rally Championship (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WRC%202%20-%20FIA%20World%20Rally%20Championship%20%28Europe%29.zip",
+		"size": "7380964294",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5430c48bf12dabccfc497fe4f1eea12a.jpg"
+	},
+	{
+		"name": "WRC 3 - FIA World Rally Championship (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WRC%203%20-%20FIA%20World%20Rally%20Championship%20%28Europe%29.zip",
+		"size": "7368255251",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/341ad4ba9546621b393a68336d810736.jpg"
+	},
+	{
+		"name": "WRC 4 - FIA World Rally Championship (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WRC%204%20-%20FIA%20World%20Rally%20Championship%20%28Europe%29.zip",
+		"size": "7389496681",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6a881bf13de145bc68cf1311256a8790.jpg"
+	},
+	{
+		"name": "WSC Real 09 - World Snooker Championship (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WSC%20Real%2009%20-%20World%20Snooker%20Championship%20%28Europe%29.zip",
+		"size": "5505460925",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1e2340a9b6723e8005a982eee22c76c5.jpg"
+	},
+	{
+		"name": "WWE '12 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20%2712%20%28USA%29.zip",
+		"size": "6966066617",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/02d4dfeefcfd17c7de0422dc60cde600.jpg"
+	},
+	{
+		"name": "WWE '13 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20%2713%20%28USA%2C%20Europe%29.zip",
+		"size": "8341112904",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b781fa2c2a911b4f7bc266890e468c07.jpg"
+	},
+	{
+		"name": "WWE 2K15 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K15%20%28USA%29.zip",
+		"size": "8534071098",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6c6094f256f51e83fe02bce6091163e7.jpg"
+	},
+	{
+		"name": "WWE 2K16 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K16%20%28USA%29.zip",
+		"size": "8531622251",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/37a000a8a60b69ef9d1093e8d7cbdb47.jpg"
+	},
+	{
+		"name": "WWE 2K17 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K17%20%28USA%29.zip",
+		"size": "8517808581",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2e244d48d5bbed5f96bfbb86b54b2bd8.jpg"
+	},
+	{
+		"name": "WWE Legends of WrestleMania (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20Legends%20of%20WrestleMania%20%28Europe%29.zip",
+		"size": "6670366190",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/dd8774c880391b3098d394aa120138be.png"
+	},
+	{
+		"name": "WWE Legends of WrestleMania (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20Legends%20of%20WrestleMania%20%28USA%29.zip",
+		"size": "6670368212",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/dd8774c880391b3098d394aa120138be.png"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2007 (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202007%20%28Italy%29.zip",
+		"size": "6496749269",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9bcc55f2146b211f2cc87e59ec6b39c2.jpg"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2007 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202007%20%28USA%2C%20Europe%29.zip",
+		"size": "6493452542",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9bcc55f2146b211f2cc87e59ec6b39c2.jpg"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2008 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202008%20%28Japan%29.zip",
+		"size": "6107422109",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d3f16ca317a488ca49df8934ab40269c.jpg"
+	},
+	{
+		"name": "Walking Dead, The - A Telltale Games Series (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walking%20Dead%2C%20The%20-%20A%20Telltale%20Games%20Series%20%28Europe%29.zip",
+		"size": "7253017272",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b2eeaeb9d1c23e966ac51118eec7b2ef.jpg"
+	},
+	{
+		"name": "Walking Dead, The - A Telltale Games Series (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walking%20Dead%2C%20The%20-%20A%20Telltale%20Games%20Series%20%28USA%29.zip",
+		"size": "7234467852",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b2eeaeb9d1c23e966ac51118eec7b2ef.jpg"
+	},
+	{
+		"name": "Walt Disney Pictures Bolt (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walt%20Disney%20Pictures%20Bolt%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7035257190",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/616e84e6a0ef22fb49a1722721b05cf5.jpg"
+	},
+	{
+		"name": "Walt Disney Pictures Presents Meet the Robinsons (Europe) (De,Es).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walt%20Disney%20Pictures%20Presents%20Meet%20the%20Robinsons%20%28Europe%29%20%28De%2CEs%29.zip",
+		"size": "5419378754",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/616e84e6a0ef22fb49a1722721b05cf5.jpg"
+	},
+	{
+		"name": "Walt Disney Pictures Presents Meet the Robinsons (Europe) (Fr,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walt%20Disney%20Pictures%20Presents%20Meet%20the%20Robinsons%20%28Europe%29%20%28Fr%2CIt%29.zip",
+		"size": "5416829581",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/616e84e6a0ef22fb49a1722721b05cf5.jpg"
+	},
+	{
+		"name": "Wanted - Weapons of Fate (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wanted%20-%20Weapons%20of%20Fate%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6526660248",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/676d89913da03460e9ebf83715aff151.jpg"
+	},
+	{
+		"name": "Wanted - Weapons of Fate (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wanted%20-%20Weapons%20of%20Fate%20%28Germany%29.zip",
+		"size": "6504448599",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/676d89913da03460e9ebf83715aff151.jpg"
+	},
+	{
+		"name": "Wanted - Weapons of Fate (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wanted%20-%20Weapons%20of%20Fate%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6526660160",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/676d89913da03460e9ebf83715aff151.jpg"
+	},
+	{
+		"name": "Warhammer - Battle March (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Warhammer%20-%20Battle%20March%20%28USA%29.zip",
+		"size": "7247735971",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b98535bb76afdd764542f110e5169ba6.jpg"
+	},
+	{
+		"name": "Warhammer 40,000 - Space Marine (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Warhammer%2040%2C000%20-%20Space%20Marine%20%28USA%2C%20Europe%29.zip",
+		"size": "8401560533",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/36d84e693751820e0ebbc2cf3f1178b9.jpg"
+	},
+	{
+		"name": "Warriors - Legends of Troy (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Warriors%20-%20Legends%20of%20Troy%20%28Europe%29.zip",
+		"size": "7329022392",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b1a9d32db714f2d557d3a8fadda2076e.jpg"
+	},
+	{
+		"name": "Warriors Orochi (USA) (En,Fr,De).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Warriors%20Orochi%20%28USA%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "5458455169",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bcd08e7e50c4ba1cdc62817943f74a7d.jpg"
+	},
+	{
+		"name": "Warriors Orochi 2 (USA) (En,Fr,De).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Warriors%20Orochi%202%20%28USA%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "5531003512",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ffaae38c61d47cf97282853a20add87b.jpg"
+	},
+	{
+		"name": "Warriors Orochi 3 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Warriors%20Orochi%203%20%28Europe%29.zip",
+		"size": "8437294934",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7ffcc7f302ec1c1f246fe9fc5f2393b6.jpg"
+	},
+	{
+		"name": "Watch_Dogs (Australia) (En,Pt) (Disc 2) (Game Disc).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Watch_Dogs%20%28Australia%29%20%28En%2CPt%29%20%28Disc%202%29%20%28Game%20Disc%29.zip",
+		"size": "8466512794",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df827da31d664707840bc6c221f22d72.jpg"
+	},
+	{
+		"name": "Watch_Dogs (UK, Australia) (En,Pt) (Disc 1) (Installation Disc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Watch_Dogs%20%28UK%2C%20Australia%29%20%28En%2CPt%29%20%28Disc%201%29%20%28Installation%20Disc%29.zip",
+		"size": "8169447155",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df827da31d664707840bc6c221f22d72.jpg"
+	},
+	{
+		"name": "Watch_Dogs (USA, Europe) (En,Fr,De,Es,It) (Disc 1) (Installation Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Watch_Dogs%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%201%29%20%28Installation%20Disc%29.zip",
+		"size": "8119860475",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df827da31d664707840bc6c221f22d72.jpg"
+	},
+	{
+		"name": "Watch_Dogs (USA, Europe) (En,Fr,De,Es,It) (Disc 2) (Game Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Watch_Dogs%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%202%29%20%28Game%20Disc%29.zip",
+		"size": "8224130613",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df827da31d664707840bc6c221f22d72.jpg"
+	},
+	{
+		"name": "Way of the Samurai 3 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Way%20of%20the%20Samurai%203%20%28Europe%29.zip",
+		"size": "6443261849",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/21c789095ff4e48a0a6c869b74f1e005.jpg"
+	},
+	{
+		"name": "Wheel of Fortune (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wheel%20of%20Fortune%20%28USA%29.zip",
+		"size": "8649362718",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/859f3e1a4ed7b7ce627962802b83f674.jpg"
+	},
+	{
+		"name": "Wheelman (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wheelman%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6647931248",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6b091d3eddea50f5ec7bba3170a7bbc8.jpg"
+	},
+	{
+		"name": "Williams Pinball Classics (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Williams%20Pinball%20Classics%20%28Europe%29.zip",
+		"size": "4726390981",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9bc57cfb244c3fef5b070cfd4a3cc226.png"
+	},
+	{
+		"name": "Winning Eleven - Pro Evolution Soccer 2007 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Winning%20Eleven%20-%20Pro%20Evolution%20Soccer%202007%20%28USA%29.zip",
+		"size": "6903835622",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ef6f58d63e303f3472a1c5585ce1375c.jpg"
+	},
+	{
+		"name": "Winning Post World 2010 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Winning%20Post%20World%202010%20%28Japan%29.zip",
+		"size": "7155653625",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fcc227c2d329b504a8881a62ced71d19.jpg"
+	},
+	{
+		"name": "Winter Sports 2009 - The Next Challenge (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Winter%20Sports%202009%20-%20The%20Next%20Challenge%20%28Europe%29.zip",
+		"size": "7120794390",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4e1d263e20ff1bc453d7fcb262ec433d.jpg"
+	},
+	{
+		"name": "Winter Sports 2010 - The Great Tournament (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Winter%20Sports%202010%20-%20The%20Great%20Tournament%20%28Europe%29.zip",
+		"size": "7175074663",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/71d8f910b7c547d1eda13b50f849fdf5.jpg"
+	},
+	{
+		"name": "Winter Sports 2011 - Go for Gold (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Winter%20Sports%202011%20-%20Go%20for%20Gold%20%28Europe%29.zip",
+		"size": "7318325023",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/06c06819a5a5c9d8123d89992967943e.jpg"
+	},
+	{
+		"name": "Witcher 2, The - Assassins of Kings - Enhanced Edition (Europe) (En,Fr,De,Es,It,Pl) (Game Disc 1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Witcher%202%2C%20The%20-%20Assassins%20of%20Kings%20-%20Enhanced%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%29%20%28Game%20Disc%201%29.zip",
+		"size": "7280884725",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df5042d2f18eae9df7a0d41857d87627.jpg"
+	},
+	{
+		"name": "Witcher 2, The - Assassins of Kings - Enhanced Edition (Europe) (En,Fr,De,Es,It,Pl) (Game Disc 2).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Witcher%202%2C%20The%20-%20Assassins%20of%20Kings%20-%20Enhanced%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%29%20%28Game%20Disc%202%29.zip",
+		"size": "7339528548",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df5042d2f18eae9df7a0d41857d87627.jpg"
+	},
+	{
+		"name": "Witcher 2, The - Assassins of Kings - Enhanced Edition (USA) (En,Fr,Es) (Silver Box).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Witcher%202%2C%20The%20-%20Assassins%20of%20Kings%20-%20Enhanced%20Edition%20%28USA%29%20%28En%2CFr%2CEs%29%20%28Silver%20Box%29.zip",
+		"size": "7447445947",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df5042d2f18eae9df7a0d41857d87627.jpg"
+	},
+	{
+		"name": "Witcher 2, The - Assassins of Kings - Enhanced Edition (USA) (En,Fr,Es,Pl) (Disc 1).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Witcher%202%2C%20The%20-%20Assassins%20of%20Kings%20-%20Enhanced%20Edition%20%28USA%29%20%28En%2CFr%2CEs%2CPl%29%20%28Disc%201%29.zip",
+		"size": "7286706226",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df5042d2f18eae9df7a0d41857d87627.jpg"
+	},
+	{
+		"name": "Witcher 2, The - Assassins of Kings - Enhanced Edition (USA) (En,Fr,Es,Pl) (Disc 2).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Witcher%202%2C%20The%20-%20Assassins%20of%20Kings%20-%20Enhanced%20Edition%20%28USA%29%20%28En%2CFr%2CEs%2CPl%29%20%28Disc%202%29.zip",
+		"size": "7345346856",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df5042d2f18eae9df7a0d41857d87627.jpg"
+	},
+	{
+		"name": "Wolfenstein (Italy) (En,Fr,De,Es,It,Ru).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20%28Italy%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.zip",
+		"size": "7310256157",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3b89c2f364807ea9a3ec95465ac8bffa.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (Germany) (Disc 1).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28Germany%29%20%28Disc%201%29.zip",
+		"size": "7856954388",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (Germany) (Disc 2).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28Germany%29%20%28Disc%202%29.zip",
+		"size": "8056788189",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (Germany) (Disc 3).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28Germany%29%20%28Disc%203%29.zip",
+		"size": "8064686392",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (Germany) (Disc 4).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28Germany%29%20%28Disc%204%29.zip",
+		"size": "7949442850",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "World Championship Poker 2 - All In (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Championship%20Poker%202%20-%20All%20In%20%28Europe%29.zip",
+		"size": "6228702585",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3d0ffbeb87c7e596bfa2bd5a0078ebc4.jpg"
+	},
+	{
+		"name": "World Championship Poker featuring Howard Lederer - All In (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Championship%20Poker%20featuring%20Howard%20Lederer%20-%20All%20In%20%28USA%29.zip",
+		"size": "6733317989",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/af3ad7166f70d48d304d8231e891f084.jpg"
+	},
+	{
+		"name": "World Series of Poker - Tournament of Champions - 2007 Edition (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Series%20of%20Poker%20-%20Tournament%20of%20Champions%20-%202007%20Edition%20%28Europe%29.zip",
+		"size": "7253371072",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7c2911c46ad2e7eecd3515a94fe0aa8c.jpg"
+	},
+	{
+		"name": "World Series of Poker - Tournament of Champions - 2007 Edition (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Series%20of%20Poker%20-%20Tournament%20of%20Champions%20-%202007%20Edition%20%28USA%29.zip",
+		"size": "7253371768",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7c2911c46ad2e7eecd3515a94fe0aa8c.jpg"
+	},
+	{
+		"name": "World Snooker Championship 2007 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Snooker%20Championship%202007%20%28Europe%29.zip",
+		"size": "5692640622",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3aa75a98c070485977f3293efc62e8b5.jpg"
+	},
+	{
+		"name": "World Soccer Winning Eleven 2008 (Japan, Asia) (En,Ja).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Soccer%20Winning%20Eleven%202008%20%28Japan%2C%20Asia%29%20%28En%2CJa%29.zip",
+		"size": "6932014768",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c2da7307275979f48375369a74a2aa30.jpg"
+	},
+	{
+		"name": "World Soccer Winning Eleven 2009 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Soccer%20Winning%20Eleven%202009%20%28Japan%29.zip",
+		"size": "6866466382",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/17cc93503a9b3543a841473785e6359c.jpg"
+	},
+	{
+		"name": "World Soccer Winning Eleven 2010 (Japan, Asia) (En,Ja).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Soccer%20Winning%20Eleven%202010%20%28Japan%2C%20Asia%29%20%28En%2CJa%29.zip",
+		"size": "6746866968",
+		"cover_url": ""
+	},
+	{
+		"name": "World Soccer Winning Eleven 2011 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Soccer%20Winning%20Eleven%202011%20%28Japan%29.zip",
+		"size": "6775029884",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c2da7307275979f48375369a74a2aa30.jpg"
+	},
+	{
+		"name": "World Soccer Winning Eleven 2014 (Asia) (En,Zh).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Soccer%20Winning%20Eleven%202014%20%28Asia%29%20%28En%2CZh%29.zip",
+		"size": "8012851405",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c1c08ae1e218ccf1fef6bfa156f4a59c.jpg"
+	},
+	{
+		"name": "World Soccer Winning Eleven X (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Soccer%20Winning%20Eleven%20X%20%28Japan%29.zip",
+		"size": "7055942162",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c2da7307275979f48375369a74a2aa30.jpg"
+	},
+	{
+		"name": "World of Outlaws - Sprint Cars (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20of%20Outlaws%20-%20Sprint%20Cars%20%28Europe%29.zip",
+		"size": "7062421496",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/982dd707b92a3e10b12773cbe4efe500.jpg"
+	},
+	{
+		"name": "World of Outlaws - Sprint Cars (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20of%20Outlaws%20-%20Sprint%20Cars%20%28USA%29.zip",
+		"size": "7074965032",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/982dd707b92a3e10b12773cbe4efe500.jpg"
+	},
+	{
+		"name": "Worms - The Revolution Collection (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Worms%20-%20The%20Revolution%20Collection%20%28Europe%29.zip",
+		"size": "7334251611",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/68f72ce18fdbdc6aec6f299eb6dc8cf4.jpg"
+	},
+	{
+		"name": "Worms Collection (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Worms%20Collection%20%28Europe%29.zip",
+		"size": "7314351726",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e110761eaf7da2a6a514091b57328643.jpg"
+	},
+	{
+		"name": "Worms Collection (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Worms%20Collection%20%28USA%29.zip",
+		"size": "7332872578",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e110761eaf7da2a6a514091b57328643.jpg"
+	},
+	{
+		"name": "Wrestle Kingdom (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wrestle%20Kingdom%20%28Japan%29.zip",
+		"size": "6813614490",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6b0bdeec3f9f746192d1962217b3dcc.jpg"
+	},
+	{
+		"name": "WRC - FIA World Rally Championship (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WRC%20-%20FIA%20World%20Rally%20Championship%20%28Japan%29.zip",
+		"size": "7379592125",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e5440eaace5d5541123d7b0d3c39bd2b.jpg"
+	},
+	{
+		"name": "Warhammer 40,000 - Space Marine (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Warhammer%2040%2C000%20-%20Space%20Marine%20%28Japan%29.zip",
+		"size": "8527363250",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/36d84e693751820e0ebbc2cf3f1178b9.jpg"
+	},
+	{
+		"name": "Witcher 2, The - Assassins of Kings - Enhanced Edition (Japan) (Game Disc 1).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Witcher%202%2C%20The%20-%20Assassins%20of%20Kings%20-%20Enhanced%20Edition%20%28Japan%29%20%28Game%20Disc%201%29.zip",
+		"size": "7538353943",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df5042d2f18eae9df7a0d41857d87627.jpg"
+	},
+	{
+		"name": "Witcher 2, The - Assassins of Kings - Enhanced Edition (Japan) (Game Disc 2).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Witcher%202%2C%20The%20-%20Assassins%20of%20Kings%20-%20Enhanced%20Edition%20%28Japan%29%20%28Game%20Disc%202%29.zip",
+		"size": "7504261438",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df5042d2f18eae9df7a0d41857d87627.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (Japan) (Disc 1).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28Japan%29%20%28Disc%201%29.zip",
+		"size": "7860933632",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (Japan) (Disc 2).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28Japan%29%20%28Disc%202%29.zip",
+		"size": "8054560975",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (Japan) (Disc 3).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28Japan%29%20%28Disc%203%29.zip",
+		"size": "8056518018",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (Japan) (Disc 4).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28Japan%29%20%28Disc%204%29.zip",
+		"size": "7946956401",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "WWE Legends of WrestleMania (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20Legends%20of%20WrestleMania%20%28Japan%29.zip",
+		"size": "6666847727",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/dd8774c880391b3098d394aa120138be.png"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2010 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202010%20%28Japan%29.zip",
+		"size": "6745849214",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2abbb67d13de26bdb4b9487c072ce63f.jpg"
+	},
+	{
+		"name": "Watch_Dogs (Russia) (En,Ru) (Disc 1).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Watch_Dogs%20%28Russia%29%20%28En%2CRu%29%20%28Disc%201%29.zip",
+		"size": "8169432244",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df827da31d664707840bc6c221f22d72.jpg"
+	},
+	{
+		"name": "Watch_Dogs (Russia) (En,Ru) (Disc 2).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Watch_Dogs%20%28Russia%29%20%28En%2CRu%29%20%28Disc%202%29.zip",
+		"size": "8469866915",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df827da31d664707840bc6c221f22d72.jpg"
+	},
+	{
+		"name": "Watchmen - The End Is Nigh - Parts 1 and 2 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Watchmen%20-%20The%20End%20Is%20Nigh%20-%20Parts%201%20and%202%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7323592807",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ed5795655188dba58400ac4359e2f43.jpg"
+	},
+	{
+		"name": "Wipeout - Create & Crash (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wipeout%20-%20Create%20%26%20Crash%20%28USA%29.zip",
+		"size": "6864083693",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/df81429c9539d05c6c7b99ba10465f9d.png"
+	},
+	{
+		"name": "Wipeout - In the Zone (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wipeout%20-%20In%20the%20Zone%20%28USA%29.zip",
+		"size": "7361042988",
+		"cover_url": ""
+	},
+	{
+		"name": "Wipeout 2 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wipeout%202%20%28USA%29.zip",
+		"size": "7298821036",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e08daeae50ade1322bf931dfc801a126.jpg"
+	},
+	{
+		"name": "Walking Dead, The - A Telltale Games Series - Game of the Year Edition (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walking%20Dead%2C%20The%20-%20A%20Telltale%20Games%20Series%20-%20Game%20of%20the%20Year%20Edition%20%28USA%2C%20Europe%29.zip",
+		"size": "7236634783",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b2eeaeb9d1c23e966ac51118eec7b2ef.jpg"
+	},
+	{
+		"name": "Walking Dead, The - Season Two - A Telltale Games Series (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walking%20Dead%2C%20The%20-%20Season%20Two%20-%20A%20Telltale%20Games%20Series%20%28USA%2C%20Europe%29.zip",
+		"size": "7192537853",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/add7ef939fdb278717731689fc456f66.jpg"
+	},
+	{
+		"name": "Walking Dead, The - Survival Instinct (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walking%20Dead%2C%20The%20-%20Survival%20Instinct%20%28USA%2C%20Europe%29.zip",
+		"size": "6477247507",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5563808a5a6d487587d3881b9dc95153.jpg"
+	},
+	{
+		"name": "Who Wants to be a Millionaire - 2012 Edition (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Who%20Wants%20to%20be%20a%20Millionaire%20-%202012%20Edition%20%28USA%29.zip",
+		"size": "8640859141",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c992f5d6dd9fc6286bbd196b2cb02798.jpg"
+	},
+	{
+		"name": "Walt Disney Pictures Presents Meet the Robinsons (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Walt%20Disney%20Pictures%20Presents%20Meet%20the%20Robinsons%20%28USA%29.zip",
+		"size": "5480598373",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/616e84e6a0ef22fb49a1722721b05cf5.jpg"
+	},
+	{
+		"name": "Warriors Orochi 3 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Warriors%20Orochi%203%20%28USA%29.zip",
+		"size": "8437290605",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7ffcc7f302ec1c1f246fe9fc5f2393b6.jpg"
+	},
+	{
+		"name": "Wolf Among Us, The - A Telltale Games Series (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolf%20Among%20Us%2C%20The%20-%20A%20Telltale%20Games%20Series%20%28USA%2C%20Europe%29.zip",
+		"size": "6821305346",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5fb272a4907bbea419e44c2d624fdb72.jpg"
+	},
+	{
+		"name": "Way of the Samurai 3 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Way%20of%20the%20Samurai%203%20%28USA%29.zip",
+		"size": "6434004520",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/21c789095ff4e48a0a6c869b74f1e005.jpg"
+	},
+	{
+		"name": "Where the Wild Things Are - The Videogame (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Where%20the%20Wild%20Things%20Are%20-%20The%20Videogame%20%28USA%2C%20Europe%29.zip",
+		"size": "7201082956",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/37fe5fbe64ffd60361dc77e6b6b90efa.jpg"
+	},
+	{
+		"name": "Winter Stars (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Winter%20Stars%20%28USA%2C%20Europe%29.zip",
+		"size": "7135107045",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/233b68fd22effd8d4054a7452358b59f.jpg"
+	},
+	{
+		"name": "World of Tanks - Xbox 360 Edition (World).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20of%20Tanks%20-%20Xbox%20360%20Edition%20%28World%29.zip",
+		"size": "7397975113",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5940b1b23a3fe10fb037b64e41f6b51.jpg"
+	},
+	{
+		"name": "Winter Sports 2 - The Next Challenge (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Winter%20Sports%202%20-%20The%20Next%20Challenge%20%28USA%29.zip",
+		"size": "7120561020",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/061b2c090276de17309c3811d0ac7ea2.jpg"
+	},
+	{
+		"name": "WRC 5 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WRC%205%20%28USA%29.zip",
+		"size": "7335914487",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/061a781d8b7b8ba0671d99f59c01ed84.jpg"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2008 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202008%20%28USA%2C%20Europe%29.zip",
+		"size": "6176832023",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d3f16ca317a488ca49df8934ab40269c.jpg"
+	},
+	{
+		"name": "Wolfenstein (World) (En,Fr,De,Es,It,Ru).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.zip",
+		"size": "7310147793",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3b89c2f364807ea9a3ec95465ac8bffa.jpg"
+	},
+	{
+		"name": "World Series of Poker 2008 - Battle for the Bracelets (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/World%20Series%20of%20Poker%202008%20-%20Battle%20for%20the%20Bracelets%20%28USA%2C%20Europe%29.zip",
+		"size": "6953312759",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8354d42336f38e3f5447344aa1dc3f5a.jpg"
+	},
+	{
+		"name": "WWE 2K14 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%202K14%20%28USA%2C%20Europe%29.zip",
+		"size": "8504817964",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/44adaadb095f40b587f4b409ac55799b.jpg"
+	},
+	{
+		"name": "WWE All Stars (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20All%20Stars%20%28USA%2C%20Europe%29.zip",
+		"size": "6688835074",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a7f084b6c07ea2d68ea4a7243d836c7b.jpg"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2009 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202009%20%28USA%2C%20Europe%29.zip",
+		"size": "6246954206",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/57fac2df8f52ea159ba6ee22e8a62388.jpg"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2010 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202010%20%28USA%2C%20Europe%29.zip",
+		"size": "6742510824",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2abbb67d13de26bdb4b9487c072ce63f.jpg"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2011 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202011%20%28USA%2C%20Europe%29.zip",
+		"size": "6883053228",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/816f5f6b759e7ebdebb05e34a3506308.jpg"
+	},
+	{
+		"name": "WWE SmackDown vs. Raw 2008 (USA, Europe) (Demo).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WWE%20SmackDown%20vs.%20Raw%202008%20%28USA%2C%20Europe%29%20%28Demo%29.zip",
+		"size": "7023785601",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d3f16ca317a488ca49df8934ab40269c.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 1).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28World%29%20%28En%2CFr%2CEs%2CIt%2CPl%2CRu%29%20%28Disc%201%29.zip",
+		"size": "7667475626",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 2).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28World%29%20%28En%2CFr%2CEs%2CIt%2CPl%2CRu%29%20%28Disc%202%29.zip",
+		"size": "8026513472",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 3).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28World%29%20%28En%2CFr%2CEs%2CIt%2CPl%2CRu%29%20%28Disc%203%29.zip",
+		"size": "8031000615",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "Wolfenstein - The New Order (World) (En,Fr,Es,It,Pl,Ru) (Disc 4).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20-%20The%20New%20Order%20%28World%29%20%28En%2CFr%2CEs%2CIt%2CPl%2CRu%29%20%28Disc%204%29.zip",
+		"size": "7886475308",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c183ec2bf2e0b7cb725c5d2127d250b.jpg"
+	},
+	{
+		"name": "WET (Taiwan).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WET%20%28Taiwan%29.zip",
+		"size": "6968484237",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc60d6b831c51fa39e7fefd8b7479064.jpg"
+	},
+	{
+		"name": "WarTech - Senko no Ronde (World) (En,Ja).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_w/WarTech%20-%20Senko%20no%20Ronde%20%28World%29%20%28En%2CJa%29.zip",
+		"size": "7268497211",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/abaae1c5a4f3eb2248bfc782c08ac6b0.jpg"
+	},
+	{
+		"name": "Wolfenstein (Russia) (En,Fr,De,Es,It,Ru).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20%28Russia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.zip",
+		"size": "7310105913",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3b89c2f364807ea9a3ec95465ac8bffa.jpg"
+	},
+	{
+		"name": "Wolfenstein (Spain) (En,Fr,De,Es,It,Ru).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_w/Wolfenstein%20%28Spain%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.zip",
+		"size": "7310243900",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3b89c2f364807ea9a3ec95465ac8bffa.jpg"
+	}
+]

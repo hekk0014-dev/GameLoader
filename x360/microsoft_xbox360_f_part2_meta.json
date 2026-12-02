@@ -1,0 +1,940 @@
+[
+	{
+		"name": "FIFA 13 - World Class Soccer (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2013%20-%20World%20Class%20Soccer%20%28Japan%29.zip",
+		"size": "8517209143",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/23ee90379a948b7f2d4a8770d7ec9976.jpg"
+	},
+	{
+		"name": "FIFA 13 (Brazil) (En,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2013%20%28Brazil%29%20%28En%2CPt%29.zip",
+		"size": "8511106756",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/23ee90379a948b7f2d4a8770d7ec9976.jpg"
+	},
+	{
+		"name": "FIFA 13 (Europe) (En,De,It,Hu).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2013%20%28Europe%29%20%28En%2CDe%2CIt%2CHu%29.zip",
+		"size": "8495591429",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/23ee90379a948b7f2d4a8770d7ec9976.jpg"
+	},
+	{
+		"name": "FIFA 13 (Europe) (En,Es,Sv,No,Da).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2013%20%28Europe%29%20%28En%2CEs%2CSv%2CNo%2CDa%29.zip",
+		"size": "8495761671",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/23ee90379a948b7f2d4a8770d7ec9976.jpg"
+	},
+	{
+		"name": "FIFA 13 (Europe) (En,Fr,Nl).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2013%20%28Europe%29%20%28En%2CFr%2CNl%29.zip",
+		"size": "8487005232",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/23ee90379a948b7f2d4a8770d7ec9976.jpg"
+	},
+	{
+		"name": "FIFA 14 - World Class Soccer (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2014%20-%20World%20Class%20Soccer%20%28Japan%29.zip",
+		"size": "8471102855",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc80088e4d37d4ca60158963a487432e.png"
+	},
+	{
+		"name": "FIFA 14 (Brazil) (En,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2014%20%28Brazil%29%20%28En%2CPt%29.zip",
+		"size": "8460840113",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc80088e4d37d4ca60158963a487432e.png"
+	},
+	{
+		"name": "FIFA 14 (Europe) (En,De,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2014%20%28Europe%29%20%28En%2CDe%2CIt%29.zip",
+		"size": "8455159361",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc80088e4d37d4ca60158963a487432e.png"
+	},
+	{
+		"name": "FIFA 14 (Europe) (En,Es,Pt,Sv,No,Da).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2014%20%28Europe%29%20%28En%2CEs%2CPt%2CSv%2CNo%2CDa%29.zip",
+		"size": "8441516351",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc80088e4d37d4ca60158963a487432e.png"
+	},
+	{
+		"name": "FIFA 14 (Europe, Asia) (En,Fr,Nl).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2014%20%28Europe%2C%20Asia%29%20%28En%2CFr%2CNl%29.zip",
+		"size": "8442722096",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc80088e4d37d4ca60158963a487432e.png"
+	},
+	{
+		"name": "FIFA 14 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2014%20%28USA%29.zip",
+		"size": "8447764277",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc80088e4d37d4ca60158963a487432e.png"
+	},
+	{
+		"name": "FIFA 15 (Brazil) (En,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2015%20%28Brazil%29%20%28En%2CPt%29.zip",
+		"size": "8453107017",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8c092d988101a81860006f6975e60c74.jpg"
+	},
+	{
+		"name": "FIFA 15 (Europe) (En,De,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2015%20%28Europe%29%20%28En%2CDe%2CIt%29.zip",
+		"size": "8448729425",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8c092d988101a81860006f6975e60c74.jpg"
+	},
+	{
+		"name": "FIFA 15 (Europe) (En,Es,Pt,Sv,No,Da).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2015%20%28Europe%29%20%28En%2CEs%2CPt%2CSv%2CNo%2CDa%29.zip",
+		"size": "8440455002",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8c092d988101a81860006f6975e60c74.jpg"
+	},
+	{
+		"name": "FIFA 15 (Europe) (En,Fr,Nl).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2015%20%28Europe%29%20%28En%2CFr%2CNl%29.zip",
+		"size": "8442859112",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8c092d988101a81860006f6975e60c74.jpg"
+	},
+	{
+		"name": "FIFA 15 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2015%20%28USA%29.zip",
+		"size": "8446257873",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8c092d988101a81860006f6975e60c74.jpg"
+	},
+	{
+		"name": "FIFA 16 (Brazil) (En,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2016%20%28Brazil%29%20%28En%2CPt%29.zip",
+		"size": "8553570191",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/999747b530022649da875d94aa825ab7.jpg"
+	},
+	{
+		"name": "FIFA 16 (Europe) (En,De,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2016%20%28Europe%29%20%28En%2CDe%2CIt%29.zip",
+		"size": "8545583286",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/999747b530022649da875d94aa825ab7.jpg"
+	},
+	{
+		"name": "FIFA 16 (Europe) (En,Es,Pt,Sv,No,Da).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2016%20%28Europe%29%20%28En%2CEs%2CPt%2CSv%2CNo%2CDa%29.zip",
+		"size": "8545228047",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/999747b530022649da875d94aa825ab7.jpg"
+	},
+	{
+		"name": "FIFA 16 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2016%20%28USA%29.zip",
+		"size": "8541665109",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/999747b530022649da875d94aa825ab7.jpg"
+	},
+	{
+		"name": "FIFA 17 (Brazil) (En,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2017%20%28Brazil%29%20%28En%2CPt%29.zip",
+		"size": "8538379659",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0aecd99299cd68332fb39253d9a0341e.jpg"
+	},
+	{
+		"name": "FIFA 17 (Europe) (En,Es,Pt,Sv,No,Da).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2017%20%28Europe%29%20%28En%2CEs%2CPt%2CSv%2CNo%2CDa%29.zip",
+		"size": "8530727572",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0aecd99299cd68332fb39253d9a0341e.jpg"
+	},
+	{
+		"name": "FIFA 17 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2017%20%28USA%29.zip",
+		"size": "8526158367",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0aecd99299cd68332fb39253d9a0341e.jpg"
+	},
+	{
+		"name": "FIFA 18 - Legacy Edition (Europe) (En,Es).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2018%20-%20Legacy%20Edition%20%28Europe%29%20%28En%2CEs%29.zip",
+		"size": "8530750171",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/49cf29ace37f49be10bfc6d26498d406.jpg"
+	},
+	{
+		"name": "FIFA 18 - Legacy Edition (Europe) (En,Pl,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2018%20-%20Legacy%20Edition%20%28Europe%29%20%28En%2CPl%2CRu%29.zip",
+		"size": "8522847638",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/49cf29ace37f49be10bfc6d26498d406.jpg"
+	},
+	{
+		"name": "FIFA 18 - Legacy Edition (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2018%20-%20Legacy%20Edition%20%28USA%29.zip",
+		"size": "8521556662",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/49cf29ace37f49be10bfc6d26498d406.jpg"
+	},
+	{
+		"name": "FIFA 19 - Edicao Legacy (Brazil) (En,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2019%20-%20Edicao%20Legacy%20%28Brazil%29%20%28En%2CPt%29.zip",
+		"size": "8543522624",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ad747448f85763e13f1b5080e211f3d5.jpg"
+	},
+	{
+		"name": "FIFA 19 - Legacy Edition (Europe) (En,De,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2019%20-%20Legacy%20Edition%20%28Europe%29%20%28En%2CDe%2CIt%29.zip",
+		"size": "8534946822",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ad747448f85763e13f1b5080e211f3d5.jpg"
+	},
+	{
+		"name": "FIFA Soccer 07 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Soccer%2007%20%28USA%29.zip",
+		"size": "7085318537",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f3d82b016d251b06453cac1c6412428e.jpg"
+	},
+	{
+		"name": "FIFA Soccer 08 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Soccer%2008%20%28USA%29.zip",
+		"size": "7069035238",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fdb30eea7c64a0999477fd04204166d9.jpg"
+	},
+	{
+		"name": "FIFA Soccer 09 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Soccer%2009%20%28USA%29.zip",
+		"size": "6990754853",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f79d15b484a33123bc133e5ea836fb2c.jpg"
+	},
+	{
+		"name": "FIFA Soccer 10 (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Soccer%2010%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7189754842",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/47a3a70f2182d9b70f81cfef9c8d41af.jpg"
+	},
+	{
+		"name": "FIFA Soccer 11 (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Soccer%2011%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7120466728",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/451cd462547dc83ad4328cb3f0277f0f.jpg"
+	},
+	{
+		"name": "FIFA Soccer 12 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Soccer%2012%20%28USA%29.zip",
+		"size": "7214061793",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5979a94b454ac9df8a730a1fef5baaae.jpg"
+	},
+	{
+		"name": "FIFA Soccer 13 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Soccer%2013%20%28USA%29.zip",
+		"size": "8492449304",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c65c1141df6479a06eae071ff2b18194.jpg"
+	},
+	{
+		"name": "FIFA Street 3 (Asia) (En,Fr,De,Es,It).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Street%203%20%28Asia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7091119598",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c104c06589b7cd8f5c068ef72fc955b.jpg"
+	},
+	{
+		"name": "FIFA Street 3 (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Street%203%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7091110683",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c104c06589b7cd8f5c068ef72fc955b.jpg"
+	},
+	{
+		"name": "FIFA World Cup Germany 2006 (Europe) (Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20World%20Cup%20Germany%202006%20%28Europe%29%20%28Es%2CIt%29.zip",
+		"size": "6922012501",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7152b6cff3a604d1b4401417fd76bac2.png"
+	},
+	{
+		"name": "FIFA World Cup Germany 2006 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20World%20Cup%20Germany%202006%20%28Europe%29.zip",
+		"size": "6926666044",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7152b6cff3a604d1b4401417fd76bac2.png"
+	},
+	{
+		"name": "FIFA World Cup Germany 2006 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20World%20Cup%20Germany%202006%20%28Japan%29.zip",
+		"size": "6975531690",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7152b6cff3a604d1b4401417fd76bac2.png"
+	},
+	{
+		"name": "Fight Night Round 3 (Asia).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fight%20Night%20Round%203%20%28Asia%29.zip",
+		"size": "6825332117",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/83b08006b27d81262a207221672742d6.jpg"
+	},
+	{
+		"name": "Fight Night Round 3 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fight%20Night%20Round%203%20%28Europe%29.zip",
+		"size": "6852321813",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/83b08006b27d81262a207221672742d6.jpg"
+	},
+	{
+		"name": "Fight Night Round 3 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fight%20Night%20Round%203%20%28USA%29.zip",
+		"size": "6825330688",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/83b08006b27d81262a207221672742d6.jpg"
+	},
+	{
+		"name": "Fight Night Round 4 (USA, Europe) (En,Fr,De).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fight%20Night%20Round%204%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "7314061564",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9517cb26244e36390b432a48d55591e1.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - All in One Pack 2006 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20All%20in%20One%20Pack%202006%20%28Japan%29.zip",
+		"size": "6790071115",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a0f924e5d043f567eb02381896458708.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Altana no Shinpei (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Altana%20no%20Shinpei%20%28Japan%29.zip",
+		"size": "7196551427",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a0f924e5d043f567eb02381896458708.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online - 2007 Edition (Europe) (En,Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20-%202007%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "6760697846",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online - Ultimate Collection - Seekers Edition (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20-%20Ultimate%20Collection%20-%20Seekers%20Edition%20%28USA%29.zip",
+		"size": "6857656456",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online - Ultimate Collection (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20-%20Ultimate%20Collection%20%28USA%29.zip",
+		"size": "6742650721",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online - Vana'diel Collection 2008 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20-%20Vana%27diel%20Collection%202008%20%28USA%29.zip",
+		"size": "6803521602",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online - Wings of the Goddess Expansion Pack (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20-%20Wings%20of%20the%20Goddess%20Expansion%20Pack%20%28USA%29.zip",
+		"size": "7197600387",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online (Europe) (Beta).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20%28Europe%29%20%28Beta%29.zip",
+		"size": "6970785989",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20%28Europe%29.zip",
+		"size": "6791171968",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online (Japan) (Beta).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20%28Japan%29%20%28Beta%29.zip",
+		"size": "6969988949",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Vana'diel Collection (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Vana%27diel%20Collection%20%28Japan%29.zip",
+		"size": "6802478569",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a0f924e5d043f567eb02381896458708.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII (Japan) (Disc 1).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII%20%28Japan%29%20%28Disc%201%29.zip",
+		"size": "7241094256",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/aa2efc5d4abc39907cde97e4e54a154b.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII (Japan) (Disc 2).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII%20%28Japan%29%20%28Disc%202%29.zip",
+		"size": "7240536092",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/aa2efc5d4abc39907cde97e4e54a154b.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII (Japan) (Disc 3).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII%20%28Japan%29%20%28Disc%203%29.zip",
+		"size": "7228103524",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/aa2efc5d4abc39907cde97e4e54a154b.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII (USA, Europe) (En,Fr,De,Es,It) (Disc 1).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%201%29.zip",
+		"size": "7251736724",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/aa2efc5d4abc39907cde97e4e54a154b.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII (USA, Europe) (En,Fr,De,Es,It) (Disc 2).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%202%29.zip",
+		"size": "7250298289",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/aa2efc5d4abc39907cde97e4e54a154b.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII (USA, Europe) (En,Fr,De,Es,It) (Disc 3).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%203%29.zip",
+		"size": "7238725929",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/aa2efc5d4abc39907cde97e4e54a154b.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII-2 - Additional Content Selection (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII-2%20-%20Additional%20Content%20Selection%20%28Japan%29.zip",
+		"size": "7342251145",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2fe0b49fd9d20a994acb11f1fa72ca6e.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII-2 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII-2%20%28Europe%29.zip",
+		"size": "8455388017",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2fe0b49fd9d20a994acb11f1fa72ca6e.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII-2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII-2%20%28Japan%29.zip",
+		"size": "8450901133",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2fe0b49fd9d20a994acb11f1fa72ca6e.jpg"
+	},
+	{
+		"name": "Final Fantasy XIII-2 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XIII-2%20%28USA%29.zip",
+		"size": "8455387766",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2fe0b49fd9d20a994acb11f1fa72ca6e.jpg"
+	},
+	{
+		"name": "First Templar, The (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/First%20Templar%2C%20The%20%28USA%2C%20Europe%29.zip",
+		"size": "7340416264",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3b37214f0f9956236ad18c67008b514a.jpg"
+	},
+	{
+		"name": "FlatOut - Ultimate Carnage (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FlatOut%20-%20Ultimate%20Carnage%20%28Germany%29.zip",
+		"size": "6385242592",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c977cc56493aead3ae02a7b9ea7a5ce5.jpg"
+	},
+	{
+		"name": "FlatOut - Ultimate Carnage (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FlatOut%20-%20Ultimate%20Carnage%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6385112890",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c977cc56493aead3ae02a7b9ea7a5ce5.jpg"
+	},
+	{
+		"name": "Football Manager 2006 (Europe) (En,Fr,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Football%20Manager%202006%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "7031152654",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d170028eae3f2b6aea82a5a70d4d5889.jpg"
+	},
+	{
+		"name": "Football Manager 2007 (Europe) (En,Fr,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Football%20Manager%202007%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "6988533097",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d170028eae3f2b6aea82a5a70d4d5889.jpg"
+	},
+	{
+		"name": "Football Manager 2008 (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Football%20Manager%202008%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7111753589",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/790dabbf1d885f58333f2f86cc5afe5c.jpg"
+	},
+	{
+		"name": "Forza Horizon (Europe) (En,Fr,De,Es,It,Nl).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.zip",
+		"size": "8408921699",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c43043335d711ee1590cfcba87ed0009.jpg"
+	},
+	{
+		"name": "Forza Horizon (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CPl%2CRu%29.zip",
+		"size": "8444073521",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c43043335d711ee1590cfcba87ed0009.jpg"
+	},
+	{
+		"name": "Forza Horizon 2 (USA) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CPl%2CRu%29.zip",
+		"size": "8447880722",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/983a389763a10769e5fecfcd184c5f0d.jpg"
+	},
+	{
+		"name": "Forza Motorsport 2 (Japan, Asia) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%202%20%28Japan%2C%20Asia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CCs%2CHu%29.zip",
+		"size": "7020669481",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cab0c1402ec2d5a5301511ab089a08bf.jpg"
+	},
+	{
+		"name": "Forza Motorsport 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CCs%2CHu%29.zip",
+		"size": "7020669956",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cab0c1402ec2d5a5301511ab089a08bf.jpg"
+	},
+	{
+		"name": "Forza Motorsport 3 (Europe, Australia) (En,Ja,Fr,De,Es,It) (Disc 1) (Play Disc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%203%20%28Europe%2C%20Australia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%201%29%20%28Play%20Disc%29.zip",
+		"size": "7118391137",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"
+	},
+	{
+		"name": "Forza Motorsport 3 (Europe, Australia) (En,Ja,Fr,De,Es,It) (Disc 2) (Content Install Disc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%203%20%28Europe%2C%20Australia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29.zip",
+		"size": "7327135871",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"
+	},
+	{
+		"name": "Forza Motorsport 3 (Japan, Asia) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 1) (Play Disc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%203%20%28Japan%2C%20Asia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%201%29%20%28Play%20Disc%29.zip",
+		"size": "7118390346",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"
+	},
+	{
+		"name": "Forza Motorsport 3 (Japan, Asia) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 2) (Content Install Disc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%203%20%28Japan%2C%20Asia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29.zip",
+		"size": "7327140858",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"
+	},
+	{
+		"name": "Forza Motorsport 3 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 1) (Play Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%203%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%201%29%20%28Play%20Disc%29.zip",
+		"size": "7118390069",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"
+	},
+	{
+		"name": "Forza Motorsport 3 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 2) (Content Install Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%203%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29.zip",
+		"size": "7327136677",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"
+	},
+	{
+		"name": "Forza Motorsport 4 - Essentials Edition (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20-%20Essentials%20Edition%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%29.zip",
+		"size": "8297963159",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Forza Motorsport 4 (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 1) (Play Disc) (Rev 1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%201%29%20%28Play%20Disc%29%20%28Rev%201%29.zip",
+		"size": "8297964396",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Forza Motorsport 4 (Europe) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 2) (Content Install Disc) (Rev 1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29%20%28Rev%201%29.zip",
+		"size": "8587260434",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Forza Motorsport 4 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 1) (Play Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%201%29%20%28Play%20Disc%29.zip",
+		"size": "8298218036",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Forza Motorsport 4 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 2) (Content Install Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29.zip",
+		"size": "8587317257",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Fracture (USA, Europe) (En,Ja,Fr,De,Es,It,Ko).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fracture%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%29.zip",
+		"size": "7247780505",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4b2a0ea3017d894b96de7bd4a45729d5.jpg"
+	},
+	{
+		"name": "Front Mission Evolved (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Front%20Mission%20Evolved%20%28Japan%29.zip",
+		"size": "7071322975",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/882ad87e5e0b8a87b5872206e96ce8c8.jpg"
+	},
+	{
+		"name": "Front Mission Evolved (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Front%20Mission%20Evolved%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7071326300",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/882ad87e5e0b8a87b5872206e96ce8c8.jpg"
+	},
+	{
+		"name": "Frontlines - Fuel of War (Germany) (En,De).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Frontlines%20-%20Fuel%20of%20War%20%28Germany%29%20%28En%2CDe%29.zip",
+		"size": "6587933819",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b0d4f62d84f85f7344d04ed69d1c2399.jpg"
+	},
+	{
+		"name": "Frontlines - Fuel of War (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Frontlines%20-%20Fuel%20of%20War%20%28Japan%29.zip",
+		"size": "6584002771",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b0d4f62d84f85f7344d04ed69d1c2399.jpg"
+	},
+	{
+		"name": "Frontlines - Fuel of War (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Frontlines%20-%20Fuel%20of%20War%20%28USA%29%20%28Demo%29.zip",
+		"size": "7058070893",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b0d4f62d84f85f7344d04ed69d1c2399.jpg"
+	},
+	{
+		"name": "Fuel (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fuel%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6969031616",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d6948db3a882915e068683ba2d4f337d.jpg"
+	},
+	{
+		"name": "Full Auto (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Full%20Auto%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6417379665",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f64867e0e5de8dc6a9ff3c4ff12cbcd4.jpg"
+	},
+	{
+		"name": "Fuzion Frenzy 2 (USA, Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fuzion%20Frenzy%202%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.zip",
+		"size": "6658702977",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c2f961a84949073fe5966e3c91636b26.png"
+	},
+	{
+		"name": "Forza Motorsport 4 (Japan) (Disc 1) (Play Disc).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28Japan%29%20%28Disc%201%29%20%28Play%20Disc%29.zip",
+		"size": "8298211636",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Forza Motorsport 4 (Japan) (Disc 2) (Content Install Disc).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28Japan%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29.zip",
+		"size": "8587317616",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Fuel (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fuel%20%28Japan%29.zip",
+		"size": "6980471344",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d6948db3a882915e068683ba2d4f337d.jpg"
+	},
+	{
+		"name": "FIFA Street 3 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Street%203%20%28Japan%29.zip",
+		"size": "7093537323",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c104c06589b7cd8f5c068ef72fc955b.jpg"
+	},
+	{
+		"name": "Fight Night Round 3 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fight%20Night%20Round%203%20%28Japan%29.zip",
+		"size": "6772438492",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/83b08006b27d81262a207221672742d6.jpg"
+	},
+	{
+		"name": "Forza Horizon 2 (Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%202%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CPl%2CRu%29.zip",
+		"size": "8448664046",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/983a389763a10769e5fecfcd184c5f0d.jpg"
+	},
+	{
+		"name": "FIFA 15 (Europe) (Pl,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2015%20%28Europe%29%20%28Pl%2CRu%29.zip",
+		"size": "8447310981",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8c092d988101a81860006f6975e60c74.jpg"
+	},
+	{
+		"name": "FIFA 15 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2015%20%28Japan%29.zip",
+		"size": "8465411787",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8c092d988101a81860006f6975e60c74.jpg"
+	},
+	{
+		"name": "FIFA 18 (Brazil) (En,Pt).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2018%20%28Brazil%29%20%28En%2CPt%29.zip",
+		"size": "8534746747",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/49cf29ace37f49be10bfc6d26498d406.jpg"
+	},
+	{
+		"name": "FIFA 19 - Izdanie Legacy (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2019%20-%20Izdanie%20Legacy%20%28Russia%29.zip",
+		"size": "8528247876",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ad747448f85763e13f1b5080e211f3d5.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Adoulin no Makyou (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Adoulin%20no%20Makyou%20%28Japan%29.zip",
+		"size": "7170967796",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a0f924e5d043f567eb02381896458708.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Vana'diel Collection 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Vana%27diel%20Collection%202%20%28Japan%29.zip",
+		"size": "6741574649",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a0f924e5d043f567eb02381896458708.jpg"
+	},
+	{
+		"name": "Forza Motorsport 2 (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Cs,Hu).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%202%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CCs%2CHu%29.zip",
+		"size": "7020677168",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cab0c1402ec2d5a5301511ab089a08bf.jpg"
+	},
+	{
+		"name": "Fighters Uncaged (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fighters%20Uncaged%20%28USA%2C%20Europe%29.zip",
+		"size": "7291703875",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f5daf0032eaed2494eb2f399080b55f4.jpg"
+	},
+	{
+		"name": "FIFA World Cup Germany 2006 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20World%20Cup%20Germany%202006%20%28USA%29.zip",
+		"size": "6921600372",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7152b6cff3a604d1b4401417fd76bac2.png"
+	},
+	{
+		"name": "Final Fantasy XI (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20%28USA%29.zip",
+		"size": "6791273809",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a0f924e5d043f567eb02381896458708.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Seekers of Adoulin (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Seekers%20of%20Adoulin%20%28USA%29.zip",
+		"size": "7172038072",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a0f924e5d043f567eb02381896458708.jpg"
+	},
+	{
+		"name": "FIFA 19 - Legacy Edition (Europe) (En,Fr,Es).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2019%20-%20Legacy%20Edition%20%28Europe%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "8526552113",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ad747448f85763e13f1b5080e211f3d5.jpg"
+	},
+	{
+		"name": "FIFA 13 (Russia) (Pl,Ru,Cs).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2013%20%28Russia%29%20%28Pl%2CRu%2CCs%29.zip",
+		"size": "8507971307",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/23ee90379a948b7f2d4a8770d7ec9976.jpg"
+	},
+	{
+		"name": "FIFA 14 (Russia) (Pl,Ru,Cs,Hu).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2014%20%28Russia%29%20%28Pl%2CRu%2CCs%2CHu%29.zip",
+		"size": "8454992847",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc80088e4d37d4ca60158963a487432e.png"
+	},
+	{
+		"name": "FIFA 16 (Australia) (En,Fr,Nl).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2016%20%28Australia%29%20%28En%2CFr%2CNl%29.zip",
+		"size": "8538102316",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/999747b530022649da875d94aa825ab7.jpg"
+	},
+	{
+		"name": "Frontlines - Fuel of War (World) (En,Fr,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Frontlines%20-%20Fuel%20of%20War%20%28World%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "6562759433",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b0d4f62d84f85f7344d04ed69d1c2399.jpg"
+	},
+	{
+		"name": "Forza Motorsport 4 (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 1) (Play Disc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28Europe%2C%20Australia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%201%29%20%28Play%20Disc%29.zip",
+		"size": "8298215165",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Forza Motorsport 4 (Europe, Australia) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 2) (Content Install Disc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28Europe%2C%20Australia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29.zip",
+		"size": "8587317843",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Forza Horizon (Europe, Asia) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%20%28Europe%2C%20Asia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CKo%2CPl%2CRu%29.zip",
+		"size": "8394082727",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c43043335d711ee1590cfcba87ed0009.jpg"
+	},
+	{
+		"name": "FIFA World Cup Germany 2006 (Korea).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20World%20Cup%20Germany%202006%20%28Korea%29.zip",
+		"size": "6975924479",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7152b6cff3a604d1b4401417fd76bac2.png"
+	},
+	{
+		"name": "Forza Horizon 2 (Spain) (En,Ja,Fr,De,Es,It,Pt,Zh,Pl,Ru).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Horizon%202%20%28Spain%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CPl%2CRu%29.zip",
+		"size": "8441667551",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/983a389763a10769e5fecfcd184c5f0d.jpg"
+	},
+	{
+		"name": "Fist of the North Star - Ken's Rage (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fist%20of%20the%20North%20Star%20-%20Ken%27s%20Rage%20%28USA%2C%20Europe%29.zip",
+		"size": "5989733104",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/35f99a2eac9f42cb2f08752fcccd1f35.png"
+	},
+	{
+		"name": "Forza Motorsport 2 (USA) (En,Ja,Fr,De,Es,It,Zh,Ko) (Bonus Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%202%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29%20%28Bonus%20Disc%29.zip",
+		"size": "7293720287",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cab0c1402ec2d5a5301511ab089a08bf.jpg"
+	},
+	{
+		"name": "Forza Motorsport 3 - Ultimate Collection (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 1) (Play Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%203%20-%20Ultimate%20Collection%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%201%29%20%28Play%20Disc%29.zip",
+		"size": "7114041075",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"
+	},
+	{
+		"name": "Forza Motorsport 3 - Ultimate Collection (USA) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 2) (Content Install Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%203%20-%20Ultimate%20Collection%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29.zip",
+		"size": "7254607917",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c9502f388b4863509ed72dc251219a2.jpg"
+	},
+	{
+		"name": "Forza Motorsport 4 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 1) (Play Disc) (Rev 1).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%201%29%20%28Play%20Disc%29%20%28Rev%201%29.zip",
+		"size": "8297964337",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "Forza Motorsport 4 (USA) (En,Ja,Fr,De,Es,It,Nl,Pt,Zh,Ko,Pl,Ru,Cs,Hu) (Disc 2) (Content Install Disc) (Rev 1).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Forza%20Motorsport%204%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Disc%202%29%20%28Content%20Install%20Disc%29%20%28Rev%201%29.zip",
+		"size": "8587259396",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a9c81aca7268690ab27d58cdd5f4431.png"
+	},
+	{
+		"name": "FIFA 19 - Legacy Edition (Spain) (En,Es).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%2019%20-%20Legacy%20Edition%20%28Spain%29%20%28En%2CEs%29.zip",
+		"size": "8533741148",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ad747448f85763e13f1b5080e211f3d5.jpg"
+	},
+	{
+		"name": "FIFA Street 3 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/FIFA%20Street%203%20%28USA%29.zip",
+		"size": "7091112725",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c104c06589b7cd8f5c068ef72fc955b.jpg"
+	},
+	{
+		"name": "Fight Night Champion (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Fight%20Night%20Champion%20%28USA%2C%20Europe%29.zip",
+		"size": "7258869959",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2b32b99f6945e23c3b74b0e55beb233e.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online - 2008 Edition (Europe) (En,Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20-%202008%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "6829684506",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	},
+	{
+		"name": "Final Fantasy XI - Online - Wings of the Goddess Expansion Pack (Europe) (En,Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_f_part2/Final%20Fantasy%20XI%20-%20Online%20-%20Wings%20of%20the%20Goddess%20Expansion%20Pack%20%28Europe%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "7197084672",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/887a1bcb84dc6b23588121685640343f.jpg"
+	}
+]

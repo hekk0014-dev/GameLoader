@@ -1,0 +1,919 @@
+[
+	{
+		"name": "R.U.S.E. (UK).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/R.U.S.E.%20%28UK%29.zip",
+		"size": "7139864275",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ed9487970298632234c8cac97d8d4cf5.jpg"
+	},
+	{
+		"name": "Rabbids Invasion - The Interactive TV Show (Europe) (En,Fr,De,Es,It,Pt,Pl,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rabbids%20Invasion%20-%20The%20Interactive%20TV%20Show%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29.zip",
+		"size": "6571103169",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f00bec00a96d7114ee4d440e70565fdc.jpg"
+	},
+	{
+		"name": "Race Pro (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Race%20Pro%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7299604680",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cbc6274aa8e880de336c08b1a4967cba.jpg"
+	},
+	{
+		"name": "Rage (Asia) (Disc 1).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Asia%29%20%28Disc%201%29.zip",
+		"size": "7483006328",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Asia) (Disc 2).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Asia%29%20%28Disc%202%29.zip",
+		"size": "7583520803",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Asia) (Disc 3).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Asia%29%20%28Disc%203%29.zip",
+		"size": "7729501827",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Europe) (Disc 1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Europe%29%20%28Disc%201%29.zip",
+		"size": "7522738897",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Europe) (Disc 2).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Europe%29%20%28Disc%202%29.zip",
+		"size": "7616024755",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Europe) (Disc 3).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Europe%29%20%28Disc%203%29.zip",
+		"size": "7755047610",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Europe) (Fr,De,Es,It) (Disc 1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29%20%28Disc%201%29.zip",
+		"size": "7466946983",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Europe) (Fr,De,Es,It) (Disc 2).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29%20%28Disc%202%29.zip",
+		"size": "7569354128",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Europe) (Fr,De,Es,It) (Disc 3).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29%20%28Disc%203%29.zip",
+		"size": "7719781599",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Japan) (Disc 1).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Japan%29%20%28Disc%201%29.zip",
+		"size": "7504827670",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Japan) (Disc 2).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Japan%29%20%28Disc%202%29.zip",
+		"size": "7601728494",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Japan) (Disc 3).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Japan%29%20%28Disc%203%29.zip",
+		"size": "7744469955",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (USA) (Disc 1).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28USA%29%20%28Disc%201%29.zip",
+		"size": "7483007269",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (USA) (Disc 2).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28USA%29%20%28Disc%202%29.zip",
+		"size": "7583517696",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (USA) (Disc 3).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28USA%29%20%28Disc%203%29.zip",
+		"size": "7729501328",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Raiden Fighters Aces (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Raiden%20Fighters%20Aces%20%28Japan%29.zip",
+		"size": "7262621250",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d8ed6968b784c76e6ade017c8ed1a607.jpg"
+	},
+	{
+		"name": "Raiden Fighters Aces (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Raiden%20Fighters%20Aces%20%28USA%29.zip",
+		"size": "7331826336",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d8ed6968b784c76e6ade017c8ed1a607.jpg"
+	},
+	{
+		"name": "Raiden IV (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Raiden%20IV%20%28Japan%29.zip",
+		"size": "7298169543",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6aa0417ebf4b5441cad8f5d05d884bd.jpg"
+	},
+	{
+		"name": "Raiden IV (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Raiden%20IV%20%28USA%29.zip",
+		"size": "7366689285",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6aa0417ebf4b5441cad8f5d05d884bd.jpg"
+	},
+	{
+		"name": "Rambo - The Video Game (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rambo%20-%20The%20Video%20Game%20%28Europe%29.zip",
+		"size": "7173924169",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a4083405c635f593004871629e24e3d7.jpg"
+	},
+	{
+		"name": "Rayman - Raving Rabbids (USA) (En,Fr,De,Es,It,Nl).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rayman%20-%20Raving%20Rabbids%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.zip",
+		"size": "6795681188",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3e358c308368853e1ee163edf300472a.jpg"
+	},
+	{
+		"name": "Record of Agarest War (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Record%20of%20Agarest%20War%20%28USA%29.zip",
+		"size": "6894030882",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28fc5426ded24ab65e86db9ffc2096f3.jpg"
+	},
+	{
+		"name": "Record of Agarest War Zero (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Record%20of%20Agarest%20War%20Zero%20%28USA%29.zip",
+		"size": "6770351162",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28fc5426ded24ab65e86db9ffc2096f3.jpg"
+	},
+	{
+		"name": "Red Dead Redemption (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Dead%20Redemption%20%28Japan%29.zip",
+		"size": "6798429199",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/94f88ceb11d0e2e52a7344dc94648c75.jpg"
+	},
+	{
+		"name": "Red Dead Redemption (World) (En,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Dead%20Redemption%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6800969949",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/94f88ceb11d0e2e52a7344dc94648c75.jpg"
+	},
+	{
+		"name": "Red Dead Redemption - Game of the Year Edition (USA, Europe) (En,Fr,De,Es,It) (Disc 1) (Red Dead Redemption Single Player).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Dead%20Redemption%20-%20Game%20of%20the%20Year%20Edition%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%201%29%20%28Red%20Dead%20Redemption%20Single%20Player%29.zip",
+		"size": "6805497967",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/899f97b3fe5ceee742acfd1d82bc391e.jpg"
+	},
+	{
+		"name": "Red Dead Redemption - Game of the Year Edition (USA, Europe) (En,Fr,De,Es,It) (Disc 2) (Undead Nightmare and Multiplayer).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Dead%20Redemption%20-%20Game%20of%20the%20Year%20Edition%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%202%29%20%28Undead%20Nightmare%20and%20Multiplayer%29.zip",
+		"size": "6892568067",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/899f97b3fe5ceee742acfd1d82bc391e.jpg"
+	},
+	{
+		"name": "Red Dead Redemption - Undead Nightmare (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Dead%20Redemption%20-%20Undead%20Nightmare%20%28Japan%29.zip",
+		"size": "6884046161",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c7824a182ab4abc5fcd7e6a443b73f0d.jpg"
+	},
+	{
+		"name": "Red Dead Redemption - Undead Nightmare (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Dead%20Redemption%20-%20Undead%20Nightmare%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6893012262",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c7824a182ab4abc5fcd7e6a443b73f0d.jpg"
+	},
+	{
+		"name": "Red Faction - Guerrilla (Europe) (Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Guerrilla%20%28Europe%29%20%28Es%2CIt%29.zip",
+		"size": "7184652960",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/19a9c57b672e2ff540c6999fa4bd527d.jpg"
+	},
+	{
+		"name": "Red Faction - Guerrilla (Europe) (Pl,Ru,Cs).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Guerrilla%20%28Europe%29%20%28Pl%2CRu%2CCs%29.zip",
+		"size": "7181926473",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/19a9c57b672e2ff540c6999fa4bd527d.jpg"
+	},
+	{
+		"name": "Red Faction - Guerrilla (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Guerrilla%20%28Germany%29.zip",
+		"size": "7222645130",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/19a9c57b672e2ff540c6999fa4bd527d.jpg"
+	},
+	{
+		"name": "Red Faction - Guerrilla (UK).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Guerrilla%20%28UK%29.zip",
+		"size": "7218934145",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/19a9c57b672e2ff540c6999fa4bd527d.jpg"
+	},
+	{
+		"name": "Red Faction - Guerrilla (USA, Europe) (En,Fr).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Guerrilla%20%28USA%2C%20Europe%29%20%28En%2CFr%29.zip",
+		"size": "7185785650",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/19a9c57b672e2ff540c6999fa4bd527d.jpg"
+	},
+	{
+		"name": "Resident Evil - Operation Raccoon City (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resident%20Evil%20-%20Operation%20Raccoon%20City%20%28Germany%29.zip",
+		"size": "7079919850",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/572494dd9d43f96629bddcbd4102f35f.jpg"
+	},
+	{
+		"name": "Resident Evil - Operation Raccoon City (USA, Europe) (En,Fr,De,Es,It,Pl,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resident%20Evil%20-%20Operation%20Raccoon%20City%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%2CRu%29.zip",
+		"size": "6994173617",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/572494dd9d43f96629bddcbd4102f35f.jpg"
+	},
+	{
+		"name": "Resident Evil - Revelations ~ Biohazard - Revelations - Unveiled Edition (World) (En,Ja,Fr,De,Es,It,Nl,Pt,Pl,Ru).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resident%20Evil%20-%20Revelations%20%7E%20Biohazard%20-%20Revelations%20-%20Unveiled%20Edition%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CPl%2CRu%29.zip",
+		"size": "8416847505",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/52ec1c0cc952d63a8bda67ff969b6968.jpg"
+	},
+	{
+		"name": "Resident Evil 5 ~ Biohazard 5 (World) (En,Ja,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resident%20Evil%205%20%7E%20Biohazard%205%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7215259058",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f44910410bd7cd5713c7dc2dc493ee64.png"
+	},
+	{
+		"name": "Resident Evil 6 (Germany) (Disc 1) (Game Disc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resident%20Evil%206%20%28Germany%29%20%28Disc%201%29%20%28Game%20Disc%29.zip",
+		"size": "8414776991",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c19aa5f575876e11ffc5c2455550a6ee.png"
+	},
+	{
+		"name": "Resident Evil 6 (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru) (Disc 2) (Voice Over Pack).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resident%20Evil%206%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29%20%28Disc%202%29%20%28Voice%20Over%20Pack%29.zip",
+		"size": "7178368669",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c19aa5f575876e11ffc5c2455550a6ee.png"
+	},
+	{
+		"name": "Resonance of Fate (USA, Europe) (En,Ja,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resonance%20of%20Fate%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7359847238",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1cc2352eaf22f31007ed792999f6d5b5.jpg"
+	},
+	{
+		"name": "Ricky Ponting International Cricket 2007 (Australia).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Ricky%20Ponting%20International%20Cricket%202007%20%28Australia%29.zip",
+		"size": "6504002588",
+		"cover_url": ""
+	},
+	{
+		"name": "Ride (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Ride%20%28Europe%29.zip",
+		"size": "7386906299",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9695f11b53cad666be4432d5f9a7e9b0.jpg"
+	},
+	{
+		"name": "Ridge Racer 6 (Europe) (En,Ja,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Ridge%20Racer%206%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6232176739",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d405ba4799c3c7ef483513a23c07aa2c.jpg"
+	},
+	{
+		"name": "Ridge Racer 6 (Japan) (En,Ja,Fr,De,Es,It).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Ridge%20Racer%206%20%28Japan%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6232183589",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d405ba4799c3c7ef483513a23c07aa2c.jpg"
+	},
+	{
+		"name": "Ridge Racer 6 (USA) (En,Ja,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Ridge%20Racer%206%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6232181908",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d405ba4799c3c7ef483513a23c07aa2c.jpg"
+	},
+	{
+		"name": "Rise of Nightmares (Europe, Asia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rise%20of%20Nightmares%20%28Europe%2C%20Asia%29.zip",
+		"size": "8497377944",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6d0e6d729f3f8c75d7fa985c098870af.jpg"
+	},
+	{
+		"name": "Rise of the Argonauts (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rise%20of%20the%20Argonauts%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6641187012",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3e233646283eeca441c1bb02625bf98a.jpg"
+	},
+	{
+		"name": "Rise of the Tomb Raider (Brazil) (En,Nl,Pt,Pl).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rise%20of%20the%20Tomb%20Raider%20%28Brazil%29%20%28En%2CNl%2CPt%2CPl%29.zip",
+		"size": "6623309909",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1980515e2a40690448065e854fe5f6d6.jpg"
+	},
+	{
+		"name": "Rise of the Tomb Raider (Europe) (En,De,It,Nl).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rise%20of%20the%20Tomb%20Raider%20%28Europe%29%20%28En%2CDe%2CIt%2CNl%29.zip",
+		"size": "6630022651",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1980515e2a40690448065e854fe5f6d6.jpg"
+	},
+	{
+		"name": "Rise of the Tomb Raider (USA, Europe) (En,Fr,Es,Nl).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rise%20of%20the%20Tomb%20Raider%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%2CNl%29.zip",
+		"size": "6625051780",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1980515e2a40690448065e854fe5f6d6.jpg"
+	},
+	{
+		"name": "Risen (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Risen%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7171917572",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/60c1cedfd4af78670239984473424814.jpg"
+	},
+	{
+		"name": "Risen (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Risen%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7181101476",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/60c1cedfd4af78670239984473424814.jpg"
+	},
+	{
+		"name": "Risen 2 - Dark Waters (USA, Europe) (En,Fr,De,Es,It,Pl).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Risen%202%20-%20Dark%20Waters%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%29.zip",
+		"size": "7036801502",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c3ef2fab506abe00243a0b8c9bb4868f.jpg"
+	},
+	{
+		"name": "Robert Ludlum's The Bourne Conspiracy (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Robert%20Ludlum%27s%20The%20Bourne%20Conspiracy%20%28Russia%29.zip",
+		"size": "6860556209",
+		"cover_url": ""
+	},
+	{
+		"name": "Robert Ludlum's The Bourne Conspiracy (USA, Europe) (Demo).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Robert%20Ludlum%27s%20The%20Bourne%20Conspiracy%20%28USA%2C%20Europe%29%20%28Demo%29.zip",
+		"size": "7195605246",
+		"cover_url": ""
+	},
+	{
+		"name": "Robert Ludlum's The Bourne Conspiracy (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Robert%20Ludlum%27s%20The%20Bourne%20Conspiracy%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6846945417",
+		"cover_url": ""
+	},
+	{
+		"name": "Robotics;Notes (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Robotics%3BNotes%20%28Japan%29.zip",
+		"size": "8023202545",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c7cf26530bb8638f5449640904f86e7d.jpg"
+	},
+	{
+		"name": "Rock Band (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%20%28Europe%29.zip",
+		"size": "7104295463",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a1d2282208205a6832a37601df840de2.jpg"
+	},
+	{
+		"name": "Rock Band (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%20%28USA%29.zip",
+		"size": "7125578645",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a1d2282208205a6832a37601df840de2.jpg"
+	},
+	{
+		"name": "Rock Band - Country Track Pack (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%20-%20Country%20Track%20Pack%20%28USA%29.zip",
+		"size": "7295931446",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a8c68d1a64d6a2d61330216f2b640bd0.jpg"
+	},
+	{
+		"name": "Rock Band - Song Pack 2 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%20-%20Song%20Pack%202%20%28Europe%29.zip",
+		"size": "7216678628",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a1d2282208205a6832a37601df840de2.jpg"
+	},
+	{
+		"name": "Rock Band - Track Pack Volume 2 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%20-%20Track%20Pack%20Volume%202%20%28USA%29.zip",
+		"size": "7217774750",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/22400d5ae5c451e241c590eb6298e7dc.jpg"
+	},
+	{
+		"name": "Rock Band 2 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%202%20%28Europe%29.zip",
+		"size": "7208221484",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f054cc340f6f7793d92889add9fb5393.jpg"
+	},
+	{
+		"name": "Rock Band 2 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%202%20%28USA%29.zip",
+		"size": "7208177756",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f054cc340f6f7793d92889add9fb5393.jpg"
+	},
+	{
+		"name": "Rock Band 3 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%203%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7134302787",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/86295b14143e2c01dceb07f0f52310da.jpg"
+	},
+	{
+		"name": "Rock Band Track Pack - Classic Rock (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%20Track%20Pack%20-%20Classic%20Rock%20%28USA%29.zip",
+		"size": "7295644729",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6c81176f7e92c7c04ff6cfb8f1a0ed60.jpg"
+	},
+	{
+		"name": "Rock Revolution (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Revolution%20%28Europe%29.zip",
+		"size": "6721357548",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2deed17e813d3c1eb7eb1085ed4ff1f3.png"
+	},
+	{
+		"name": "Rock Revolution (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Revolution%20%28USA%29.zip",
+		"size": "6733165163",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2deed17e813d3c1eb7eb1085ed4ff1f3.png"
+	},
+	{
+		"name": "Rocksmith - All-New 2014 Edition (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rocksmith%20-%20All-New%202014%20Edition%20%28USA%29.zip",
+		"size": "8519893964",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/970f71ac90be02ba17f2085ef0086391.jpg"
+	},
+	{
+		"name": "Rockstar Games Presents Table Tennis (Asia).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rockstar%20Games%20Presents%20Table%20Tennis%20%28Asia%29.zip",
+		"size": "7249586286",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5043803fb976050f4c31b55a2962b8e.jpg"
+	},
+	{
+		"name": "Rockstar Games Presents Table Tennis (Japan) (En,Ja).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rockstar%20Games%20Presents%20Table%20Tennis%20%28Japan%29%20%28En%2CJa%29.zip",
+		"size": "7249662049",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5043803fb976050f4c31b55a2962b8e.jpg"
+	},
+	{
+		"name": "Rockstar Games Presents Table Tennis (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rockstar%20Games%20Presents%20Table%20Tennis%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7249587727",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5043803fb976050f4c31b55a2962b8e.jpg"
+	},
+	{
+		"name": "Rogue Warrior (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rogue%20Warrior%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7171120432",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9eca6659a8b78c13386f85bb3fbb70a2.jpg"
+	},
+	{
+		"name": "Root Double - Before Crime - After Days (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Root%20Double%20-%20Before%20Crime%20-%20After%20Days%20%28Japan%29.zip",
+		"size": "6315547945",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/dc419d018c0eee811e6fd1f65be40846.jpg"
+	},
+	{
+		"name": "Rugby 15 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%2015%20%28Europe%29.zip",
+		"size": "6981002377",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ca7fffd6d41b922bcb4ee4db095b1942.jpg"
+	},
+	{
+		"name": "Rugby Challenge (Australia).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20Challenge%20%28Australia%29.zip",
+		"size": "7326511350",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/43731286f0baebbbc8bc47e5daca7f6d.jpg"
+	},
+	{
+		"name": "Rugby Challenge (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20Challenge%20%28USA%2C%20Europe%29.zip",
+		"size": "7326487136",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/43731286f0baebbbc8bc47e5daca7f6d.jpg"
+	},
+	{
+		"name": "Rugby League Live (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20League%20Live%20%28Europe%29.zip",
+		"size": "6739482804",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9b75cc98cc585e69e1a2c13f8591a1ad.jpg"
+	},
+	{
+		"name": "Rugby League Live 2 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20League%20Live%202%20%28Europe%29.zip",
+		"size": "7259723213",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/20e7cd266e3d9e8f10095961810bded5.jpg"
+	},
+	{
+		"name": "Rugby League Live 3 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20League%20Live%203%20%28Europe%29.zip",
+		"size": "6757838337",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/20e7cd266e3d9e8f10095961810bded5.jpg"
+	},
+	{
+		"name": "Rugby World Cup 2011 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20World%20Cup%202011%20%28USA%2C%20Europe%29.zip",
+		"size": "7319267232",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e7e3efcbcbb1df05ce57c126326665ef.png"
+	},
+	{
+		"name": "Rugby World Cup 2015 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20World%20Cup%202015%20%28Europe%29.zip",
+		"size": "6729588036",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e7e3efcbcbb1df05ce57c126326665ef.png"
+	},
+	{
+		"name": "Rumble Roses XX (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rumble%20Roses%20XX%20%28Japan%29.zip",
+		"size": "6615642483",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8270a91ca239e552633bd323d8e5ac19.jpg"
+	},
+	{
+		"name": "Rumble Roses XX (USA) (En,Ja).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rumble%20Roses%20XX%20%28USA%29%20%28En%2CJa%29.zip",
+		"size": "6624814459",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8270a91ca239e552633bd323d8e5ac19.jpg"
+	},
+	{
+		"name": "Red Faction - Guerrilla (Europe) (En,Fr,Es,It,Nl) (Demo).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Guerrilla%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%2CNl%29%20%28Demo%29.zip",
+		"size": "7326418922",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/19a9c57b672e2ff540c6999fa4bd527d.jpg"
+	},
+	{
+		"name": "Radirgy Noa Massive (Japan) (En,Ja).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Radirgy%20Noa%20Massive%20%28Japan%29%20%28En%2CJa%29.zip",
+		"size": "7327078621",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5e4a226f7c70e803f9637faff41a11cc.png"
+	},
+	{
+		"name": "R.U.S.E. (USA, Europe) (En,Fr,De,Es,It,Pl).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/R.U.S.E.%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%29.zip",
+		"size": "7139874158",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ed9487970298632234c8cac97d8d4cf5.jpg"
+	},
+	{
+		"name": "Resident Evil 6 ~ Biohazard 6 (World) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru) (Disc 1) (Game).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resident%20Evil%206%20%7E%20Biohazard%206%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29%20%28Disc%201%29%20%28Game%29.zip",
+		"size": "8414778588",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c19aa5f575876e11ffc5c2455550a6ee.png"
+	},
+	{
+		"name": "Risen 3 - Titan Lords (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Risen%203%20-%20Titan%20Lords%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6751364093",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9484d3d801e7a0c0cbf0db0f64fbfabe.jpg"
+	},
+	{
+		"name": "Rock Band - Metal Track Pack (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%20-%20Metal%20Track%20Pack%20%28USA%29.zip",
+		"size": "7299472392",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b972a4afdf08ee11d48ee99aee43f28d.png"
+	},
+	{
+		"name": "Rumble Roses XX (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rumble%20Roses%20XX%20%28Europe%29.zip",
+		"size": "6069158080",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8270a91ca239e552633bd323d8e5ac19.jpg"
+	},
+	{
+		"name": "Raven Squad (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Raven%20Squad%20%28USA%2C%20Europe%29.zip",
+		"size": "7363743527",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8c5a6a748263c05bfaec92982dbd56b5.jpg"
+	},
+	{
+		"name": "Remember Me (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Remember%20Me%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29.zip",
+		"size": "8464440760",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9e4d3382089cddc44b20a225706d76a3.jpg"
+	},
+	{
+		"name": "Rayman Origins (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rayman%20Origins%20%28Europe%29.zip",
+		"size": "7983249059",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cb1a716a70ad58a2f02792dcc8db2039.jpg"
+	},
+	{
+		"name": "Rise of Nightmares (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rise%20of%20Nightmares%20%28USA%29.zip",
+		"size": "8497381294",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6d0e6d729f3f8c75d7fa985c098870af.jpg"
+	},
+	{
+		"name": "Rayman Origins (USA, Europe) (En,Fr,De,Es,It,Nl,Pt).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rayman%20Origins%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%29.zip",
+		"size": "7982543075",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cb1a716a70ad58a2f02792dcc8db2039.jpg"
+	},
+	{
+		"name": "Rabbids - Alive & Kicking (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Sv,No,Da,Pl).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rabbids%20-%20Alive%20%26%20Kicking%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CSv%2CNo%2CDa%2CPl%29.zip",
+		"size": "7124984165",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3b7c737704cf13a5bbb541faa696aaef.jpg"
+	},
+	{
+		"name": "Rapala Fishing Frenzy 2009 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rapala%20Fishing%20Frenzy%202009%20%28USA%2C%20Europe%29.zip",
+		"size": "7248350317",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8214ac3e670e97329e847e54e5f04503.jpg"
+	},
+	{
+		"name": "Rapala Pro Bass Fishing (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rapala%20Pro%20Bass%20Fishing%20%28USA%2C%20Europe%29.zip",
+		"size": "7253945651",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6fcd254290dd13795650b06b632ec3aa.jpg"
+	},
+	{
+		"name": "Rapala Tournament Fishing! (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rapala%20Tournament%20Fishing%21%20%28USA%29.zip",
+		"size": "7225156985",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/10b97ea04e8310fcfc430c96d808a50f.jpg"
+	},
+	{
+		"name": "Ride to Hell - Retribution (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Ride%20to%20Hell%20-%20Retribution%20%28USA%2C%20Europe%29.zip",
+		"size": "8535049401",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9695f11b53cad666be4432d5f9a7e9b0.jpg"
+	},
+	{
+		"name": "Rango (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rango%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6972381579",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fa3d3f315436b513af5d4b02be7763c5.png"
+	},
+	{
+		"name": "Rapala for Kinect (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rapala%20for%20Kinect%20%28USA%2C%20Europe%29.zip",
+		"size": "7321973980",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/25dabe7afc47a1c7ddf48bd07663103a.jpg"
+	},
+	{
+		"name": "Rayman Legends (USA, Europe) (En,Fr,De,Es,It,Nl,Pt,Fi).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rayman%20Legends%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPt%2CFi%29.zip",
+		"size": "8096243320",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/aa01df8e6c2526116e1a7eab3f634de8.jpg"
+	},
+	{
+		"name": "Ridge Racer Unbounded (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Ridge%20Racer%20Unbounded%20%28USA%2C%20Europe%29.zip",
+		"size": "8668460403",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/82e545aa1c7fc5d310aa42a8834a33ca.jpg"
+	},
+	{
+		"name": "Rio (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rio%20%28USA%2C%20Europe%29.zip",
+		"size": "7203529209",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e65ba43826bdd66f9476e8c5f9e1515c.jpg"
+	},
+	{
+		"name": "Rabbids Invasion - The Interactive TV Show (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rabbids%20Invasion%20-%20The%20Interactive%20TV%20Show%20%28USA%29.zip",
+		"size": "6571101525",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f00bec00a96d7114ee4d440e70565fdc.jpg"
+	},
+	{
+		"name": "Royaumes D'Amalur, Les - Reckoning (France).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Royaumes%20D%27Amalur%2C%20Les%20-%20Reckoning%20%28France%29.zip",
+		"size": "8524353331",
+		"cover_url": ""
+	},
+	{
+		"name": "Resident Evil - Revelations 2 (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Resident%20Evil%20-%20Revelations%202%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CKo%2CPl%2CRu%29.zip",
+		"size": "8250541772",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e67eecf0ca844bd510ca62420eb53769.jpg"
+	},
+	{
+		"name": "Rugby Challenge 3 (Australia) (En,Fr,Es,It).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20Challenge%203%20%28Australia%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "7334816322",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9a3ed5914f2320678e0bbd0f3df855a6.jpg"
+	},
+	{
+		"name": "Rage (Russia) (Disc 1).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Russia%29%20%28Disc%201%29.zip",
+		"size": "7524467355",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Rage (Russia) (Disc 2).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Russia%29%20%28Disc%202%29.zip",
+		"size": "7617726324",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "R.U.S.E. (World) (Beta) (2010-07-27).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_r/R.U.S.E.%20%28World%29%20%28Beta%29%20%282010-07-27%29.zip",
+		"size": "4072351719",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ed9487970298632234c8cac97d8d4cf5.jpg"
+	},
+	{
+		"name": "Red Faction - Armageddon (World) (Beta) (2011-03-17).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Armageddon%20%28World%29%20%28Beta%29%20%282011-03-17%29.zip",
+		"size": "6112724616",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/81967b20de7d92c60988b05dde369ed6.jpg"
+	},
+	{
+		"name": "Rise of the Tomb Raider (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rise%20of%20the%20Tomb%20Raider%20%28Russia%29.zip",
+		"size": "6626703479",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1980515e2a40690448065e854fe5f6d6.jpg"
+	},
+	{
+		"name": "Red Faction - Armageddon (World) (En,Fr,De,Es,It,Ru).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Armageddon%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.zip",
+		"size": "7193201390",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/81967b20de7d92c60988b05dde369ed6.jpg"
+	},
+	{
+		"name": "Rage (Russia) (Disc 3).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rage%20%28Russia%29%20%28Disc%203%29.zip",
+		"size": "7757245034",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/748a516769a5b4377bd4d2febd8b452e.jpg"
+	},
+	{
+		"name": "Red Faction - Armageddon (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Faction%20-%20Armageddon%20%28Japan%29.zip",
+		"size": "7193442350",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/81967b20de7d92c60988b05dde369ed6.jpg"
+	},
+	{
+		"name": "Rocksmith - All-New 2014 Edition (Japan, Europe).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rocksmith%20-%20All-New%202014%20Edition%20%28Japan%2C%20Europe%29.zip",
+		"size": "8520113240",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/970f71ac90be02ba17f2085ef0086391.jpg"
+	},
+	{
+		"name": "Rayman Origins (Russia) (Pl,Ru).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rayman%20Origins%20%28Russia%29%20%28Pl%2CRu%29.zip",
+		"size": "7982788126",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cb1a716a70ad58a2f02792dcc8db2039.jpg"
+	},
+	{
+		"name": "Rock Band - Country Track Pack 2 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20Band%20-%20Country%20Track%20Pack%202%20%28USA%29.zip",
+		"size": "7290498690",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9327d9dae603badebca6b46805a54fbe.jpg"
+	},
+	{
+		"name": "Rocksmith (World) (En,Ja,Fr,De,Es,It,Nl).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rocksmith%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%29.zip",
+		"size": "8656060348",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/970f71ac90be02ba17f2085ef0086391.jpg"
+	},
+	{
+		"name": "Rock of the Dead (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rock%20of%20the%20Dead%20%28USA%29.zip",
+		"size": "6210513650",
+		"cover_url": ""
+	},
+	{
+		"name": "Rocksmith (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rocksmith%20%28USA%29.zip",
+		"size": "8656944285",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/970f71ac90be02ba17f2085ef0086391.jpg"
+	},
+	{
+		"name": "Rugby League Live 2 - World Cup Edition (Australia).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Rugby%20League%20Live%202%20-%20World%20Cup%20Edition%20%28Australia%29.zip",
+		"size": "7251629328",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9b75cc98cc585e69e1a2c13f8591a1ad.jpg"
+	},
+	{
+		"name": "Red Dead Redemption - Complete Edition (Japan) (Disc 1) (Single Player).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Dead%20Redemption%20-%20Complete%20Edition%20%28Japan%29%20%28Disc%201%29%20%28Single%20Player%29.zip",
+		"size": "6804505890",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/94f88ceb11d0e2e52a7344dc94648c75.jpg"
+	},
+	{
+		"name": "Red Dead Redemption - Complete Edition (Japan) (Disc 2) (Red Dead Redemption - Undead Nightmare & Multiplayer).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_r/Red%20Dead%20Redemption%20-%20Complete%20Edition%20%28Japan%29%20%28Disc%202%29%20%28Red%20Dead%20Redemption%20-%20Undead%20Nightmare%20%26%20Multiplayer%29.zip",
+		"size": "6891955232",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/94f88ceb11d0e2e52a7344dc94648c75.jpg"
+	}
+]

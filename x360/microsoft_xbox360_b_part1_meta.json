@@ -1,0 +1,793 @@
+[
+	{
+		"name": "Back to the Future - The Game - 30th Anniversary Edition (USA) (En,Fr,De).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Back%20to%20the%20Future%20-%20The%20Game%20-%2030th%20Anniversary%20Edition%20%28USA%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "7325245305",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/db19a2c5e603aa602ca3d3dd682818ec.jpg"
+	},
+	{
+		"name": "Backbreaker (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Backbreaker%20%28USA%2C%20Europe%29.zip",
+		"size": "7272424665",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/34db259d64a760d86fb244d33e543b0e.jpg"
+	},
+	{
+		"name": "Baja - Edge of Control (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Baja%20-%20Edge%20of%20Control%20%28USA%29.zip",
+		"size": "7286063838",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e82a4902b36c761dfeeab331676abdde.jpg"
+	},
+	{
+		"name": "Bakugan - Battle Brawlers (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bakugan%20-%20Battle%20Brawlers%20%28USA%29.zip",
+		"size": "6000180737",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c843481f52d8eeb5c03a8cbbf48355d7.png"
+	},
+	{
+		"name": "Bakugan - Defenders of the Core (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bakugan%20-%20Defenders%20of%20the%20Core%20%28USA%29.zip",
+		"size": "6995675305",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/830bb15ba510ca9a2cfc6e698bf86124.jpg"
+	},
+	{
+		"name": "Banjo-Kazooie - Nuts & Bolts (Europe) (En,Ja,Fr,De,Es,It,Nl,Sv,No,Zh,Ko,Pl,Ru,Cs).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Banjo-Kazooie%20-%20Nuts%20%26%20Bolts%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CZh%2CKo%2CPl%2CRu%2CCs%29.zip",
+		"size": "5929764135",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/17faa600670ae46a32ff83f76e83806a.png"
+	},
+	{
+		"name": "Banjo-Kazooie - Nuts & Bolts (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Banjo-Kazooie%20-%20Nuts%20%26%20Bolts%20%28USA%29%20%28Demo%29.zip",
+		"size": "7108976054",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/17faa600670ae46a32ff83f76e83806a.png"
+	},
+	{
+		"name": "Banjo-Kazooie - Nuts & Bolts (USA) (En,Ja,Fr,De,Es,It,Nl,Sv,No,Zh,Ko,Pl,Ru,Cs).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Banjo-Kazooie%20-%20Nuts%20%26%20Bolts%20%28USA%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%2CNo%2CZh%2CKo%2CPl%2CRu%2CCs%29.zip",
+		"size": "5929757327",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/17faa600670ae46a32ff83f76e83806a.png"
+	},
+	{
+		"name": "Barbie & Her Sisters - Puppy Rescue (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Barbie%20%26%20Her%20Sisters%20-%20Puppy%20Rescue%20%28USA%29.zip",
+		"size": "6897049873",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1873edcf20216fc0c3d9300c5675ed06.jpg"
+	},
+	{
+		"name": "Batman - Arkham Asylum - Game of the Year Edition (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20Asylum%20-%20Game%20of%20the%20Year%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7203340216",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/55f6a90e85b282a0798ba2f8321dbe6a.jpg"
+	},
+	{
+		"name": "Batman - Arkham Asylum - Game of the Year Edition (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20Asylum%20-%20Game%20of%20the%20Year%20Edition%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7203337226",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/55f6a90e85b282a0798ba2f8321dbe6a.jpg"
+	},
+	{
+		"name": "Batman - Arkham Asylum (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20Asylum%20%28Japan%29.zip",
+		"size": "7249211958",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/69fd92bd85b2c2d1267e63ff1df624ae.jpg"
+	},
+	{
+		"name": "Batman - Arkham Asylum (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20Asylum%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7220398794",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/69fd92bd85b2c2d1267e63ff1df624ae.jpg"
+	},
+	{
+		"name": "Batman - Arkham City - Game of the Year Edition (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru) (Disc 1).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20City%20-%20Game%20of%20the%20Year%20Edition%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CKo%2CPl%2CRu%29%20%28Disc%201%29.zip",
+		"size": "8519209167",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3423734808e5824a84f21f2a6f19a380.jpg"
+	},
+	{
+		"name": "Batman - Arkham City - Game of the Year Edition (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru) (Disc 2).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20City%20-%20Game%20of%20the%20Year%20Edition%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CKo%2CPl%2CRu%29%20%28Disc%202%29.zip",
+		"size": "8555954465",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3423734808e5824a84f21f2a6f19a380.jpg"
+	},
+	{
+		"name": "Batman - Arkham City (World) (En,Ja,Fr,De,Es,It,Pt,Ko,Pl,Ru).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20City%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CKo%2CPl%2CRu%29.zip",
+		"size": "8519275412",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bfc205b508e5db258232dd4fe426987b.jpg"
+	},
+	{
+		"name": "Batman - Arkham Origins (Brazil) (En,Es,Pt) (Disco 1).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20Origins%20%28Brazil%29%20%28En%2CEs%2CPt%29%20%28Disco%201%29.zip",
+		"size": "8548337415",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2a17dafef6f0b54770c97b59b51e28e2.jpg"
+	},
+	{
+		"name": "Batman - Arkham Origins (Brazil) (En,Es,Pt) (Disco 2).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20Origins%20%28Brazil%29%20%28En%2CEs%2CPt%29%20%28Disco%202%29.zip",
+		"size": "8402917549",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2a17dafef6f0b54770c97b59b51e28e2.jpg"
+	},
+	{
+		"name": "Batman - Arkham Origins (USA, Europe) (En,Fr,De,Es,It,Ko,Pl,Ru) (Disc 1).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20Origins%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CKo%2CPl%2CRu%29%20%28Disc%201%29.zip",
+		"size": "8537155408",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2a17dafef6f0b54770c97b59b51e28e2.jpg"
+	},
+	{
+		"name": "Batman - Arkham Origins (USA, Europe) (En,Fr,De,Es,It,Ko,Pl,Ru) (Disc 2).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20Arkham%20Origins%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CKo%2CPl%2CRu%29%20%28Disc%202%29.zip",
+		"size": "8255963271",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2a17dafef6f0b54770c97b59b51e28e2.jpg"
+	},
+	{
+		"name": "Batman - The Telltale Series (USA) (En,Fr,De,Es,Pt,Zh,Ru).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Batman%20-%20The%20Telltale%20Series%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CPt%2CZh%2CRu%29.zip",
+		"size": "7386943265",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/55fecc00cb1bada1cdc53226f2a1661a.png"
+	},
+	{
+		"name": "Battle Fantasia (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battle%20Fantasia%20%28Europe%29.zip",
+		"size": "7105032034",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1427a571b83756051f2a86121fb78a9f.jpg"
+	},
+	{
+		"name": "Battle Fantasia (USA) (En,Ja).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battle%20Fantasia%20%28USA%29%20%28En%2CJa%29.zip",
+		"size": "7271105633",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1427a571b83756051f2a86121fb78a9f.jpg"
+	},
+	{
+		"name": "Battle vs. Chess (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battle%20vs.%20Chess%20%28Europe%29.zip",
+		"size": "7174545538",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5c3fd6f239bbbd47b94fb424c8827b2e.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6855090623",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c9fd7a90e9a62c6fb2ec4ad91fa9dc1c.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company (Europe) (Gold Edition).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%20%28Europe%29%20%28Gold%20Edition%29.zip",
+		"size": "6842622361",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c9fd7a90e9a62c6fb2ec4ad91fa9dc1c.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%20%28Japan%29.zip",
+		"size": "6846425347",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c9fd7a90e9a62c6fb2ec4ad91fa9dc1c.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company (USA) (En,Fr).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%20%28USA%29%20%28En%2CFr%29.zip",
+		"size": "6858679014",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c9fd7a90e9a62c6fb2ec4ad91fa9dc1c.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company 2 (Europe) (En,Ja,Fr,De,Es,It,Pl,Ru) (Limited Edition).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%202%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPl%2CRu%29%20%28Limited%20Edition%29.zip",
+		"size": "7059679548",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d0d486f06c0b0cc28c3cf51bb0df648a.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company 2 (Europe) (En,Ja,Fr,De,Es,It,Pl,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%202%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPl%2CRu%29.zip",
+		"size": "7059685268",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d0d486f06c0b0cc28c3cf51bb0df648a.jpg"
+	},
+	{
+		"name": "Battlefield 2 - Modern Combat (Europe) (En,Nl,Sv).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%202%20-%20Modern%20Combat%20%28Europe%29%20%28En%2CNl%2CSv%29.zip",
+		"size": "6635723786",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3ba4b7cf41d02ea083dbc80a56c4fbd7.jpg"
+	},
+	{
+		"name": "Battlefield 2 - Modern Combat (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%202%20-%20Modern%20Combat%20%28Germany%29.zip",
+		"size": "6612475022",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3ba4b7cf41d02ea083dbc80a56c4fbd7.jpg"
+	},
+	{
+		"name": "Battlefield 2 - Modern Combat (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%202%20-%20Modern%20Combat%20%28Italy%29.zip",
+		"size": "6613602573",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3ba4b7cf41d02ea083dbc80a56c4fbd7.jpg"
+	},
+	{
+		"name": "Battlefield 2 - Modern Combat (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%202%20-%20Modern%20Combat%20%28Japan%29.zip",
+		"size": "6636715479",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3ba4b7cf41d02ea083dbc80a56c4fbd7.jpg"
+	},
+	{
+		"name": "Battlefield 2 - Modern Combat (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%202%20-%20Modern%20Combat%20%28USA%29.zip",
+		"size": "6636543897",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3ba4b7cf41d02ea083dbc80a56c4fbd7.jpg"
+	},
+	{
+		"name": "Battlefield 3 (Japan, Korea) (En,Ja,Zh,Ko) (Disc 1) (Multiplay-COOP).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%203%20%28Japan%2C%20Korea%29%20%28En%2CJa%2CZh%2CKo%29%20%28Disc%201%29%20%28Multiplay-COOP%29.zip",
+		"size": "7947793785",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ed695254285a3b7379aa3e2694489e3.jpg"
+	},
+	{
+		"name": "Battlefield 3 (Japan, Korea) (En,Ja,Zh,Ko) (Disc 2) (Single-Play).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%203%20%28Japan%2C%20Korea%29%20%28En%2CJa%2CZh%2CKo%29%20%28Disc%202%29%20%28Single-Play%29.zip",
+		"size": "8127405524",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ed695254285a3b7379aa3e2694489e3.jpg"
+	},
+	{
+		"name": "Battlefield 4 (Japan) (Disc 1).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%204%20%28Japan%29%20%28Disc%201%29.zip",
+		"size": "8540990068",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/771dd529ffdd3fda1a93ad0659a99bba.jpg"
+	},
+	{
+		"name": "Battlefield 4 (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 1).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%204%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%2CCs%29%20%28Disc%201%29.zip",
+		"size": "8525960628",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/771dd529ffdd3fda1a93ad0659a99bba.jpg"
+	},
+	{
+		"name": "Battlefield 4 (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru,Cs) (Disc 2).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%204%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%2CCs%29%20%28Disc%202%29.zip",
+		"size": "8352060977",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/771dd529ffdd3fda1a93ad0659a99bba.jpg"
+	},
+	{
+		"name": "Battlefield Hardline (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru) (Disc 1) (Install-Multiplayer).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20Hardline%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29%20%28Disc%201%29%20%28Install-Multiplayer%29.zip",
+		"size": "8523319409",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/22713a1af06dadd0d61f6aff838e613f.jpg"
+	},
+	{
+		"name": "Battlefield Hardline (USA, Europe) (En,Ja,Fr,De,Es,It,Pt,Pl,Ru) (Disc 2) (Single Player).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20Hardline%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29%20%28Disc%202%29%20%28Single%20Player%29.zip",
+		"size": "8316796088",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/22713a1af06dadd0d61f6aff838e613f.jpg"
+	},
+	{
+		"name": "Battlestations - Midway (USA, Europe) (En,Fr,De,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlestations%20-%20Midway%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CIt%29.zip",
+		"size": "7217024818",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/dffe2f9dbb551efe6e610f4a77c508e9.jpg"
+	},
+	{
+		"name": "Bayonetta (Japan) (En,Ja,Fr,De,Es,It).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bayonetta%20%28Japan%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6781572766",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8cbebba5ae8eb3cb276021b630e21fbb.jpg"
+	},
+	{
+		"name": "Bayonetta (USA, Europe) (En,Ja,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bayonetta%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6781607373",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8cbebba5ae8eb3cb276021b630e21fbb.jpg"
+	},
+	{
+		"name": "Beatles, The - Rock Band + Rock Band 2 (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Beatles%2C%20The%20-%20Rock%20Band%20%2B%20Rock%20Band%202%20%28USA%29%20%28Demo%29.zip",
+		"size": "7275215441",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c1474d7b98a1150c6f0a3044f89f7982.jpg"
+	},
+	{
+		"name": "Beautiful Katamari (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Beautiful%20Katamari%20%28Europe%29.zip",
+		"size": "6009411686",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e9618cc0c82345ee0f8e985221d44ecf.jpg"
+	},
+	{
+		"name": "Beautiful Katamari (USA) (En,Ja).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Beautiful%20Katamari%20%28USA%29%20%28En%2CJa%29.zip",
+		"size": "6009402801",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e9618cc0c82345ee0f8e985221d44ecf.jpg"
+	},
+	{
+		"name": "Beautiful Katamari Damacy (Japan, Asia) (En,Ja).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Beautiful%20Katamari%20Damacy%20%28Japan%2C%20Asia%29%20%28En%2CJa%29.zip",
+		"size": "6009398708",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e9618cc0c82345ee0f8e985221d44ecf.jpg"
+	},
+	{
+		"name": "Beijing 2008 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Beijing%202008%20%28Japan%29.zip",
+		"size": "7095427280",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5f3e38d694b845e92a1307311157b51.jpg"
+	},
+	{
+		"name": "Bejeweled 3 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bejeweled%203%20%28Europe%29.zip",
+		"size": "7329363413",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7765222865aba54a2e22deac2ef42606.jpg"
+	},
+	{
+		"name": "Biggest Loser, The - Ultimate Workout (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Biggest%20Loser%2C%20The%20-%20Ultimate%20Workout%20%28USA%2C%20Europe%29.zip",
+		"size": "7299255218",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1d7237bf7d09810fe727e5e2db8242d4.jpg"
+	},
+	{
+		"name": "Bigs 2, The (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bigs%202%2C%20The%20%28USA%29.zip",
+		"size": "6949679685",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/da236841afbb631f33172a5d6803bf39.jpg"
+	},
+	{
+		"name": "Bigs, The (Asia).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bigs%2C%20The%20%28Asia%29.zip",
+		"size": "5442190253",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/407207ae5c306f175ca280146155b08b.jpg"
+	},
+	{
+		"name": "Binary Domain (Germany) (En,De).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Binary%20Domain%20%28Germany%29%20%28En%2CDe%29.zip",
+		"size": "7442197204",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e2a889f8c757fd75d23466592038a501.jpg"
+	},
+	{
+		"name": "Binary Domain (Italy) (En,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Binary%20Domain%20%28Italy%29%20%28En%2CIt%29.zip",
+		"size": "7444876436",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e2a889f8c757fd75d23466592038a501.jpg"
+	},
+	{
+		"name": "Binary Domain (Japan, Europe) (En,Ja).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Binary%20Domain%20%28Japan%2C%20Europe%29%20%28En%2CJa%29.zip",
+		"size": "7398414587",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e2a889f8c757fd75d23466592038a501.jpg"
+	},
+	{
+		"name": "Binary Domain (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Binary%20Domain%20%28USA%29.zip",
+		"size": "7442597779",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e2a889f8c757fd75d23466592038a501.jpg"
+	},
+	{
+		"name": "Biohazard - Operation Raccoon City (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Biohazard%20-%20Operation%20Raccoon%20City%20%28Japan%29.zip",
+		"size": "7073443439",
+		"cover_url": ""
+	},
+	{
+		"name": "Bionic Commando (USA, Europe) (En,Fr,De,Es,It,Ko).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bionic%20Commando%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CKo%29.zip",
+		"size": "6816433035",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d7e1b0c893d5c87ad54bb54e750d61e2.png"
+	},
+	{
+		"name": "BioShock - Ultimate Rapture Edition (USA) (BioShock - Bonus Content).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%20-%20Ultimate%20Rapture%20Edition%20%28USA%29%20%28BioShock%20-%20Bonus%20Content%29.zip",
+		"size": "7281434609",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/01c050dbc3b37794507091493d6adac4.jpg"
+	},
+	{
+		"name": "BioShock - Ultimate Rapture Edition (USA) (BioShock 2 - Bonus Content).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%20-%20Ultimate%20Rapture%20Edition%20%28USA%29%20%28BioShock%202%20-%20Bonus%20Content%29.zip",
+		"size": "7091935476",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/01c050dbc3b37794507091493d6adac4.jpg"
+	},
+	{
+		"name": "BioShock (Germany) (En,De).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%20%28Germany%29%20%28En%2CDe%29.zip",
+		"size": "7067740568",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/01c050dbc3b37794507091493d6adac4.jpg"
+	},
+	{
+		"name": "BioShock (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%20%28Japan%29.zip",
+		"size": "7073474427",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/01c050dbc3b37794507091493d6adac4.jpg"
+	},
+	{
+		"name": "BioShock (World) (En,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7052291648",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/01c050dbc3b37794507091493d6adac4.jpg"
+	},
+	{
+		"name": "BioShock 2 (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6959075797",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c0f08094da979791e461b24cb90efa7.jpg"
+	},
+	{
+		"name": "BioShock 2 (USA, Europe) (En,Fr,Es).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%202%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "6958698849",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c0f08094da979791e461b24cb90efa7.jpg"
+	},
+	{
+		"name": "Battle Fantasia (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battle%20Fantasia%20%28Japan%29.zip",
+		"size": "7286425316",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1427a571b83756051f2a86121fb78a9f.jpg"
+	},
+	{
+		"name": "Battlefield 4 (Japan) (Disc 2).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%204%20%28Japan%29%20%28Disc%202%29.zip",
+		"size": "8410794473",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/771dd529ffdd3fda1a93ad0659a99bba.jpg"
+	},
+	{
+		"name": "Backyard Sports - Rookie Rush (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Backyard%20Sports%20-%20Rookie%20Rush%20%28USA%29.zip",
+		"size": "7348347952",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/71b71996b8700cc1c67b1531df5850dd.jpg"
+	},
+	{
+		"name": "Backyard Sports - Sandlot Sluggers (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Backyard%20Sports%20-%20Sandlot%20Sluggers%20%28USA%29.zip",
+		"size": "7358366572",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2af8c75fbb8237a1708c3dd1bb9f5a55.jpg"
+	},
+	{
+		"name": "Battlefield 2 - Modern Combat (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%202%20-%20Modern%20Combat%20%28Spain%29.zip",
+		"size": "6611275547",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3ba4b7cf41d02ea083dbc80a56c4fbd7.jpg"
+	},
+	{
+		"name": "Bejeweled 3 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bejeweled%203%20%28USA%29.zip",
+		"size": "7342194784",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7765222865aba54a2e22deac2ef42606.jpg"
+	},
+	{
+		"name": "Binary Domain (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Binary%20Domain%20%28Spain%29.zip",
+		"size": "7438925189",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e2a889f8c757fd75d23466592038a501.jpg"
+	},
+	{
+		"name": "Band Hero (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Band%20Hero%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6972633258",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b8951d5af7d34ac47f5bb5ba3d6fa554.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company 2 (USA, Korea) (En,Fr).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%202%20%28USA%2C%20Korea%29%20%28En%2CFr%29.zip",
+		"size": "7059680746",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d0d486f06c0b0cc28c3cf51bb0df648a.jpg"
+	},
+	{
+		"name": "Battlestations - Midway (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlestations%20-%20Midway%20%28Japan%29.zip",
+		"size": "7220851750",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/dffe2f9dbb551efe6e610f4a77c508e9.jpg"
+	},
+	{
+		"name": "Bionic Commando (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bionic%20Commando%20%28Japan%29.zip",
+		"size": "6792347338",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d7e1b0c893d5c87ad54bb54e750d61e2.png"
+	},
+	{
+		"name": "Beowulf - The Game (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Beowulf%20-%20The%20Game%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6614927599",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/39933abc7645fb4ff651972b90c9be6f.jpg"
+	},
+	{
+		"name": "BioShock 2 (Korea) (En,Ko).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%202%20%28Korea%29%20%28En%2CKo%29.zip",
+		"size": "6940582935",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c0f08094da979791e461b24cb90efa7.jpg"
+	},
+	{
+		"name": "BandFuse - Rock Legends (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BandFuse%20-%20Rock%20Legends%20%28USA%29.zip",
+		"size": "7243039732",
+		"cover_url": ""
+	},
+	{
+		"name": "Battlefield - Bad Company (USA) (Gold Edition).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%20%28USA%29%20%28Gold%20Edition%29.zip",
+		"size": "6846219705",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c9fd7a90e9a62c6fb2ec4ad91fa9dc1c.jpg"
+	},
+	{
+		"name": "Ben 10 - Omniverse (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Ben%2010%20-%20Omniverse%20%28USA%29.zip",
+		"size": "6847515369",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9f928ca0ba4d12e922d966fedfca2564.jpg"
+	},
+	{
+		"name": "Battlefield 3 (USA, Europe) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru) (Disc 1) (Multiplayer-Co-Op).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%203%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%29%20%28Disc%201%29%20%28Multiplayer-Co-Op%29.zip",
+		"size": "7918881951",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ed695254285a3b7379aa3e2694489e3.jpg"
+	},
+	{
+		"name": "Battlefield 3 (USA, Europe) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru) (Disc 2) (Single-Player Campaign).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%203%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%29%20%28Disc%202%29%20%28Single-Player%20Campaign%29.zip",
+		"size": "8098490731",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ed695254285a3b7379aa3e2694489e3.jpg"
+	},
+	{
+		"name": "Ben 10 - Galactic Racing (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Ben%2010%20-%20Galactic%20Racing%20%28USA%2C%20Europe%29.zip",
+		"size": "7085255719",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2866bc04de1116ee627a61a76e5c93d1.jpg"
+	},
+	{
+		"name": "BioShock 2 (Japan) (En,Ja).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%202%20%28Japan%29%20%28En%2CJa%29.zip",
+		"size": "6964061373",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c0f08094da979791e461b24cb90efa7.jpg"
+	},
+	{
+		"name": "Ben 10 - Omniverse 2 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Ben%2010%20-%20Omniverse%202%20%28USA%2C%20Europe%29.zip",
+		"size": "6982039466",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/93dbdd46d47f864188b15babf18ba891.jpg"
+	},
+	{
+		"name": "Bass Pro Shops - The Hunt (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bass%20Pro%20Shops%20-%20The%20Hunt%20%28USA%29.zip",
+		"size": "6148081009",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72a50273ae55713abf42b23faa5ecb12.jpg"
+	},
+	{
+		"name": "Bass Pro Shops - The Strike (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bass%20Pro%20Shops%20-%20The%20Strike%20%28USA%29.zip",
+		"size": "6064624407",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/43012f2efa2a7d5ba9abb623939dd4c3.jpg"
+	},
+	{
+		"name": "Ben 10 - Alien Force - Vilgax Attacks (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Ben%2010%20-%20Alien%20Force%20-%20Vilgax%20Attacks%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6489893169",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cff11475dd86920e753927284e4f3156.jpg"
+	},
+	{
+		"name": "BioShock Infinite - The Complete Edition - Bonus Content Disc (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%20Infinite%20-%20The%20Complete%20Edition%20-%20Bonus%20Content%20Disc%20%28USA%29.zip",
+		"size": "8202588253",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b937a56ac2082006f7b0a40ab60fe958.jpg"
+	},
+	{
+		"name": "Battlestations - Pacific (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlestations%20-%20Pacific%20%28Japan%29.zip",
+		"size": "7204488346",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/92b2b4996fbc9d29e1436a916e1be6dc.jpg"
+	},
+	{
+		"name": "Battlestations - Pacific (USA) (Beta) (2009-03-12).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlestations%20-%20Pacific%20%28USA%29%20%28Beta%29%20%282009-03-12%29.zip",
+		"size": "5139727728",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/92b2b4996fbc9d29e1436a916e1be6dc.jpg"
+	},
+	{
+		"name": "Bayonetta (USA) (Beta) (2009-11-18).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bayonetta%20%28USA%29%20%28Beta%29%20%282009-11-18%29.zip",
+		"size": "6687160937",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8cbebba5ae8eb3cb276021b630e21fbb.jpg"
+	},
+	{
+		"name": "BioShock 2 (World) (En,Fr,Es) (Beta) (2009-11-30).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%202%20%28World%29%20%28En%2CFr%2CEs%29%20%28Beta%29%20%282009-11-30%29.zip",
+		"size": "5207783772",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c0f08094da979791e461b24cb90efa7.jpg"
+	},
+	{
+		"name": "BioShock 2 (World) (En,Fr,Es) (Beta) (2009-12-16).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%202%20%28World%29%20%28En%2CFr%2CEs%29%20%28Beta%29%20%282009-12-16%29.zip",
+		"size": "6405959707",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9c0f08094da979791e461b24cb90efa7.jpg"
+	},
+	{
+		"name": "Beatles, The - Rock Band (World).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Beatles%2C%20The%20-%20Rock%20Band%20%28World%29.zip",
+		"size": "7029048578",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c1474d7b98a1150c6f0a3044f89f7982.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company 2 (Japan) (En,Ja,Fr,De,Es,It,Pl,Ru).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%202%20%28Japan%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CPl%2CRu%29.zip",
+		"size": "7059683900",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d0d486f06c0b0cc28c3cf51bb0df648a.jpg"
+	},
+	{
+		"name": "Banjo-Kazooie - Nuts & Bolts (Japan, Asia) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Banjo-Kazooie%20-%20Nuts%20%26%20Bolts%20%28Japan%2C%20Asia%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%29.zip",
+		"size": "5929760067",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/17faa600670ae46a32ff83f76e83806a.png"
+	},
+	{
+		"name": "Battleship (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battleship%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6567487524",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f23388d8e7daefa12272893ef68038cf.png"
+	},
+	{
+		"name": "Bigs, The (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bigs%2C%20The%20%28USA%29.zip",
+		"size": "5442196796",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/407207ae5c306f175ca280146155b08b.jpg"
+	},
+	{
+		"name": "BioShock (Korea) (En,Ko).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/BioShock%20%28Korea%29%20%28En%2CKo%29.zip",
+		"size": "7073716997",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/01c050dbc3b37794507091493d6adac4.jpg"
+	},
+	{
+		"name": "Backyard Football '10 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Backyard%20Football%20%2710%20%28USA%29.zip",
+		"size": "7161483516",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/008d380d73539997306abc4a54cc9ece.jpg"
+	},
+	{
+		"name": "Biohazard - Revival Selection (Japan, Asia) (Biohazard 4).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Biohazard%20-%20Revival%20Selection%20%28Japan%2C%20Asia%29%20%28Biohazard%204%29.zip",
+		"size": "7313799713",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9474b676e28bd6b372081d0902d48de4.jpg"
+	},
+	{
+		"name": "Baja - Edge of Control (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Baja%20-%20Edge%20of%20Control%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7280381581",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e82a4902b36c761dfeeab331676abdde.jpg"
+	},
+	{
+		"name": "Battlefield - Bad Company 2 (USA, Asia) (En,Fr) (Limited Edition).zip",
+		"region": "USA, Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlefield%20-%20Bad%20Company%202%20%28USA%2C%20Asia%29%20%28En%2CFr%29%20%28Limited%20Edition%29.zip",
+		"size": "7059676362",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d0d486f06c0b0cc28c3cf51bb0df648a.jpg"
+	},
+	{
+		"name": "Battlestations - Pacific (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Battlestations%20-%20Pacific%20%28USA%2C%20Europe%29.zip",
+		"size": "7237042217",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/92b2b4996fbc9d29e1436a916e1be6dc.jpg"
+	},
+	{
+		"name": "Beijing 2008 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Beijing%202008%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6990168828",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5f3e38d694b845e92a1307311157b51.jpg"
+	},
+	{
+		"name": "Ben 10 - Ultimate Alien - Cosmic Destruction (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Ben%2010%20-%20Ultimate%20Alien%20-%20Cosmic%20Destruction%20%28USA%2C%20Europe%29.zip",
+		"size": "5426529652",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d85626011c06e9cf0a41beaf4102e1fd.jpg"
+	},
+	{
+		"name": "Big League Sports (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Big%20League%20Sports%20%28USA%2C%20Europe%29.zip",
+		"size": "7372144884",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/517236827b6ed6253e5c1e3d3f4428c1.jpg"
+	},
+	{
+		"name": "Bigs, The (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Bigs%2C%20The%20%28USA%29%20%28Demo%29.zip",
+		"size": "7162448545",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/407207ae5c306f175ca280146155b08b.jpg"
+	},
+	{
+		"name": "Biohazard - Revival Selection (Japan, Asia) (Biohazard - Code - Veronica - Kanzenban).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part1/Biohazard%20-%20Revival%20Selection%20%28Japan%2C%20Asia%29%20%28Biohazard%20-%20Code%20-%20Veronica%20-%20Kanzenban%29.zip",
+		"size": "6807288310",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9474b676e28bd6b372081d0902d48de4.jpg"
+	}
+]

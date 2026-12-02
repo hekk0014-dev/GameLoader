@@ -1,0 +1,660 @@
+[
+	{
+		"name": "G.I. Joe - The Rise of Cobra (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/G.I.%20Joe%20-%20The%20Rise%20of%20Cobra%20%28Europe%29.zip",
+		"size": "7153710330",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/11d6dee4a4cf8d1e6c34618995c401c1.jpg"
+	},
+	{
+		"name": "G.I. Joe - The Rise of Cobra (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/G.I.%20Joe%20-%20The%20Rise%20of%20Cobra%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7185597005",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/11d6dee4a4cf8d1e6c34618995c401c1.jpg"
+	},
+	{
+		"name": "Game Party - In Motion (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Game%20Party%20-%20In%20Motion%20%28USA%2C%20Europe%29.zip",
+		"size": "6255687717",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f04626b20ff99e84d045fa283f0ef060.jpg"
+	},
+	{
+		"name": "Game of Thrones (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Game%20of%20Thrones%20%28USA%29.zip",
+		"size": "7174809832",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7fd5d52a1f7b1e76ab21a69b9c88ff7d.jpg"
+	},
+	{
+		"name": "Gears of War (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%20%28Japan%29.zip",
+		"size": "6994859197",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/def3135d5a2340a672eaa0528ff2a119.jpg"
+	},
+	{
+		"name": "Gears of War - Judgment (Europe) (En,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%20-%20Judgment%20%28Europe%29%20%28En%2CEs%2CIt%29.zip",
+		"size": "8320115203",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ef3b52995150c322bac19cd7853da15.jpg"
+	},
+	{
+		"name": "Gears of War - Judgment (Europe) (En,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%20-%20Judgment%20%28Europe%29%20%28En%2CRu%29.zip",
+		"size": "8330163142",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ef3b52995150c322bac19cd7853da15.jpg"
+	},
+	{
+		"name": "Gears of War - Judgment (Germany) (En,Fr,De).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%20-%20Judgment%20%28Germany%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "8320198312",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ef3b52995150c322bac19cd7853da15.jpg"
+	},
+	{
+		"name": "Gears of War - Judgment (Japan) (En,Ja,Pt).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%20-%20Judgment%20%28Japan%29%20%28En%2CJa%2CPt%29.zip",
+		"size": "8320563065",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ef3b52995150c322bac19cd7853da15.jpg"
+	},
+	{
+		"name": "Gears of War - Judgment (USA, Europe) (En,Fr,Es,Nl,No,Da,Fi,Zh,Ko,Pl,Ru,Cs).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%20-%20Judgment%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%2CNl%2CNo%2CDa%2CFi%2CZh%2CKo%2CPl%2CRu%2CCs%29.zip",
+		"size": "8287880497",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ef3b52995150c322bac19cd7853da15.jpg"
+	},
+	{
+		"name": "Gears of War 2 (Europe) (En,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%202%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29.zip",
+		"size": "7192380249",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/537be42935b21c04fac5d9913777f7ee.jpg"
+	},
+	{
+		"name": "Gears of War 2 (Europe, Australia) (En,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu) (Rev 1).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%202%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29%20%28Rev%201%29.zip",
+		"size": "7192725569",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/537be42935b21c04fac5d9913777f7ee.jpg"
+	},
+	{
+		"name": "Gears of War 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%202%20%28Japan%29.zip",
+		"size": "7324700720",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/537be42935b21c04fac5d9913777f7ee.jpg"
+	},
+	{
+		"name": "Gears of War 2 (USA) (En,Fr,De,Es,It,Zh,Ko,Pl,Ru,Cs,Hu).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%202%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29.zip",
+		"size": "7192777000",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/537be42935b21c04fac5d9913777f7ee.jpg"
+	},
+	{
+		"name": "Gears of War 3 (Germany) (En,De).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%203%20%28Germany%29%20%28En%2CDe%29.zip",
+		"size": "8407701045",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b8feb3cce1b12e57ed29dba92abb169a.jpg"
+	},
+	{
+		"name": "Gears of War 3 (Italy) (En,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%203%20%28Italy%29%20%28En%2CIt%29.zip",
+		"size": "8407615657",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b8feb3cce1b12e57ed29dba92abb169a.jpg"
+	},
+	{
+		"name": "Gears of War 3 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%203%20%28Japan%29.zip",
+		"size": "8407305608",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b8feb3cce1b12e57ed29dba92abb169a.jpg"
+	},
+	{
+		"name": "Gears of War 3 (Spain) (En,Es).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%203%20%28Spain%29%20%28En%2CEs%29.zip",
+		"size": "8407335409",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b8feb3cce1b12e57ed29dba92abb169a.jpg"
+	},
+	{
+		"name": "Gears of War 3 (UK).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%203%20%28UK%29.zip",
+		"size": "8420395832",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b8feb3cce1b12e57ed29dba92abb169a.jpg"
+	},
+	{
+		"name": "Geesen Love. Plus Pengo! (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Geesen%20Love.%20Plus%20Pengo%21%20%28Japan%29.zip",
+		"size": "7373712672",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4f03e34e7335501fbccfe41d48db1398.jpg"
+	},
+	{
+		"name": "Generator Rex - Agent of Providence (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Generator%20Rex%20-%20Agent%20of%20Providence%20%28USA%29.zip",
+		"size": "7118538104",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a82679ba2c999c664dae44f6f78f5b9b.jpg"
+	},
+	{
+		"name": "Get Fit with Mel B - See the Difference (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Get%20Fit%20with%20Mel%20B%20-%20See%20the%20Difference%20%28Europe%29.zip",
+		"size": "7246449126",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e0514f98fd065c2bdcc0f4a7abdccd01.jpg"
+	},
+	{
+		"name": "Godfather II, The (Europe) (En,Nl,Pl,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Godfather%20II%2C%20The%20%28Europe%29%20%28En%2CNl%2CPl%2CRu%29.zip",
+		"size": "6394884037",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e14c488d0d9e69d5b4e8314a1c69596a.jpg"
+	},
+	{
+		"name": "Godfather II, The (Europe) (Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Godfather%20II%2C%20The%20%28Europe%29%20%28Es%2CIt%29.zip",
+		"size": "6413224654",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e14c488d0d9e69d5b4e8314a1c69596a.jpg"
+	},
+	{
+		"name": "Godfather II, The (USA) (En,Fr).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Godfather%20II%2C%20The%20%28USA%29%20%28En%2CFr%29.zip",
+		"size": "6389035107",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e14c488d0d9e69d5b4e8314a1c69596a.jpg"
+	},
+	{
+		"name": "Godfather, The (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Godfather%2C%20The%20%28Europe%29.zip",
+		"size": "6970735759",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4117b927c510516edc14da73bb02840a.jpg"
+	},
+	{
+		"name": "Golden Compass, The (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Golden%20Compass%2C%20The%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "4905958824",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/84a03aad0bc9d839a1c49343d453dd3d.jpg"
+	},
+	{
+		"name": "Golden Compass, The (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Golden%20Compass%2C%20The%20%28USA%29.zip",
+		"size": "5036966215",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/84a03aad0bc9d839a1c49343d453dd3d.jpg"
+	},
+	{
+		"name": "Grand Theft Auto - Episodes from Liberty City (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20-%20Episodes%20from%20Liberty%20City%20%28Japan%29.zip",
+		"size": "6890297028",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4a9ad9efd062c8172bbaa1b6288a4ac4.jpg"
+	},
+	{
+		"name": "Grand Theft Auto IV (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20IV%20%28Japan%29.zip",
+		"size": "6813038025",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a32bc8141e168ff20fdfe3f0fbc72155.jpg"
+	},
+	{
+		"name": "Grand Theft Auto IV (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20IV%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6806103314",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a32bc8141e168ff20fdfe3f0fbc72155.jpg"
+	},
+	{
+		"name": "Grand Theft Auto V (Japan) (Disc 1) (Install).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20V%20%28Japan%29%20%28Disc%201%29%20%28Install%29.zip",
+		"size": "8618836766",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/af0a25e27510f77d97634a6bbe653b13.jpg"
+	},
+	{
+		"name": "Grand Theft Auto V (Japan) (Disc 2) (Play).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20V%20%28Japan%29%20%28Disc%202%29%20%28Play%29.zip",
+		"size": "7755681361",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/af0a25e27510f77d97634a6bbe653b13.jpg"
+	},
+	{
+		"name": "Grand Theft Auto V (World) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru) (Disc 1) (Install).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20V%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CKo%2CPl%2CRu%29%20%28Disc%201%29%20%28Install%29.zip",
+		"size": "8618866664",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/af0a25e27510f77d97634a6bbe653b13.jpg"
+	},
+	{
+		"name": "Grand Theft Auto V (World) (En,Fr,De,Es,It,Pt,Zh,Ko,Pl,Ru) (Disc 2) (Play).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20V%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CZh%2CKo%2CPl%2CRu%29%20%28Disc%202%29%20%28Play%29.zip",
+		"size": "7749685638",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/af0a25e27510f77d97634a6bbe653b13.jpg"
+	},
+	{
+		"name": "Gray Matter (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gray%20Matter%20%28Europe%29.zip",
+		"size": "7273625869",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5edc987d7d6b3bb2ca34eba15995814d.jpg"
+	},
+	{
+		"name": "Grease Dance (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grease%20Dance%20%28Europe%29.zip",
+		"size": "7116616489",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/73e0274466e847f95bc35b9f293ccb58.jpg"
+	},
+	{
+		"name": "Green Day - Rock Band (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Green%20Day%20-%20Rock%20Band%20%28USA%2C%20Europe%29.zip",
+		"size": "7107062004",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bd9efadd28b620ae65445f890e4beb88.jpg"
+	},
+	{
+		"name": "Green Lantern - Rise of the Manhunters (USA) (En,Fr,Es,Pt).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Green%20Lantern%20-%20Rise%20of%20the%20Manhunters%20%28USA%29%20%28En%2CFr%2CEs%2CPt%29.zip",
+		"size": "7325179834",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/98212c93f586477f2b2c0dd12d5bcd65.jpg"
+	},
+	{
+		"name": "Greg Hastings Paintball 2 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Greg%20Hastings%20Paintball%202%20%28Europe%29.zip",
+		"size": "6890607137",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c2102420f6ba8b51cef0508dc162e9d.jpg"
+	},
+	{
+		"name": "Greg Hastings Paintball 2 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Greg%20Hastings%20Paintball%202%20%28USA%29.zip",
+		"size": "6910366015",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1c2102420f6ba8b51cef0508dc162e9d.jpg"
+	},
+	{
+		"name": "Grid (USA) (En,Fr,De,Es,It) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grid%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Demo%29.zip",
+		"size": "7176993105",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7b4f4e1f410a49cddb0d906ff0565796.jpg"
+	},
+	{
+		"name": "Grid (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grid%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6409690275",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7b4f4e1f410a49cddb0d906ff0565796.jpg"
+	},
+	{
+		"name": "Grid 2 (Europe) (Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grid%202%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29.zip",
+		"size": "8504095305",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1fe4e21310595785d4ead1574e0ed69d.jpg"
+	},
+	{
+		"name": "Grid 2 (USA, Europe) (En,Fr,Es,Pt).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grid%202%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%2CPt%29.zip",
+		"size": "8519735154",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1fe4e21310595785d4ead1574e0ed69d.jpg"
+	},
+	{
+		"name": "Guilty Gear 2 - Overture (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guilty%20Gear%202%20-%20Overture%20%28Europe%29.zip",
+		"size": "7242953427",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ff181be53552643a2dbfb510cd77222c.jpg"
+	},
+	{
+		"name": "Guilty Gear 2 - Overture (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guilty%20Gear%202%20-%20Overture%20%28USA%29.zip",
+		"size": "7177718348",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ff181be53552643a2dbfb510cd77222c.jpg"
+	},
+	{
+		"name": "Guitar Hero - Aerosmith (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20-%20Aerosmith%20%28USA%2C%20Europe%29.zip",
+		"size": "7249102840",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e51c047e9457c6aa9f649c8a98ede190.jpg"
+	},
+	{
+		"name": "Guitar Hero - Warriors of Rock (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20-%20Warriors%20of%20Rock%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7246080546",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/88d50c805cc1d6cd9e5de1698ac3f346.jpg"
+	},
+	{
+		"name": "Guitar Hero 5 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%205%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6891282658",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e1b4e41e240d59a9813dbc9e093780ac.jpg"
+	},
+	{
+		"name": "Guitar Hero II (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20II%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6910434600",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/419cda65103d3e7b2cf524cc2bc52373.jpg"
+	},
+	{
+		"name": "Guitar Hero II (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20II%20%28USA%29%20%28Demo%29.zip",
+		"size": "7036662465",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/419cda65103d3e7b2cf524cc2bc52373.jpg"
+	},
+	{
+		"name": "Guitar Hero II (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20II%20%28USA%29.zip",
+		"size": "6910434571",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/419cda65103d3e7b2cf524cc2bc52373.jpg"
+	},
+	{
+		"name": "Guitar Hero III - Legends of Rock (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20III%20-%20Legends%20of%20Rock%20%28USA%29%20%28Demo%29.zip",
+		"size": "7293852977",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/33a305f7ec25b5c6b54ef08f61e8d41d.jpg"
+	},
+	{
+		"name": "Guitar Hero World Tour (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20World%20Tour%20%28USA%29%20%28Demo%29.zip",
+		"size": "7223758271",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bb29149477ea033228148e2d1159a8b4.jpg"
+	},
+	{
+		"name": "Guitar Hero World Tour (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20World%20Tour%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6689370334",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bb29149477ea033228148e2d1159a8b4.jpg"
+	},
+	{
+		"name": "Gun (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gun%20%28Germany%29.zip",
+		"size": "7197454840",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1accc1c92278a9bc2bbc6a8002026b25.jpg"
+	},
+	{
+		"name": "Gun (USA) (En,Fr,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gun%20%28USA%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "7193348910",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1accc1c92278a9bc2bbc6a8002026b25.jpg"
+	},
+	{
+		"name": "Gundam Musou 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gundam%20Musou%202%20%28Japan%29.zip",
+		"size": "5732756088",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d32494177fab74b4df10227dd0d91372.jpg"
+	},
+	{
+		"name": "Gundam Musou 3 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gundam%20Musou%203%20%28Japan%29.zip",
+		"size": "6042957625",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d32494177fab74b4df10227dd0d91372.jpg"
+	},
+	{
+		"name": "Gundam Musou International (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gundam%20Musou%20International%20%28Japan%29.zip",
+		"size": "5880146578",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d32494177fab74b4df10227dd0d91372.jpg"
+	},
+	{
+		"name": "Gunstringer, The (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gunstringer%2C%20The%20%28USA%2C%20Europe%29.zip",
+		"size": "7335374461",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2fdb14543d27391b7bf018ae7fbe0137.jpg"
+	},
+	{
+		"name": "Gears of War (USA) (Bonus Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%20%28USA%29%20%28Bonus%20Disc%29.zip",
+		"size": "7267009127",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/def3135d5a2340a672eaa0528ff2a119.jpg"
+	},
+	{
+		"name": "Gears of War 2 (Japan) (Limited Edition Bonus Disc).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%202%20%28Japan%29%20%28Limited%20Edition%20Bonus%20Disc%29.zip",
+		"size": "7364803039",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/537be42935b21c04fac5d9913777f7ee.jpg"
+	},
+	{
+		"name": "Godfather, The (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Godfather%2C%20The%20%28Japan%29.zip",
+		"size": "6972151950",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4117b927c510516edc14da73bb02840a.jpg"
+	},
+	{
+		"name": "Gears of War 3 (World) (En,Fr,Pt,Zh,Ko,Pl,Ru,Cs,Hu).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%203%20%28World%29%20%28En%2CFr%2CPt%2CZh%2CKo%2CPl%2CRu%2CCs%2CHu%29.zip",
+		"size": "8391126522",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b8feb3cce1b12e57ed29dba92abb169a.jpg"
+	},
+	{
+		"name": "Ginga Force (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Ginga%20Force%20%28Japan%29.zip",
+		"size": "8655562925",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a8a1629aa1a3c6145948e996caada646.jpg"
+	},
+	{
+		"name": "Godfather II, The (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Godfather%20II%2C%20The%20%28Japan%29.zip",
+		"size": "5624052960",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e14c488d0d9e69d5b4e8314a1c69596a.jpg"
+	},
+	{
+		"name": "Grid (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grid%20%28Japan%29.zip",
+		"size": "6478363985",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7b4f4e1f410a49cddb0d906ff0565796.jpg"
+	},
+	{
+		"name": "Gal Gun (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gal%20Gun%20%28Japan%29.zip",
+		"size": "7011421818",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b4bf92336f68d2788f9af9216993b1af.jpg"
+	},
+	{
+		"name": "Golden Axe - Beast Rider (USA, Europe) (En,Fr,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Golden%20Axe%20-%20Beast%20Rider%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "6945194825",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5a85deb0b04be51616e5c8cf842251e0.jpg"
+	},
+	{
+		"name": "GoldenEye 007 - Reloaded (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/GoldenEye%20007%20-%20Reloaded%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "8022988580",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d2a3705b4550183211b94bf86b710bb5.jpg"
+	},
+	{
+		"name": "Green Lantern - Rise of the Manhunters (Europe) (En,Fr,De,Es,It,Nl).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Green%20Lantern%20-%20Rise%20of%20the%20Manhunters%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.zip",
+		"size": "7306642095",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/98212c93f586477f2b2c0dd12d5bcd65.jpg"
+	},
+	{
+		"name": "Grand Slam Tennis 2 (USA, Europe) (En,Fr).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Slam%20Tennis%202%20%28USA%2C%20Europe%29%20%28En%2CFr%29.zip",
+		"size": "7327703454",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b5e506b5c10f9b21ccb8721caa9f4266.jpg"
+	},
+	{
+		"name": "Grid Autosport (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grid%20Autosport%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29.zip",
+		"size": "8391519852",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4a95b93b7f7123615381bb0988f40419.jpg"
+	},
+	{
+		"name": "Gears of War 2 (USA, Europe) (Limited Edition Bonus Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%202%20%28USA%2C%20Europe%29%20%28Limited%20Edition%20Bonus%20Disc%29.zip",
+		"size": "7295046872",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/537be42935b21c04fac5d9913777f7ee.jpg"
+	},
+	{
+		"name": "Game Demos - Just for Fun! (World).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Game%20Demos%20-%20Just%20for%20Fun%21%20%28World%29.zip",
+		"size": "7084379351",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/364c3e2ebdfd0041545c6a5ebe068047.png"
+	},
+	{
+		"name": "Godfather, The (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Godfather%2C%20The%20%28USA%29.zip",
+		"size": "6972191884",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4117b927c510516edc14da73bb02840a.jpg"
+	},
+	{
+		"name": "Golden Axe - Beast Rider (USA) (Beta) (2008-07-11).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Golden%20Axe%20-%20Beast%20Rider%20%28USA%29%20%28Beta%29%20%282008-07-11%29.zip",
+		"size": "5952569239",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5a85deb0b04be51616e5c8cf842251e0.jpg"
+	},
+	{
+		"name": "Guitar Hero III - Legends of Rock (World) (En,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20III%20-%20Legends%20of%20Rock%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7253949808",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/33a305f7ec25b5c6b54ef08f61e8d41d.jpg"
+	},
+	{
+		"name": "Game Demos - Just for Fun! (World) (En,Ja,Fr,De,Es,It,Zh,Ko,Pl,Ru).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Game%20Demos%20-%20Just%20for%20Fun%21%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%2CPl%2CRu%29.zip",
+		"size": "7078952523",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/364c3e2ebdfd0041545c6a5ebe068047.png"
+	},
+	{
+		"name": "Grand Theft Auto - Episodes from Liberty City (World) (En,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20-%20Episodes%20from%20Liberty%20City%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6879723429",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4a9ad9efd062c8172bbaa1b6288a4ac4.jpg"
+	},
+	{
+		"name": "Grand Theft Auto IV (Australia) (En,Fr,De,Es,It).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20IV%20%28Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6806102642",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a32bc8141e168ff20fdfe3f0fbc72155.jpg"
+	},
+	{
+		"name": "Grand Theft Auto IV (Europe, Asia) (En,Fr,De,Es,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Grand%20Theft%20Auto%20IV%20%28Europe%2C%20Asia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6806106965",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a32bc8141e168ff20fdfe3f0fbc72155.jpg"
+	},
+	{
+		"name": "Game of Thrones (Europe) (En,Fr,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Game%20of%20Thrones%20%28Europe%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "7169338405",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7fd5d52a1f7b1e76ab21a69b9c88ff7d.jpg"
+	},
+	{
+		"name": "Game of Thrones - A Telltale Games Series (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Game%20of%20Thrones%20-%20A%20Telltale%20Games%20Series%20%28USA%2C%20Europe%29.zip",
+		"size": "7368575540",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f0a546375c2be84f83f3d1e3405ad9d2.png"
+	},
+	{
+		"name": "Game of Thrones (Europe) (En,De,Pl,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Game%20of%20Thrones%20%28Europe%29%20%28En%2CDe%2CPl%2CRu%29.zip",
+		"size": "7170642871",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7fd5d52a1f7b1e76ab21a69b9c88ff7d.jpg"
+	},
+	{
+		"name": "Guitar Hero Live (USA, Europe) (En,Fr,De,Es,It) (Disc 1) (Game Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20Live%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%201%29%20%28Game%20Disc%29.zip",
+		"size": "7872208751",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9fd9120176ef4c6e15191f212a18d306.jpg"
+	},
+	{
+		"name": "Guitar Hero Live (USA, Europe) (En,Fr,De,Es,It) (Disc 2) (Install Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20Live%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Disc%202%29%20%28Install%20Disc%29.zip",
+		"size": "8342558711",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9fd9120176ef4c6e15191f212a18d306.jpg"
+	},
+	{
+		"name": "Guitar Hero - Metallica (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20-%20Metallica%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6943181750",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a437f78550d8b2793e31977a6ddb058e.jpg"
+	},
+	{
+		"name": "Guitar Hero - Smash Hits (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20-%20Smash%20Hits%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7055391952",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1107f1d96c712e5211013fbc52ded57a.jpg"
+	},
+	{
+		"name": "Guitar Hero - Van Halen (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guitar%20Hero%20-%20Van%20Halen%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6932646153",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6d09a3aef65f55afec45db3bd7a81f19.jpg"
+	},
+	{
+		"name": "Gears of War (World) (En,Fr,De,Es,It,Zh,Ko).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Gears%20of%20War%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.zip",
+		"size": "6970998320",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/def3135d5a2340a672eaa0528ff2a119.jpg"
+	},
+	{
+		"name": "Guilty Gear 2 - Overture (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_g/Guilty%20Gear%202%20-%20Overture%20%28Japan%29.zip",
+		"size": "7208732696",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ff181be53552643a2dbfb510cd77222c.jpg"
+	}
+]

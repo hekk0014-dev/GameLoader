@@ -1,0 +1,583 @@
+[
+	{
+		"name": "Tales from the Borderlands (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tales%20from%20the%20Borderlands%20%28USA%29.zip",
+		"size": "7045003246",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a80632d4b61a618a06af232a2058cc6b.jpg"
+	},
+	{
+		"name": "Tales of Vesperia (Europe) (En,Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tales%20of%20Vesperia%20%28Europe%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "6718802191",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cbcc76eae7f0735999a9886b310e3a9a.png"
+	},
+	{
+		"name": "Tales of Vesperia (Japan, Korea).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tales%20of%20Vesperia%20%28Japan%2C%20Korea%29.zip",
+		"size": "6844779017",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cbcc76eae7f0735999a9886b310e3a9a.png"
+	},
+	{
+		"name": "Tales of Vesperia (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tales%20of%20Vesperia%20%28USA%29.zip",
+		"size": "6844593450",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cbcc76eae7f0735999a9886b310e3a9a.png"
+	},
+	{
+		"name": "Tayutama - Kiss on My Deity (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tayutama%20-%20Kiss%20on%20My%20Deity%20%28Japan%29.zip",
+		"size": "6709796812",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c622dff88d06fc07ecbfc8155cec279c.jpg"
+	},
+	{
+		"name": "Tekken 6 (Europe) (En,Ja,Fr,De,Es,It,Ko,Ru) (Rev 1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tekken%206%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%2CRu%29%20%28Rev%201%29.zip",
+		"size": "7311065464",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5ac473a513f5ab85e56d4f4efeb85379.jpg"
+	},
+	{
+		"name": "Tekken 6 (World) (En,Ja,Fr,De,Es,It,Ko,Ru).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tekken%206%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CKo%2CRu%29.zip",
+		"size": "7299940841",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5ac473a513f5ab85e56d4f4efeb85379.jpg"
+	},
+	{
+		"name": "Tekken Tag Tournament 2 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tekken%20Tag%20Tournament%202%20%28USA%2C%20Europe%29.zip",
+		"size": "8616450842",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/39c39eb6c34b4b3799fd38a0509dd76b.jpg"
+	},
+	{
+		"name": "Tenpo-you Demo Disc for Xbox 360 - February 2009 Issue (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tenpo-you%20Demo%20Disc%20for%20Xbox%20360%20-%20February%202009%20Issue%20%28Japan%29.zip",
+		"size": "7191035572",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ff550914958ec207d2b8ccdb1111a433.jpg"
+	},
+	{
+		"name": "Tenpo-you Demo Disc for Xbox 360 - July 2006 Issue (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tenpo-you%20Demo%20Disc%20for%20Xbox%20360%20-%20July%202006%20Issue%20%28Japan%29.zip",
+		"size": "6995904243",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ff550914958ec207d2b8ccdb1111a433.jpg"
+	},
+	{
+		"name": "Tenpo-you Demo Disc for Xbox 360 - May 2008 Issue (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tenpo-you%20Demo%20Disc%20for%20Xbox%20360%20-%20May%202008%20Issue%20%28Japan%29.zip",
+		"size": "6914911239",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ff550914958ec207d2b8ccdb1111a433.jpg"
+	},
+	{
+		"name": "Tenpo-you Demo Disc for Xbox 360 - September 2008 Issue (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tenpo-you%20Demo%20Disc%20for%20Xbox%20360%20-%20September%202008%20Issue%20%28Japan%29.zip",
+		"size": "6939711304",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ff550914958ec207d2b8ccdb1111a433.jpg"
+	},
+	{
+		"name": "Terminator Salvation (USA, Europe) (En,Fr,De,Es,It,Pt).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Terminator%20Salvation%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%29.zip",
+		"size": "6747543218",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5d31c1aa35f4dd6bbea65ee736689cb.jpg"
+	},
+	{
+		"name": "Terra-Media - Sombras de Mordor (Brazil) (En,Es,Pt) (Disco 1).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Terra-Media%20-%20Sombras%20de%20Mordor%20%28Brazil%29%20%28En%2CEs%2CPt%29%20%28Disco%201%29.zip",
+		"size": "8632362673",
+		"cover_url": ""
+	},
+	{
+		"name": "Terra-Media - Sombras de Mordor (Brazil) (En,Es,Pt) (Disco 2).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Terra-Media%20-%20Sombras%20de%20Mordor%20%28Brazil%29%20%28En%2CEs%2CPt%29%20%28Disco%202%29.zip",
+		"size": "8550573040",
+		"cover_url": ""
+	},
+	{
+		"name": "Test Drive Unlimited (Asia) (En,Zh,Ko).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Test%20Drive%20Unlimited%20%28Asia%29%20%28En%2CZh%2CKo%29.zip",
+		"size": "7273326659",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5b776b4aeed9a6abe4c8f6e26aa3b74f.jpg"
+	},
+	{
+		"name": "Test Drive Unlimited (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Test%20Drive%20Unlimited%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7273328216",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5b776b4aeed9a6abe4c8f6e26aa3b74f.jpg"
+	},
+	{
+		"name": "Test Drive Unlimited (Japan) (En,Ja).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Test%20Drive%20Unlimited%20%28Japan%29%20%28En%2CJa%29.zip",
+		"size": "7274399000",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5b776b4aeed9a6abe4c8f6e26aa3b74f.jpg"
+	},
+	{
+		"name": "Test Drive Unlimited (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Test%20Drive%20Unlimited%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7273327379",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5b776b4aeed9a6abe4c8f6e26aa3b74f.jpg"
+	},
+	{
+		"name": "Test Drive Unlimited 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Test%20Drive%20Unlimited%202%20%28Japan%29.zip",
+		"size": "7380849504",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3b00c10c0e21d16061a04930e94befea.jpg"
+	},
+	{
+		"name": "Testament of Sherlock Holmes, The (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Testament%20of%20Sherlock%20Holmes%2C%20The%20%28Europe%29.zip",
+		"size": "7984400796",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/96cc3ea2d9c0ef6b8d643e1296b983e4.jpg"
+	},
+	{
+		"name": "Testament of Sherlock Holmes, The (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Testament%20of%20Sherlock%20Holmes%2C%20The%20%28USA%29.zip",
+		"size": "7984401636",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/96cc3ea2d9c0ef6b8d643e1296b983e4.jpg"
+	},
+	{
+		"name": "Tetris - The Grand Master Ace (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tetris%20-%20The%20Grand%20Master%20Ace%20%28Japan%29.zip",
+		"size": "7276068028",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f7a97aa3f21a2a44a7637cf6ad21faae.jpg"
+	},
+	{
+		"name": "Thief (Europe) (En,De,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Thief%20%28Europe%29%20%28En%2CDe%2CIt%29.zip",
+		"size": "6742562193",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c3aa8c2610fef6e13105549c4a7e4baa.jpg"
+	},
+	{
+		"name": "Thief (USA, Europe) (En,Fr,Es).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Thief%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "6740840717",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c3aa8c2610fef6e13105549c4a7e4baa.jpg"
+	},
+	{
+		"name": "Thrillville - Off the Rails (Europe) (Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Thrillville%20-%20Off%20the%20Rails%20%28Europe%29%20%28Es%2CIt%29.zip",
+		"size": "7240343090",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b93ba1aecc2b04401cbf2c90167ffc10.jpg"
+	},
+	{
+		"name": "Thrillville - Off the Rails (Europe) (Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Thrillville%20-%20Off%20the%20Rails%20%28Europe%29%20%28Fr%2CDe%29.zip",
+		"size": "7240213365",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b93ba1aecc2b04401cbf2c90167ffc10.jpg"
+	},
+	{
+		"name": "Thrillville - Off the Rails (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Thrillville%20-%20Off%20the%20Rails%20%28USA%29.zip",
+		"size": "7268567394",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b93ba1aecc2b04401cbf2c90167ffc10.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 06 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2006%20%28Europe%29.zip",
+		"size": "7218294781",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e0ebe306f672b3156eb4b8700067c443.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 07 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2007%20%28Europe%29.zip",
+		"size": "7238449499",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2431b618046250eefa3bb8375038385f.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 07 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2007%20%28USA%29.zip",
+		"size": "7238449440",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2431b618046250eefa3bb8375038385f.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 08 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2008%20%28Europe%29.zip",
+		"size": "7210645138",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/82048394a4fec8b2f82cb19fad17d292.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 11 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2011%20%28USA%29.zip",
+		"size": "7251318783",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/59ac57576a96cb721a8e967956618a57.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 12 (Europe, Asia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2012%20%28Europe%2C%20Asia%29.zip",
+		"size": "7284346707",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c28ae63d68fd712719da087e523491ff.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 14 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2014%20%28Europe%29.zip",
+		"size": "7256393099",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1252f5ba3e60e1fe92fe822e2ffa5bb5.jpg"
+	},
+	{
+		"name": "TimeShift (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/TimeShift%20%28Germany%29.zip",
+		"size": "7245057206",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c2bddf053c4efc35f82eb16a22dd0de5.jpg"
+	},
+	{
+		"name": "Titanfall (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Titanfall%20%28Japan%29.zip",
+		"size": "7941905275",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0b2be0f13983cc5d1c282ea820f29415.jpg"
+	},
+	{
+		"name": "Titanfall (USA, Europe) (En,Ja,Fr,De,Es,It,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Titanfall%20%28USA%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CRu%29.zip",
+		"size": "7941899029",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0b2be0f13983cc5d1c282ea820f29415.jpg"
+	},
+	{
+		"name": "TMNT (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/TMNT%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6962322949",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c657e659734e1a9ffd83efaebc4dccc1.jpg"
+	},
+	{
+		"name": "TNA Impact! Total Nonstop Action Wrestling (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/TNA%20Impact%21%20Total%20Nonstop%20Action%20Wrestling%20%28USA%2C%20Europe%29.zip",
+		"size": "6575784453",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bc2dda5eaff3b63a9ec6a4182569494a.jpg"
+	},
+	{
+		"name": "Tom Clancy's EndWar (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20EndWar%20%28Japan%29.zip",
+		"size": "6985963080",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/550473c18fb7b4e9ed2f08cecabdbc15.jpg"
+	},
+	{
+		"name": "Tom Clancy's EndWar (World) (En,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20EndWar%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6986793679",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/550473c18fb7b4e9ed2f08cecabdbc15.jpg"
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon - Advanced Warfighter (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Ghost%20Recon%20-%20Advanced%20Warfighter%20%28Japan%29.zip",
+		"size": "6529972368",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3593b6d6a61c9307bb8177ae57e42c4a.jpg"
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon - Advanced Warfighter (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Ghost%20Recon%20-%20Advanced%20Warfighter%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6627471852",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3593b6d6a61c9307bb8177ae57e42c4a.jpg"
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon - Advanced Warfighter 2 (Europe) (Legacy Edition Bonus Disc).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Ghost%20Recon%20-%20Advanced%20Warfighter%202%20%28Europe%29%20%28Legacy%20Edition%20Bonus%20Disc%29.zip",
+		"size": "6856491814",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b249bc1736c7b63b1d5abad05dee73b2.jpg"
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon - Advanced Warfighter 2 (Europe, Australia) (Demo).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Ghost%20Recon%20-%20Advanced%20Warfighter%202%20%28Europe%2C%20Australia%29%20%28Demo%29.zip",
+		"size": "7186328218",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b249bc1736c7b63b1d5abad05dee73b2.jpg"
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon - Advanced Warfighter 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Ghost%20Recon%20-%20Advanced%20Warfighter%202%20%28Japan%29.zip",
+		"size": "6302063276",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b249bc1736c7b63b1d5abad05dee73b2.jpg"
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon - Advanced Warfighter 2 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Ghost%20Recon%20-%20Advanced%20Warfighter%202%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6289388241",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b249bc1736c7b63b1d5abad05dee73b2.jpg"
+	},
+	{
+		"name": "Tom Clancy's H.A.W.X (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20H.A.W.X%20%28Japan%29.zip",
+		"size": "6503703273",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0b7f82d5fa92e1e509b6ef635abf09bc.jpg"
+	},
+	{
+		"name": "Tom Clancy's H.A.W.X (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20H.A.W.X%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6470954314",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0b7f82d5fa92e1e509b6ef635abf09bc.jpg"
+	},
+	{
+		"name": "Tom Clancy's H.A.W.X. 2 (UK).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20H.A.W.X.%202%20%28UK%29.zip",
+		"size": "7139385838",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b1b3afcc6b90335bf0f03a6f94f9a342.jpg"
+	},
+	{
+		"name": "Tom Clancy's Rainbow Six - Vegas (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Rainbow%20Six%20-%20Vegas%20%28Japan%29.zip",
+		"size": "6277781713",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6385db535c50d5bfe89bee1e5dd7cedb.png"
+	},
+	{
+		"name": "Tom Clancy's Rainbow Six - Vegas (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Rainbow%20Six%20-%20Vegas%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6277445507",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6385db535c50d5bfe89bee1e5dd7cedb.png"
+	},
+	{
+		"name": "Tom Clancy's Rainbow Six - Vegas 2 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Rainbow%20Six%20-%20Vegas%202%20%28Germany%29.zip",
+		"size": "5897183478",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1bebc4f67cbeda086e5ac2d8d0eea72f.jpg"
+	},
+	{
+		"name": "Tom Clancy's Rainbow Six - Vegas 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Rainbow%20Six%20-%20Vegas%202%20%28Japan%29.zip",
+		"size": "5896603767",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1bebc4f67cbeda086e5ac2d8d0eea72f.jpg"
+	},
+	{
+		"name": "Tom Clancy's Rainbow Six - Vegas 2 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Rainbow%20Six%20-%20Vegas%202%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "5924217530",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1bebc4f67cbeda086e5ac2d8d0eea72f.jpg"
+	},
+	{
+		"name": "Tenchu Senran (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tenchu%20Senran%20%28Japan%29.zip",
+		"size": "5424088392",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0806d0c2ea73f27c3d5ee67d5e65664e.jpg"
+	},
+	{
+		"name": "Tengai Makyou - Ziria - Haruka naru Jipang (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tengai%20Makyou%20-%20Ziria%20-%20Haruka%20naru%20Jipang%20%28Japan%29.zip",
+		"size": "6204096390",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/35a67b379873df3507fa6189e31d57bf.jpg"
+	},
+	{
+		"name": "Tom Clancy's H.A.W.X. 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20H.A.W.X.%202%20%28Japan%29.zip",
+		"size": "7224928282",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b1b3afcc6b90335bf0f03a6f94f9a342.jpg"
+	},
+	{
+		"name": "Terminator Salvation (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Terminator%20Salvation%20%28Japan%29.zip",
+		"size": "6714952607",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a5d31c1aa35f4dd6bbea65ee736689cb.jpg"
+	},
+	{
+		"name": "Time Leap (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Time%20Leap%20%28Japan%29.zip",
+		"size": "7260548999",
+		"cover_url": ""
+	},
+	{
+		"name": "Tiger Woods PGA Tour 09 (World).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2009%20%28World%29.zip",
+		"size": "7225112132",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bebb75d3e9a480535b813ef2589c9cf6.jpg"
+	},
+	{
+		"name": "Tenchu Z (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tenchu%20Z%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "4913418220",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/db9d51709661c2a50a3f8f56117b994d.jpg"
+	},
+	{
+		"name": "Tetris Evolution (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tetris%20Evolution%20%28USA%2C%20Europe%29.zip",
+		"size": "7289897973",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/058db3a6c3757ceb11d38c356dfeb9a8.jpg"
+	},
+	{
+		"name": "Teenage Mutant Ninja Turtles - Mutants in Manhattan (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Teenage%20Mutant%20Ninja%20Turtles%20-%20Mutants%20in%20Manhattan%20%28USA%2C%20Europe%29.zip",
+		"size": "8245998416",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4167d392001bdfc40720b2c71be2d43d.jpg"
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon - Future Soldier (USA, Europe) (En,Fr,Es,Nl,Pt,Sv,No,Da).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Ghost%20Recon%20-%20Future%20Soldier%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%2CNl%2CPt%2CSv%2CNo%2CDa%29.zip",
+		"size": "8461978211",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b651d34250c1ed8cc010de42406eec68.jpg"
+	},
+	{
+		"name": "Terraria (USA, Canada) (En,Fr,De,Es,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Terraria%20%28USA%2C%20Canada%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7398197228",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9ef7f9b81c2532880cfe5cf53f0c906d.jpg"
+	},
+	{
+		"name": "TimeShift (USA, Europe) (En,Fr,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/TimeShift%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "7217628299",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c2bddf053c4efc35f82eb16a22dd0de5.jpg"
+	},
+	{
+		"name": "Thor - God of Thunder (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Thor%20-%20God%20of%20Thunder%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6965194805",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/851b53a3a78d03013ce9aa205f1ee092.jpg"
+	},
+	{
+		"name": "Test Drive - Ferrari Racing Legends (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Test%20Drive%20-%20Ferrari%20Racing%20Legends%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7356254908",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b801531c99bcf50b6975cf79dfe7e765.jpg"
+	},
+	{
+		"name": "Test Drive Unlimited 2 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Test%20Drive%20Unlimited%202%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7369060283",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3b00c10c0e21d16061a04930e94befea.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 13 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2013%20%28USA%2C%20Europe%29.zip",
+		"size": "7281924929",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/79fef71ac2f2f28794d116b89a0b3a67.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 06 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2006%20%28USA%29.zip",
+		"size": "7218070336",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e0ebe306f672b3156eb4b8700067c443.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 08 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2008%20%28USA%29.zip",
+		"size": "7210645446",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/82048394a4fec8b2f82cb19fad17d292.jpg"
+	},
+	{
+		"name": "Tom Clancy's Ghost Recon - Future Soldier (Europe, Asia) (En,Pl,Ru).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20Ghost%20Recon%20-%20Future%20Soldier%20%28Europe%2C%20Asia%29%20%28En%2CPl%2CRu%29.zip",
+		"size": "8489416560",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b651d34250c1ed8cc010de42406eec68.jpg"
+	},
+	{
+		"name": "Thief (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Thief%20%28Russia%29.zip",
+		"size": "6769060601",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c3aa8c2610fef6e13105549c4a7e4baa.jpg"
+	},
+	{
+		"name": "TimeShift (World) (Beta) (2007-09-12).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/TimeShift%20%28World%29%20%28Beta%29%20%282007-09-12%29.zip",
+		"size": "4601974923",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c2bddf053c4efc35f82eb16a22dd0de5.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 14 - Masters Historic Edition (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2014%20-%20Masters%20Historic%20Edition%20%28USA%29.zip",
+		"size": "7242672908",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1252f5ba3e60e1fe92fe822e2ffa5bb5.jpg"
+	},
+	{
+		"name": "Tohoku Daigaku Kawashima Ryuta Kyouju Kanshuu Shidou - Karada de Kotaeru Atarashii Noutore (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tohoku%20Daigaku%20Kawashima%20Ryuta%20Kyouju%20Kanshuu%20Shidou%20-%20Karada%20de%20Kotaeru%20Atarashii%20Noutore%20%28Japan%29.zip",
+		"size": "7058154257",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3199518a5e68a65715421118e825ca29.jpg"
+	},
+	{
+		"name": "Tom Clancy's H.A.W.X. 2 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20H.A.W.X.%202%20%28USA%2C%20Europe%29.zip",
+		"size": "7139386310",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b1b3afcc6b90335bf0f03a6f94f9a342.jpg"
+	},
+	{
+		"name": "Tom Clancy's EndWar (Poland) (Pl,Ru).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tom%20Clancy%27s%20EndWar%20%28Poland%29%20%28Pl%2CRu%29.zip",
+		"size": "7053381999",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/550473c18fb7b4e9ed2f08cecabdbc15.jpg"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 10 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2010%20%28USA%2C%20Europe%29.zip",
+		"size": "7284856141",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/364ea0738097afe1735a46bb1cb962e6.png"
+	},
+	{
+		"name": "Tiger Woods PGA Tour 13 (USA, Europe) (Masters Collector's Edition).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_t_part1/Tiger%20Woods%20PGA%20Tour%2013%20%28USA%2C%20Europe%29%20%28Masters%20Collector%27s%20Edition%29.zip",
+		"size": "7266271156",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/79fef71ac2f2f28794d116b89a0b3a67.jpg"
+	}
+]

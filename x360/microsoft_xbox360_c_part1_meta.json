@@ -1,0 +1,737 @@
+[
+	{
+		"name": "Cabela's Adventure Camp (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Adventure%20Camp%20%28USA%29.zip",
+		"size": "7217459315",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f959d804c619498007bf27de0a679e75.jpg"
+	},
+	{
+		"name": "Cabela's African Adventures (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20African%20Adventures%20%28USA%29.zip",
+		"size": "6418878979",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/791528a9f6c513646b37c0b566185e6e.jpg"
+	},
+	{
+		"name": "Cabela's African Safari (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20African%20Safari%20%28Europe%29.zip",
+		"size": "7197616703",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8196252c937c0fe9c08335d14b1d4bde.png"
+	},
+	{
+		"name": "Cabela's Alaskan Adventures (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Alaskan%20Adventures%20%28Europe%29.zip",
+		"size": "7220028783",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d8c786f7cba056fd6d8a90d3c0e922ca.png"
+	},
+	{
+		"name": "Cabela's Alaskan Adventures (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Alaskan%20Adventures%20%28USA%29.zip",
+		"size": "7220030265",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d8c786f7cba056fd6d8a90d3c0e922ca.png"
+	},
+	{
+		"name": "Cabela's Big Game Hunter - Hunting Party (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Big%20Game%20Hunter%20-%20Hunting%20Party%20%28USA%29.zip",
+		"size": "7057553542",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/547e8abaf07ab700950df4b6073a3744.jpg"
+	},
+	{
+		"name": "Cabela's Big Game Hunter - Pro Hunts (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Big%20Game%20Hunter%20-%20Pro%20Hunts%20%28USA%29.zip",
+		"size": "8401434951",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fdd06337b9bfbe3a5ba8775a753c5f11.jpg"
+	},
+	{
+		"name": "Cabela's Big Game Hunter 2012 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Big%20Game%20Hunter%202012%20%28Europe%29.zip",
+		"size": "7009477181",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0d3beb185590ab09edaf4230a399d7e8.jpg"
+	},
+	{
+		"name": "Cabela's Dangerous Adventures (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Dangerous%20Adventures%20%28Europe%29.zip",
+		"size": "7249108804",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/00d2edc32de4f2f5665fe938d5177601.jpg"
+	},
+	{
+		"name": "Cabela's Dangerous Hunts 2009 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Dangerous%20Hunts%202009%20%28USA%29.zip",
+		"size": "7249174463",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6825e5bf1b82ff4d009fff2778f9590.png"
+	},
+	{
+		"name": "Cabela's Dangerous Hunts 2011 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Dangerous%20Hunts%202011%20%28Europe%29.zip",
+		"size": "6862521904",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7588dc79e3d735d9a191942ed40c6b66.jpg"
+	},
+	{
+		"name": "Cabela's Dangerous Hunts 2011 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Dangerous%20Hunts%202011%20%28USA%29.zip",
+		"size": "6877989789",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7588dc79e3d735d9a191942ed40c6b66.jpg"
+	},
+	{
+		"name": "Cabela's North American Adventures (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20North%20American%20Adventures%20%28USA%29.zip",
+		"size": "6503418163",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/298c7d6091081d3ce1b4005cbd254fcd.png"
+	},
+	{
+		"name": "Cabela's Survival - Shadows of Katmai (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Survival%20-%20Shadows%20of%20Katmai%20%28USA%29.zip",
+		"size": "6524193951",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8b72ec50a87494454841730d0fbd1374.jpg"
+	},
+	{
+		"name": "Caladrius (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Caladrius%20%28Japan%29.zip",
+		"size": "7103564746",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/40ead786a8ec589d3d7b15a8552199ad.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (Germany) (Spieldisc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28Germany%29%20%28Spieldisc%29.zip",
+		"size": "8546208926",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (Italy) (Disco di Gioco).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28Italy%29%20%28Disco%20di%20Gioco%29.zip",
+		"size": "8546382091",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (Spain) (Disco de Juego).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28Spain%29%20%28Disco%20de%20Juego%29.zip",
+		"size": "8546360227",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (USA, Europe) (En,Fr,De,Es,It,Pl,Ru) (Game Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%2CRu%29%20%28Game%20Disc%29.zip",
+		"size": "8548930742",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20%28Germany%29.zip",
+		"size": "7139471660",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b9b065288cf8d4eba8b9ac1ad9c52aaf.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20%28Italy%29.zip",
+		"size": "7139815558",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b9b065288cf8d4eba8b9ac1ad9c52aaf.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops (Japan) (Fukikaeban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20%28Japan%29%20%28Fukikaeban%29.zip",
+		"size": "7138798997",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b9b065288cf8d4eba8b9ac1ad9c52aaf.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops (Japan) (Jimakuban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20%28Japan%29%20%28Jimakuban%29.zip",
+		"size": "7137000282",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b9b065288cf8d4eba8b9ac1ad9c52aaf.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20%28Spain%29.zip",
+		"size": "7139840482",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b9b065288cf8d4eba8b9ac1ad9c52aaf.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20%28USA%2C%20Europe%29.zip",
+		"size": "7136790785",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b9b065288cf8d4eba8b9ac1ad9c52aaf.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops II (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20II%20%28Germany%29.zip",
+		"size": "8543189166",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/853695e4fd475d6b482d94895c6b595d.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops II (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20II%20%28Italy%29.zip",
+		"size": "8545046234",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/853695e4fd475d6b482d94895c6b595d.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops II (Japan) (Jimakuban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20II%20%28Japan%29%20%28Jimakuban%29.zip",
+		"size": "8545108738",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/853695e4fd475d6b482d94895c6b595d.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops II (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20II%20%28Spain%29.zip",
+		"size": "8544413575",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/853695e4fd475d6b482d94895c6b595d.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops II (World).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20II%20%28World%29.zip",
+		"size": "8544712699",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/853695e4fd475d6b482d94895c6b595d.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops III (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20III%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29.zip",
+		"size": "8404445665",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e0765231b4143c415b48e74761a63b58.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Brazil) (Disco 1) (Disco do Jogo).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Brazil%29%20%28Disco%201%29%20%28Disco%20do%20Jogo%29.zip",
+		"size": "8568498304",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Germany) (Disc 1) (Spieldisc).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Germany%29%20%28Disc%201%29%20%28Spieldisc%29.zip",
+		"size": "8568076221",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Italy) (Disco 1) (Disco di Gioco).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Italy%29%20%28Disco%201%29%20%28Disco%20di%20Gioco%29.zip",
+		"size": "8567521267",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Japan) (Disc 1) (Game Disc) (Fukikaeban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Japan%29%20%28Disc%201%29%20%28Game%20Disc%29%20%28Fukikaeban%29.zip",
+		"size": "8567510104",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Russia) (Disc 1) (Igrovoj).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Russia%29%20%28Disc%201%29%20%28Igrovoj%29.zip",
+		"size": "8567624057",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Spain) (Disco 1) (Disco de Juego).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Spain%29%20%28Disco%201%29%20%28Disco%20de%20Juego%29.zip",
+		"size": "8568390922",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (USA, Europe) (Disc 1) (Game Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28USA%2C%20Europe%29%20%28Disc%201%29%20%28Game%20Disc%29.zip",
+		"size": "8567850323",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru) (Disc 2) (Install Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29%20%28Disc%202%29%20%28Install%20Disc%29.zip",
+		"size": "8381812143",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 2 (France) (Demo).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%202%20%28France%29%20%28Demo%29.zip",
+		"size": "7366981339",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cc96d0754de7d47e9a9a709eb2cd451f.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 2 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%202%20%28Germany%29.zip",
+		"size": "7315534207",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cc96d0754de7d47e9a9a709eb2cd451f.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 2 (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%202%20%28Italy%29.zip",
+		"size": "7315871797",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cc96d0754de7d47e9a9a709eb2cd451f.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%202%20%28Japan%29.zip",
+		"size": "7314888252",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cc96d0754de7d47e9a9a709eb2cd451f.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 2 (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%202%20%28Spain%29.zip",
+		"size": "7315816811",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cc96d0754de7d47e9a9a709eb2cd451f.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 2 (USA, Europe) (Demo).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%202%20%28USA%2C%20Europe%29%20%28Demo%29.zip",
+		"size": "7366968922",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cc96d0754de7d47e9a9a709eb2cd451f.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 2 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%202%20%28USA%2C%20Europe%29.zip",
+		"size": "7316193763",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cc96d0754de7d47e9a9a709eb2cd451f.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28Germany%29.zip",
+		"size": "8608600612",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28Italy%29.zip",
+		"size": "8608782152",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (Japan) (Fukikaeban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28Japan%29%20%28Fukikaeban%29.zip",
+		"size": "8608815625",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (Japan) (Jimakuban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28Japan%29%20%28Jimakuban%29.zip",
+		"size": "8608047857",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28Spain%29.zip",
+		"size": "8608653310",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28USA%2C%20Europe%29.zip",
+		"size": "8609165477",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty - World at War (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20World%20at%20War%20%28Germany%29.zip",
+		"size": "6632509478",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/74382b603df4a14cc8dc4ea375ddbc64.jpg"
+	},
+	{
+		"name": "Call of Duty - World at War (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20World%20at%20War%20%28Italy%29.zip",
+		"size": "6628503183",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/74382b603df4a14cc8dc4ea375ddbc64.jpg"
+	},
+	{
+		"name": "Call of Duty - World at War (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20World%20at%20War%20%28Spain%29.zip",
+		"size": "6629825463",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/74382b603df4a14cc8dc4ea375ddbc64.jpg"
+	},
+	{
+		"name": "Call of Duty - World at War (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20World%20at%20War%20%28USA%2C%20Europe%29.zip",
+		"size": "6754402230",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/74382b603df4a14cc8dc4ea375ddbc64.jpg"
+	},
+	{
+		"name": "Call of Duty 2 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%202%20%28Germany%29.zip",
+		"size": "7227895317",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a563489dff3761a5f856d56d8937c95.jpg"
+	},
+	{
+		"name": "Call of Duty 2 (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%202%20%28Italy%29.zip",
+		"size": "7228014970",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a563489dff3761a5f856d56d8937c95.jpg"
+	},
+	{
+		"name": "Call of Duty 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%202%20%28Japan%29.zip",
+		"size": "7225110649",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a563489dff3761a5f856d56d8937c95.jpg"
+	},
+	{
+		"name": "Call of Duty 2 (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%202%20%28Spain%29.zip",
+		"size": "7227761662",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a563489dff3761a5f856d56d8937c95.jpg"
+	},
+	{
+		"name": "Call of Duty 2 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%202%20%28USA%2C%20Europe%29.zip",
+		"size": "7222730128",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a563489dff3761a5f856d56d8937c95.jpg"
+	},
+	{
+		"name": "Call of Duty 3 (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%203%20%28Germany%29.zip",
+		"size": "5642350149",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ebb4cd828b62543f83b337e48b333eb8.jpg"
+	},
+	{
+		"name": "Call of Duty 3 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%203%20%28Japan%29.zip",
+		"size": "6238628803",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ebb4cd828b62543f83b337e48b333eb8.jpg"
+	},
+	{
+		"name": "Call of Duty 3 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%203%20%28USA%2C%20Europe%29.zip",
+		"size": "5638566027",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ebb4cd828b62543f83b337e48b333eb8.jpg"
+	},
+	{
+		"name": "Call of Duty 4 - Modern Warfare (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%204%20-%20Modern%20Warfare%20%28Germany%29.zip",
+		"size": "6835445848",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b3049ee4f30b41fa9f41d88a0068f65c.jpg"
+	},
+	{
+		"name": "Call of Duty 4 - Modern Warfare (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%204%20-%20Modern%20Warfare%20%28Italy%29.zip",
+		"size": "6835096957",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b3049ee4f30b41fa9f41d88a0068f65c.jpg"
+	},
+	{
+		"name": "Call of Duty 4 - Modern Warfare (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%204%20-%20Modern%20Warfare%20%28Japan%29.zip",
+		"size": "6835795219",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b3049ee4f30b41fa9f41d88a0068f65c.jpg"
+	},
+	{
+		"name": "Call of Duty 4 - Modern Warfare (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%204%20-%20Modern%20Warfare%20%28Spain%29.zip",
+		"size": "6835506490",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b3049ee4f30b41fa9f41d88a0068f65c.jpg"
+	},
+	{
+		"name": "Call of Duty 4 - Modern Warfare (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%204%20-%20Modern%20Warfare%20%28USA%2C%20Europe%29.zip",
+		"size": "6835556477",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b3049ee4f30b41fa9f41d88a0068f65c.jpg"
+	},
+	{
+		"name": "Call of Juarez - Bound in Blood (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Juarez%20-%20Bound%20in%20Blood%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7259528326",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1d16bd4b554d1acb1b8c8ac15f94f88b.jpg"
+	},
+	{
+		"name": "Call of Juarez (USA, Europe) (En,Fr,De,Es).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Juarez%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%29.zip",
+		"size": "7290151391",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/267f53115c4e2a9b6895c86d8d1c9e87.jpg"
+	},
+	{
+		"name": "Capcom Digital Collection (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Capcom%20Digital%20Collection%20%28USA%2C%20Europe%29.zip",
+		"size": "7138500784",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/777f6f8c7116d1583896771c50d24adb.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (Japan) (Game Disc).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28Japan%29%20%28Game%20Disc%29.zip",
+		"size": "8555392937",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (Japan) (Install Disc).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28Japan%29%20%28Install%20Disc%29.zip",
+		"size": "8603955675",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty 3 (Europe) (Fr,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%203%20%28Europe%29%20%28Fr%2CEs%2CIt%29.zip",
+		"size": "4902892226",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ebb4cd828b62543f83b337e48b333eb8.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (Brazil) (Disco do Jogo).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28Brazil%29%20%28Disco%20do%20Jogo%29.zip",
+		"size": "8546105387",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops (Poland).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20%28Poland%29.zip",
+		"size": "7136802945",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b9b065288cf8d4eba8b9ac1ad9c52aaf.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (France) (Disc 1) (Disque de Jeu).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28France%29%20%28Disc%201%29%20%28Disque%20de%20Jeu%29.zip",
+		"size": "8568135032",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Poland) (Disc 1) (Dysk Z Gra).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Poland%29%20%28Disc%201%29%20%28Dysk%20Z%20Gra%29.zip",
+		"size": "8567965230",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Captain America - Super Soldier (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Captain%20America%20-%20Super%20Soldier%20%28USA%2C%20Europe%29.zip",
+		"size": "7248845723",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/fc4fd9f41cc3195e434599dfbe6cbbd2.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops II (Japan) (Fukikaeban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20II%20%28Japan%29%20%28Fukikaeban%29.zip",
+		"size": "8545349242",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/853695e4fd475d6b482d94895c6b595d.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops III (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20III%20%28Japan%29.zip",
+		"size": "8501709557",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e0765231b4143c415b48e74761a63b58.jpg"
+	},
+	{
+		"name": "Call of Juarez - The Cartel (USA, Europe) (En,Fr,De,Es,It,Nl,Pl,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Juarez%20-%20The%20Cartel%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPl%2CRu%29.zip",
+		"size": "7214673148",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/90505b01728d89083db9e5b1804b52d4.jpg"
+	},
+	{
+		"name": "Carnival Games - Monkey See, Monkey Do (Taiwan) (En,Zh).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Carnival%20Games%20-%20Monkey%20See%2C%20Monkey%20Do%20%28Taiwan%29%20%28En%2CZh%29.zip",
+		"size": "7120891327",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/351b3c909e9db7f0f3a0bf7896e890d3.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (France) (Disque de Jeu).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28France%29%20%28Disque%20de%20Jeu%29.zip",
+		"size": "8547081955",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (France).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28France%29.zip",
+		"size": "8608838719",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty 2 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%202%20%28USA%29.zip",
+		"size": "7222624174",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a563489dff3761a5f856d56d8937c95.jpg"
+	},
+	{
+		"name": "Cabela's Big Game Hunter 2010 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Big%20Game%20Hunter%202010%20%28USA%29.zip",
+		"size": "6377003442",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a212ac25c7f7da52d24a061ace0cc9a0.jpg"
+	},
+	{
+		"name": "Cabela's African Safari (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20African%20Safari%20%28USA%29.zip",
+		"size": "7197345865",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8196252c937c0fe9c08335d14b1d4bde.png"
+	},
+	{
+		"name": "Cabela's Big Game Hunter 2012 (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Big%20Game%20Hunter%202012%20%28USA%29.zip",
+		"size": "7011833998",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0d3beb185590ab09edaf4230a399d7e8.jpg"
+	},
+	{
+		"name": "Cabela's Hunting Expeditions (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Hunting%20Expeditions%20%28USA%29.zip",
+		"size": "6541151190",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/58a809279e7bae2aaf1c87d11cbb3178.png"
+	},
+	{
+		"name": "Cabela's Outdoor Adventures (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Outdoor%20Adventures%20%28USA%29.zip",
+		"size": "7072501063",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/d54f4c4b0ac029414e85602ecf7ced00.png"
+	},
+	{
+		"name": "Cabela's Trophy Bucks (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Trophy%20Bucks%20%28USA%29.zip",
+		"size": "7264544354",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/54ddb89cd8deabf51d0553083d3b248e.jpg"
+	},
+	{
+		"name": "Cabela's Dangerous Hunts 2013 (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Cabela%27s%20Dangerous%20Hunts%202013%20%28USA%2C%20Europe%29.zip",
+		"size": "8221164164",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/00d2edc32de4f2f5665fe938d5177601.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (USA, Korea).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28USA%2C%20Korea%29.zip",
+		"size": "8609167173",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops II (Brazil).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20II%20%28Brazil%29.zip",
+		"size": "8544333871",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/853695e4fd475d6b482d94895c6b595d.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (Russia) (Igrovoj).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28Russia%29%20%28Igrovoj%29.zip",
+		"size": "8546471346",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20%28Russia%29.zip",
+		"size": "7141379400",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b9b065288cf8d4eba8b9ac1ad9c52aaf.jpg"
+	},
+	{
+		"name": "Call of Duty - Modern Warfare 3 (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Modern%20Warfare%203%20%28Russia%29.zip",
+		"size": "8608903409",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0966a2a1d72914b40a6c29a88b44e104.jpg"
+	},
+	{
+		"name": "Call of Duty - Black Ops II (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Black%20Ops%20II%20%28Russia%29.zip",
+		"size": "8544914752",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/853695e4fd475d6b482d94895c6b595d.jpg"
+	},
+	{
+		"name": "Call of Duty - World at War (Russia).zip",
+		"region": "Russia",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20World%20at%20War%20%28Russia%29.zip",
+		"size": "6628101588",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/74382b603df4a14cc8dc4ea375ddbc64.jpg"
+	},
+	{
+		"name": "Carnival Games - Monkey See, Monkey Do ~ Carnival Games in Action! (World) (En,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Carnival%20Games%20-%20Monkey%20See%2C%20Monkey%20Do%20~%20Carnival%20Games%20in%20Action%21%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7101120951",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/351b3c909e9db7f0f3a0bf7896e890d3.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Japan) (Disc 1) (Game Disc) (Jimakuban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Japan%29%20%28Disc%201%29%20%28Game%20Disc%29%20%28Jimakuban%29.zip",
+		"size": "8567967399",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Ghosts (Japan) (Disc 2) (Install Disc).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Ghosts%20%28Japan%29%20%28Disc%202%29%20%28Install%20Disc%29.zip",
+		"size": "8404565484",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6cc5d42c9ba86838374afe18cf9d821c.jpg"
+	},
+	{
+		"name": "Call of Duty - Advanced Warfare (USA, Europe) (En,Fr,De,Es,It,Pt,Pl,Ru) (Install Disc).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_c_part1/Call%20of%20Duty%20-%20Advanced%20Warfare%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPt%2CPl%2CRu%29%20%28Install%20Disc%29.zip",
+		"size": "8551288889",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b6fd07120f5b4368d91254d67ee43bb7.jpg"
+	}
+]

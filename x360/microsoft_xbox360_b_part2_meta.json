@@ -1,0 +1,688 @@
+[
+	{
+		"name": "Birds of Steel (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Birds%20of%20Steel%20%28Europe%29.zip",
+		"size": "8346118051",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1cac30e6b343a9b21dc7b219ac877380.jpg"
+	},
+	{
+		"name": "Birds of Steel (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Birds%20of%20Steel%20%28USA%29.zip",
+		"size": "8350273373",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/1cac30e6b343a9b21dc7b219ac877380.jpg"
+	},
+	{
+		"name": "Black College Football - The Xperience (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Black%20College%20Football%20-%20The%20Xperience%20%28USA%29.zip",
+		"size": "7215640837",
+		"cover_url": ""
+	},
+	{
+		"name": "Black Eyed Peas Experience, The (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Black%20Eyed%20Peas%20Experience%2C%20The%20%28USA%2C%20Europe%29.zip",
+		"size": "7130061994",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6da396ca7a211a2b7245002d896f0b6f.jpg"
+	},
+	{
+		"name": "BlackSite - Area 51 (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlackSite%20-%20Area%2051%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6702321496",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a3caf1161cf6e6126a533f8317756271.jpg"
+	},
+	{
+		"name": "Bladestorm - The Hundred Years' War (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bladestorm%20-%20The%20Hundred%20Years%27%20War%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6169358881",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/356a1482860c586cbc876f1096732733.jpg"
+	},
+	{
+		"name": "BlazBlue - Calamity Trigger (Europe) (En,Ja,Fr,De,Es,It,Zh,Ko).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlazBlue%20-%20Calamity%20Trigger%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%2CZh%2CKo%29.zip",
+		"size": "7369434518",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c3266c64171e9d9a811b688aefaafca2.jpg"
+	},
+	{
+		"name": "BlazBlue - Calamity Trigger (USA, Japan) (En,Ja,Zh,Ko).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlazBlue%20-%20Calamity%20Trigger%20%28USA%2C%20Japan%29%20%28En%2CJa%2CZh%2CKo%29.zip",
+		"size": "7360633134",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c3266c64171e9d9a811b688aefaafca2.jpg"
+	},
+	{
+		"name": "BlazBlue - Continuum Shift (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlazBlue%20-%20Continuum%20Shift%20%28Europe%29.zip",
+		"size": "7313628745",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/74fd35980a4856252e204aae989026f0.jpg"
+	},
+	{
+		"name": "BlazBlue - Continuum Shift (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlazBlue%20-%20Continuum%20Shift%20%28Japan%29.zip",
+		"size": "7357327409",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/74fd35980a4856252e204aae989026f0.jpg"
+	},
+	{
+		"name": "BlazBlue - Continuum Shift (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlazBlue%20-%20Continuum%20Shift%20%28USA%29.zip",
+		"size": "7351566239",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/74fd35980a4856252e204aae989026f0.jpg"
+	},
+	{
+		"name": "BlazBlue - Continuum Shift Extend (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlazBlue%20-%20Continuum%20Shift%20Extend%20%28Europe%29.zip",
+		"size": "7323138601",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/744a981e300806bc53b0346a98c8f28d.jpg"
+	},
+	{
+		"name": "BlazBlue - Continuum Shift Extend (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlazBlue%20-%20Continuum%20Shift%20Extend%20%28Japan%29.zip",
+		"size": "7316056788",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/744a981e300806bc53b0346a98c8f28d.jpg"
+	},
+	{
+		"name": "BlazBlue - Continuum Shift Extend (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/BlazBlue%20-%20Continuum%20Shift%20Extend%20%28USA%29.zip",
+		"size": "7323138984",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/744a981e300806bc53b0346a98c8f28d.jpg"
+	},
+	{
+		"name": "Blazing Angels - Squadrons of WWII (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blazing%20Angels%20-%20Squadrons%20of%20WWII%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6483414974",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/ca923c97a1ca2616a429d2e548f794c3.jpg"
+	},
+	{
+		"name": "Blazing Angels 2 - Secret Missions of WWII (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blazing%20Angels%202%20-%20Secret%20Missions%20of%20WWII%20%28USA%29.zip",
+		"size": "6103876910",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/62abb8d43023adcb2cfbf7ef1b5f26cd.jpg"
+	},
+	{
+		"name": "Blitz - The League (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blitz%20-%20The%20League%20%28USA%29.zip",
+		"size": "4195916475",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f181a46c5a0bc7d526aca544855d275d.jpg"
+	},
+	{
+		"name": "Blood Bowl (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blood%20Bowl%20%28Europe%29.zip",
+		"size": "7356734284",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7bbc0a5133d312bfd90623da1a0357ec.jpg"
+	},
+	{
+		"name": "Blood Bowl (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blood%20Bowl%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7337542713",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7bbc0a5133d312bfd90623da1a0357ec.jpg"
+	},
+	{
+		"name": "Blood Drive (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blood%20Drive%20%28USA%29.zip",
+		"size": "7355348721",
+		"cover_url": ""
+	},
+	{
+		"name": "Blue Dragon (Europe) (En,De,Es) (Disc 1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28Europe%29%20%28En%2CDe%2CEs%29%20%28Disc%201%29.zip",
+		"size": "7086680129",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blue Dragon (Europe) (En,De,Es) (Disc 2).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28Europe%29%20%28En%2CDe%2CEs%29%20%28Disc%202%29.zip",
+		"size": "7117760196",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blue Dragon (Europe) (En,De,Es) (Disc 3).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28Europe%29%20%28En%2CDe%2CEs%29%20%28Disc%203%29.zip",
+		"size": "7101889951",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blue Dragon (Europe) (En,Fr,It) (Disc 1).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28Europe%29%20%28En%2CFr%2CIt%29%20%28Disc%201%29.zip",
+		"size": "7086778266",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blue Dragon (Europe) (En,Fr,It) (Disc 2).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28Europe%29%20%28En%2CFr%2CIt%29%20%28Disc%202%29.zip",
+		"size": "7117008978",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blue Dragon (Europe) (En,Fr,It) (Disc 3).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28Europe%29%20%28En%2CFr%2CIt%29%20%28Disc%203%29.zip",
+		"size": "7099862516",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blue Dragon (USA, Europe) (En,Fr) (Disc 1).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28USA%2C%20Europe%29%20%28En%2CFr%29%20%28Disc%201%29.zip",
+		"size": "7088255473",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blue Dragon (USA, Europe) (En,Fr) (Disc 2).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28USA%2C%20Europe%29%20%28En%2CFr%29%20%28Disc%202%29.zip",
+		"size": "7122154016",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blue Dragon (USA, Europe) (En,Fr) (Disc 3).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blue%20Dragon%20%28USA%2C%20Europe%29%20%28En%2CFr%29%20%28Disc%203%29.zip",
+		"size": "7104400830",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/28e3bed162f123fc16f3084bbe61d98c.jpg"
+	},
+	{
+		"name": "Blur (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blur%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7099648053",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/30e920df8099c4feb835211451c3aa62.png"
+	},
+	{
+		"name": "Blur Racerz (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blur%20Racerz%20%28Japan%29.zip",
+		"size": "7100308052",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/30e920df8099c4feb835211451c3aa62.png"
+	},
+	{
+		"name": "Bodycount (USA, Europe) (En,Fr,De,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bodycount%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6938660744",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b1a9fc07da7cd1bc4050493afa159aee.jpg"
+	},
+	{
+		"name": "Borderlands - Add-On Doppelpack (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%20-%20Add-On%20Doppelpack%20%28Germany%29.zip",
+		"size": "7146785755",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e18f2157e946d2e640161f31f30364f3.jpg"
+	},
+	{
+		"name": "Borderlands - Double Game Add-On Pack (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%20-%20Double%20Game%20Add-On%20Pack%20%28USA%2C%20Europe%29.zip",
+		"size": "7147093243",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e18f2157e946d2e640161f31f30364f3.jpg"
+	},
+	{
+		"name": "Borderlands - Game of the Year Edition (USA) (Add-On Content Disc).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%20-%20Game%20of%20the%20Year%20Edition%20%28USA%29%20%28Add-On%20Content%20Disc%29.zip",
+		"size": "6819801034",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3bee85ac5d60c54d2a92f67e0814422f.jpg"
+	},
+	{
+		"name": "Borderlands (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%20%28Germany%29.zip",
+		"size": "6821229482",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e18f2157e946d2e640161f31f30364f3.jpg"
+	},
+	{
+		"name": "Borderlands (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%20%28Japan%29.zip",
+		"size": "6799833140",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e18f2157e946d2e640161f31f30364f3.jpg"
+	},
+	{
+		"name": "Borderlands 2 - Add-On Content Pack (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%202%20-%20Add-On%20Content%20Pack%20%28Europe%29.zip",
+		"size": "6996818581",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9dd3759c9ab81b8e84def142a991a412.jpg"
+	},
+	{
+		"name": "Borderlands 2 - Add-On Content Pack (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%202%20-%20Add-On%20Content%20Pack%20%28USA%29.zip",
+		"size": "6978120831",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9dd3759c9ab81b8e84def142a991a412.jpg"
+	},
+	{
+		"name": "Borderlands 2 - Game of the Year Edition (World) (Add-On Disc).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%202%20-%20Game%20of%20the%20Year%20Edition%20%28World%29%20%28Add-On%20Disc%29.zip",
+		"size": "6636466336",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/38b6844b6c3ca88d9bec73754cdcb3e6.jpg"
+	},
+	{
+		"name": "Borderlands 2 (World) (En,Ja,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%202%20%28World%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "8146773571",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9dd3759c9ab81b8e84def142a991a412.jpg"
+	},
+	{
+		"name": "Brave - A Warrior's Tale (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brave%20-%20A%20Warrior%27s%20Tale%20%28USA%29.zip",
+		"size": "6675485581",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4ff66daa9926a1c7c838243af1706760.jpg"
+	},
+	{
+		"name": "Brian Lara International Cricket 2007 (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brian%20Lara%20International%20Cricket%202007%20%28Europe%29.zip",
+		"size": "6503941111",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2b7344726223da55ea6f3f2eea3012d4.jpg"
+	},
+	{
+		"name": "Brink (Asia) (En,Fr,Es).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brink%20%28Asia%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7102699231",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f2a158f900b96eccfa8f6fa13c1ac08a.jpg"
+	},
+	{
+		"name": "Brink (Europe) (Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brink%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7102700356",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f2a158f900b96eccfa8f6fa13c1ac08a.jpg"
+	},
+	{
+		"name": "Brink (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brink%20%28USA%29.zip",
+		"size": "7102695987",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f2a158f900b96eccfa8f6fa13c1ac08a.jpg"
+	},
+	{
+		"name": "Brothers in Arms - Hell's Highway (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brothers%20in%20Arms%20-%20Hell%27s%20Highway%20%28Germany%29.zip",
+		"size": "6652607883",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/325f53e3727938dc321cafd8b8ce8dcb.jpg"
+	},
+	{
+		"name": "Brothers in Arms - Hell's Highway (USA, Europe) (En,Fr,Es,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brothers%20in%20Arms%20-%20Hell%27s%20Highway%20%28USA%2C%20Europe%29%20%28En%2CFr%2CEs%2CIt%29.zip",
+		"size": "6628849960",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/325f53e3727938dc321cafd8b8ce8dcb.jpg"
+	},
+	{
+		"name": "Brunswick Pro Bowling (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brunswick%20Pro%20Bowling%20%28Europe%29.zip",
+		"size": "7168356895",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/65d93d5b13a4bc059c9f316670a1acfe.jpg"
+	},
+	{
+		"name": "Brutal Legend (Europe) (En,De,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brutal%20Legend%20%28Europe%29%20%28En%2CDe%2CIt%29.zip",
+		"size": "7062854577",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/325ff4fd5d36bfc4a9cd47fc5be2ee48.jpg"
+	},
+	{
+		"name": "Brutal Legend (Europe) (En,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brutal%20Legend%20%28Europe%29%20%28En%2CEs%2CIt%29.zip",
+		"size": "7064044650",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/325ff4fd5d36bfc4a9cd47fc5be2ee48.jpg"
+	},
+	{
+		"name": "Brutal Legend (USA, Europe) (En,Fr,De,It).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brutal%20Legend%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CIt%29.zip",
+		"size": "7062087252",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/325ff4fd5d36bfc4a9cd47fc5be2ee48.jpg"
+	},
+	{
+		"name": "Bullet Soul - Infinite Burst (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bullet%20Soul%20-%20Infinite%20Burst%20%28Japan%29.zip",
+		"size": "6716702314",
+		"cover_url": ""
+	},
+	{
+		"name": "Bullet Soul (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bullet%20Soul%20%28Japan%29.zip",
+		"size": "6999539028",
+		"cover_url": ""
+	},
+	{
+		"name": "Bullet Witch (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bullet%20Witch%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "5594469668",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0f034de31a5346b60693e1c15df137f4.jpg"
+	},
+	{
+		"name": "Bullet Witch (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bullet%20Witch%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "5594462838",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0f034de31a5346b60693e1c15df137f4.jpg"
+	},
+	{
+		"name": "Bulletstorm (USA, Europe) (En,Fr,De,Es,It,Pl,Ru).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bulletstorm%20%28USA%2C%20Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%2CRu%29.zip",
+		"size": "7311393140",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8525d6d5e6d0b3c70790c9d45ec0f7d9.png"
+	},
+	{
+		"name": "Bully - Scholarship Edition (Asia) (En,Fr,De,Es,It).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bully%20-%20Scholarship%20Edition%20%28Asia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7093466669",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4b6291c280039eefb1bb0bb9c443e0bb.jpg"
+	},
+	{
+		"name": "Bully - Scholarship Edition (USA) (En,Fr,De,Es,It).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bully%20-%20Scholarship%20Edition%20%28USA%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7024903886",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4b6291c280039eefb1bb0bb9c443e0bb.jpg"
+	},
+	{
+		"name": "Bully (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bully%20%28Japan%29.zip",
+		"size": "7022256222",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4689e1fb96a1d00625120f62c1ffb4bd.jpg"
+	},
+	{
+		"name": "Bureau, The - XCOM Declassified (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bureau%2C%20The%20-%20XCOM%20Declassified%20%28Germany%29.zip",
+		"size": "7817155768",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a827ecd90ff2da8c74f80376fecb2c0b.jpg"
+	},
+	{
+		"name": "Burnout Paradise - The Ultimate Box (Japan, Europe) (En,Ja,Fr,De,Es,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Paradise%20-%20The%20Ultimate%20Box%20%28Japan%2C%20Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7232829229",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/cb7fd6d525a4c353bb4919f089e6e263.jpg"
+	},
+	{
+		"name": "Burnout Paradise (Asia).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Paradise%20%28Asia%29.zip",
+		"size": "7216756559",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/71d6cb0ed789b5e4364f303556dd0ca0.jpg"
+	},
+	{
+		"name": "Burnout Paradise (Europe) (Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Paradise%20%28Europe%29%20%28Fr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7210352209",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/71d6cb0ed789b5e4364f303556dd0ca0.jpg"
+	},
+	{
+		"name": "Burnout Paradise (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Paradise%20%28Europe%29.zip",
+		"size": "7216767237",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/71d6cb0ed789b5e4364f303556dd0ca0.jpg"
+	},
+	{
+		"name": "Burnout Paradise (Japan) (En,Ja).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Paradise%20%28Japan%29%20%28En%2CJa%29.zip",
+		"size": "7211564693",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/71d6cb0ed789b5e4364f303556dd0ca0.jpg"
+	},
+	{
+		"name": "Burnout Paradise (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Paradise%20%28USA%29.zip",
+		"size": "7216768260",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/71d6cb0ed789b5e4364f303556dd0ca0.jpg"
+	},
+	{
+		"name": "Burnout Revenge (Asia).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Revenge%20%28Asia%29.zip",
+		"size": "6939531095",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0066a9752d9cb8aaa8e517c703c5ad1f.png"
+	},
+	{
+		"name": "Burnout Revenge (Europe) (En,Es,Nl,Sv,Fi).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Revenge%20%28Europe%29%20%28En%2CEs%2CNl%2CSv%2CFi%29.zip",
+		"size": "6936933601",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0066a9752d9cb8aaa8e517c703c5ad1f.png"
+	},
+	{
+		"name": "Burnout Revenge (Europe) (Fr,De,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Revenge%20%28Europe%29%20%28Fr%2CDe%2CIt%29.zip",
+		"size": "6935936204",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0066a9752d9cb8aaa8e517c703c5ad1f.png"
+	},
+	{
+		"name": "Burnout Revenge (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Revenge%20%28Japan%29.zip",
+		"size": "6938579987",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0066a9752d9cb8aaa8e517c703c5ad1f.png"
+	},
+	{
+		"name": "Burnout Revenge (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Revenge%20%28USA%29.zip",
+		"size": "6939535233",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0066a9752d9cb8aaa8e517c703c5ad1f.png"
+	},
+	{
+		"name": "Bladestorm - Hyakunen Sensou (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bladestorm%20-%20Hyakunen%20Sensou%20%28Japan%29.zip",
+		"size": "6294278592",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f52f15018a1338b5dd265aa76ddaf516.jpg"
+	},
+	{
+		"name": "Burnout Revenge (Korea) (En,Zh,Ko).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Revenge%20%28Korea%29%20%28En%2CZh%2CKo%29.zip",
+		"size": "6905322823",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0066a9752d9cb8aaa8e517c703c5ad1f.png"
+	},
+	{
+		"name": "Blazing Angels 2 - Secret Missions of WWII (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blazing%20Angels%202%20-%20Secret%20Missions%20of%20WWII%20%28Japan%29.zip",
+		"size": "6085551100",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/62abb8d43023adcb2cfbf7ef1b5f26cd.jpg"
+	},
+	{
+		"name": "Bomberman Act-Zero (USA) (En,Ja).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bomberman%20Act-Zero%20%28USA%29%20%28En%2CJa%29.zip",
+		"size": "7190437707",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4885362f7369c91eac85b3689407343a.jpg"
+	},
+	{
+		"name": "Bomberman Act-Zero (Europe) (En,Ja,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bomberman%20Act-Zero%20%28Europe%29%20%28En%2CJa%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7130602529",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4885362f7369c91eac85b3689407343a.jpg"
+	},
+	{
+		"name": "Brunswick Pro Bowling (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brunswick%20Pro%20Bowling%20%28USA%29.zip",
+		"size": "7168255392",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/65d93d5b13a4bc059c9f316670a1acfe.jpg"
+	},
+	{
+		"name": "Bully - Scholarship Edition (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bully%20-%20Scholarship%20Edition%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "7024900537",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4b6291c280039eefb1bb0bb9c443e0bb.jpg"
+	},
+	{
+		"name": "Blackwater (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blackwater%20%28USA%2C%20Europe%29.zip",
+		"size": "7334728380",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/585e272bf2d6f9ac1ac03b6cd4470b4f.jpg"
+	},
+	{
+		"name": "Body and Brain Connection (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Body%20and%20Brain%20Connection%20%28USA%2C%20Europe%29.zip",
+		"size": "6761647426",
+		"cover_url": ""
+	},
+	{
+		"name": "Bladestorm - The Hundred Years' War (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bladestorm%20-%20The%20Hundred%20Years%27%20War%20%28USA%29.zip",
+		"size": "6169462138",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/356a1482860c586cbc876f1096732733.jpg"
+	},
+	{
+		"name": "Bureau, The - XCOM Declassified (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bureau%2C%20The%20-%20XCOM%20Declassified%20%28USA%2C%20Europe%29.zip",
+		"size": "7812193095",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a827ecd90ff2da8c74f80376fecb2c0b.jpg"
+	},
+	{
+		"name": "Borderlands - Add-On Installation Disc (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%20-%20Add-On%20Installation%20Disc%20%28USA%29.zip",
+		"size": "7894349453",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e18f2157e946d2e640161f31f30364f3.jpg"
+	},
+	{
+		"name": "Borderlands 2 - Add-On Installation Disc (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%202%20-%20Add-On%20Installation%20Disc%20%28USA%29.zip",
+		"size": "7792453325",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9dd3759c9ab81b8e84def142a991a412.jpg"
+	},
+	{
+		"name": "Borderlands - The Pre-Sequel! Add-On Installation Disc (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%20-%20The%20Pre-Sequel%21%20Add-On%20Installation%20Disc%20%28USA%29.zip",
+		"size": "8045352707",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e14cb0a1d3dd1c64ff909b79eaef7f68.jpg"
+	},
+	{
+		"name": "Bomberman Act-Zero (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bomberman%20Act-Zero%20%28Japan%29.zip",
+		"size": "7191408875",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4885362f7369c91eac85b3689407343a.jpg"
+	},
+	{
+		"name": "Bodycount (World) (En,Fr,De,Es,It) (Beta) (2011-07-09).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bodycount%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Beta%29%20%282011-07-09%29.zip",
+		"size": "5483180745",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b1a9fc07da7cd1bc4050493afa159aee.jpg"
+	},
+	{
+		"name": "Burnout Revenge (Europe) (Fr,De,It) (Beta) (2006-02-07).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Burnout%20Revenge%20%28Europe%29%20%28Fr%2CDe%2CIt%29%20%28Beta%29%20%282006-02-07%29.zip",
+		"size": "3660332981",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0066a9752d9cb8aaa8e517c703c5ad1f.png"
+	},
+	{
+		"name": "Borderlands (World) (En,Fr,De,Es,It).zip",
+		"region": "World",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Borderlands%20%28World%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "6824641650",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/e18f2157e946d2e640161f31f30364f3.jpg"
+	},
+	{
+		"name": "Brink (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brink%20%28Europe%2C%20Australia%29.zip",
+		"size": "7102702523",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f2a158f900b96eccfa8f6fa13c1ac08a.jpg"
+	},
+	{
+		"name": "Bloodbath (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bloodbath%20%28Europe%29.zip",
+		"size": "7397664551",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a81e2baa9902466873e4a8d8b2a6f8c9.jpg"
+	},
+	{
+		"name": "Brothers in Arms - Hell's Highway (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Brothers%20in%20Arms%20-%20Hell%27s%20Highway%20%28Japan%29.zip",
+		"size": "6676328732",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/325f53e3727938dc321cafd8b8ce8dcb.jpg"
+	},
+	{
+		"name": "Blades of Time (Europe) (En,Fr,De,Es,It,Ru).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blades%20of%20Time%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CRu%29.zip",
+		"size": "7256725407",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/785230e0cbadc11a6fbff0514e224863.jpg"
+	},
+	{
+		"name": "Blades of Time (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blades%20of%20Time%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "7270781580",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/785230e0cbadc11a6fbff0514e224863.jpg"
+	},
+	{
+		"name": "Blitz - The League II (USA, Europe).zip",
+		"region": "USA, Europe",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Blitz%20-%20The%20League%20II%20%28USA%2C%20Europe%29.zip",
+		"size": "7043716499",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2590fc906bb6ce3218bb37b8064e66c5.jpg"
+	},
+	{
+		"name": "Bulletstorm (Germany) (En,De).zip",
+		"region": "",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bulletstorm%20%28Germany%29%20%28En%2CDe%29.zip",
+		"size": "7335033113",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8525d6d5e6d0b3c70790c9d45ec0f7d9.png"
+	},
+	{
+		"name": "Bulletstorm (Japan) (En,Ja).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/microsoft_xbox360_b_part2/Bulletstorm%20%28Japan%29%20%28En%2CJa%29.zip",
+		"size": "7338535104",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8525d6d5e6d0b3c70790c9d45ec0f7d9.png"
+	}
+]
