@@ -1,0 +1,653 @@
+[
+	{
+		"name": "007 - Agent Under Fire (Korea).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Agent%20Under%20Fire%20%28Korea%29.zip",
+		"size": "1410225431",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6c034f1be5fb0991b6c47485d34e1212.png"
+	},
+	{
+		"name": "007 - Agent Under Fire (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Agent%20Under%20Fire%20%28USA%29.zip",
+		"size": "1410225637",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6c034f1be5fb0991b6c47485d34e1212.png"
+	},
+	{
+		"name": "007 - Everything or Nothing (Europe) (Demo).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Everything%20or%20Nothing%20%28Europe%29%20%28Demo%29.zip",
+		"size": "908236712",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f11220c36522b0ef428977cf57db089f.jpg"
+	},
+	{
+		"name": "007 - Everything or Nothing (Europe) (En,Es,It,Nl,Sv).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Everything%20or%20Nothing%20%28Europe%29%20%28En%2CEs%2CIt%2CNl%2CSv%29.zip",
+		"size": "2742875150",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f11220c36522b0ef428977cf57db089f.jpg"
+	},
+	{
+		"name": "007 - Everything or Nothing (Europe) (Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Everything%20or%20Nothing%20%28Europe%29%20%28Fr%2CDe%29.zip",
+		"size": "2769272907",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f11220c36522b0ef428977cf57db089f.jpg"
+	},
+	{
+		"name": "007 - Everything or Nothing (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Everything%20or%20Nothing%20%28Japan%29.zip",
+		"size": "3431771730",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f11220c36522b0ef428977cf57db089f.jpg"
+	},
+	{
+		"name": "007 - Everything or Nothing (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Everything%20or%20Nothing%20%28USA%29%20%28Demo%29.zip",
+		"size": "1331853687",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f11220c36522b0ef428977cf57db089f.jpg"
+	},
+	{
+		"name": "007 - Everything or Nothing (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Everything%20or%20Nothing%20%28USA%29.zip",
+		"size": "1991913877",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f11220c36522b0ef428977cf57db089f.jpg"
+	},
+	{
+		"name": "007 - From Russia with Love (Europe) (Demo).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20From%20Russia%20with%20Love%20%28Europe%29%20%28Demo%29.zip",
+		"size": "223560596",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a6cff0e496e1991a8bcf0ab04abe9db6.jpg"
+	},
+	{
+		"name": "007 - From Russia with Love (Europe) (En,Fr,De,Es,It,Nl,Sv).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20From%20Russia%20with%20Love%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CSv%29.zip",
+		"size": "2434754601",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a6cff0e496e1991a8bcf0ab04abe9db6.jpg"
+	},
+	{
+		"name": "007 - From Russia with Love (USA) (Demo).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20From%20Russia%20with%20Love%20%28USA%29%20%28Demo%29.zip",
+		"size": "179624321",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a6cff0e496e1991a8bcf0ab04abe9db6.jpg"
+	},
+	{
+		"name": "007 - From Russia with Love (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20From%20Russia%20with%20Love%20%28USA%29.zip",
+		"size": "2309752157",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a6cff0e496e1991a8bcf0ab04abe9db6.jpg"
+	},
+	{
+		"name": "007 - Nagusame no Houshuu (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Nagusame%20no%20Houshuu%20%28Japan%29.zip",
+		"size": "1256556474",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0f943e26562dac1c51bf373e1c237310.jpg"
+	},
+	{
+		"name": "007 - Nightfire (Europe) (De,Es).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Nightfire%20%28Europe%29%20%28De%2CEs%29.zip",
+		"size": "3372808409",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/29ec03bb2d04702c0e22fba276bf9a3e.jpg"
+	},
+	{
+		"name": "007 - Nightfire (Europe) (En,Fr,It,Nl,Sv).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Nightfire%20%28Europe%29%20%28En%2CFr%2CIt%2CNl%2CSv%29.zip",
+		"size": "3369292556",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/29ec03bb2d04702c0e22fba276bf9a3e.jpg"
+	},
+	{
+		"name": "007 - Nightfire (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Nightfire%20%28Japan%29.zip",
+		"size": "2092984933",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/29ec03bb2d04702c0e22fba276bf9a3e.jpg"
+	},
+	{
+		"name": "007 - Nightfire (Korea).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Nightfire%20%28Korea%29.zip",
+		"size": "1941639871",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/29ec03bb2d04702c0e22fba276bf9a3e.jpg"
+	},
+	{
+		"name": "007 - Nightfire (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Nightfire%20%28USA%29.zip",
+		"size": "1941639322",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/29ec03bb2d04702c0e22fba276bf9a3e.jpg"
+	},
+	{
+		"name": "007 - Quantum of Solace (Europe, Australia) (En,Fr,De,Es,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Quantum%20of%20Solace%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "2142804646",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0f943e26562dac1c51bf373e1c237310.jpg"
+	},
+	{
+		"name": "007 - Quantum of Solace (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Quantum%20of%20Solace%20%28USA%29.zip",
+		"size": "1415452462",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/0f943e26562dac1c51bf373e1c237310.jpg"
+	},
+	{
+		"name": "007 - Russia yori Ai o Komete (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Russia%20yori%20Ai%20o%20Komete%20%28Japan%29.zip",
+		"size": "1990716835",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a6cff0e496e1991a8bcf0ab04abe9db6.jpg"
+	},
+	{
+		"name": "0 Story (Japan) (Disc 1).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/0%20Story%20%28Japan%29%20%28Disc%201%29.zip",
+		"size": "3996601059",
+		"cover_url": ""
+	},
+	{
+		"name": "0 Story (Japan) (Disc 2).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/0%20Story%20%28Japan%29%20%28Disc%202%29.zip",
+		"size": "3925920666",
+		"cover_url": ""
+	},
+	{
+		"name": "0 Story (Japan) (Taikenban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/0%20Story%20%28Japan%29%20%28Taikenban%29.zip",
+		"size": "539101606",
+		"cover_url": ""
+	},
+	{
+		"name": "10.000 Bullets (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/10.000%20Bullets%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "1626845490",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8516ff72fd8dc3abc9f28b860dda8574.png"
+	},
+	{
+		"name": "10 Most Wanted (France) (En,Fr,De,Es,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/10%20Most%20Wanted%20%28France%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "3535825921",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bb8b6a42c19f59ede36662d0f7e38fae.jpg"
+	},
+	{
+		"name": "10 Pin - Champions Alley (Europe) (En,Fr,De,Es,It,Nl).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/10%20Pin%20-%20Champions%20Alley%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%29.zip",
+		"size": "72698121",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/541cfebe02b22303f90487015c7bc39d.png"
+	},
+	{
+		"name": "10th Anniversary Memorial Save Data (Japan) (Disc 2) (PlayStation 2 Taiou).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/10th%20Anniversary%20Memorial%20Save%20Data%20%28Japan%29%20%28Disc%202%29%20%28PlayStation%202%20Taiou%29.zip",
+		"size": "138909266",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/843599b18193f323e6203d71f4c7ce54.jpg"
+	},
+	{
+		"name": "120 Yen no Haru - 120 Yen Stories (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/120%20Yen%20no%20Haru%20-%20120%20Yen%20Stories%20%28Japan%29.zip",
+		"size": "974035531",
+		"cover_url": ""
+	},
+	{
+		"name": "12Riven - The Psi-Climinal of Integral (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/12Riven%20-%20The%20Psi-Climinal%20of%20Integral%20%28Japan%29.zip",
+		"size": "2356590866",
+		"cover_url": ""
+	},
+	{
+		"name": "187 - Ride or Die (Europe, Australia) (En,Fr,De,Es,It).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/187%20-%20Ride%20or%20Die%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "2370446550",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/eebd7630cb41a16ed343ba7140d6c242.jpg"
+	},
+	{
+		"name": "187 - Ride or Die (Europe) (Demo).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/187%20-%20Ride%20or%20Die%20%28Europe%29%20%28Demo%29.zip",
+		"size": "88116769",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/eebd7630cb41a16ed343ba7140d6c242.jpg"
+	},
+	{
+		"name": "187 - Ride or Die (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/187%20-%20Ride%20or%20Die%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "1186964127",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/eebd7630cb41a16ed343ba7140d6c242.jpg"
+	},
+	{
+		"name": "18 Wheeler - American Pro Trucker (Europe) (En,Fr,De,Es).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/18%20Wheeler%20-%20American%20Pro%20Trucker%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%29.zip",
+		"size": "296860101",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b7d973912f0ea020a6711091e859e3ef.jpg"
+	},
+	{
+		"name": "18 Wheeler - American Pro Trucker (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/18%20Wheeler%20-%20American%20Pro%20Trucker%20%28Japan%29.zip",
+		"size": "296509478",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b7d973912f0ea020a6711091e859e3ef.jpg"
+	},
+	{
+		"name": "18 Wheeler - American Pro Trucker (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/18%20Wheeler%20-%20American%20Pro%20Trucker%20%28USA%29.zip",
+		"size": "287569002",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b7d973912f0ea020a6711091e859e3ef.jpg"
+	},
+	{
+		"name": "1945 I & II (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/1945%20I%20%26%20II%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "88331626",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8a899d8116f1c4dc6c9227124ce4fe72.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (Europe) (En,Sv).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28Europe%29%20%28En%2CSv%29.zip",
+		"size": "2546116233",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (France).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28France%29.zip",
+		"size": "2392983659",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28Germany%29.zip",
+		"size": "2421549103",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (Greece).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28Greece%29.zip",
+		"size": "2395021764",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (Italy).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28Italy%29.zip",
+		"size": "2405620982",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28Japan%29.zip",
+		"size": "2918959476",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (Korea).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28Korea%29.zip",
+		"size": "2738201737",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (Spain).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28Spain%29.zip",
+		"size": "2440778422",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (USA) (En,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28USA%29%20%28En%2CEs%29.zip",
+		"size": "2873679104",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "2002 Natsu no Osusume Soft Otameshi Disc (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20Natsu%20no%20Osusume%20Soft%20Otameshi%20Disc%20%28Japan%29.zip",
+		"size": "1361360165",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/888419c3dc6cb11d3d79b63a6619c70e.jpg"
+	},
+	{
+		"name": "2003-nen Kaimaku - Ganbare Kyuukai-ou - Iwayuru Pro Yakyuu desu ne (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2003-nen%20Kaimaku%20-%20Ganbare%20Kyuukai-ou%20-%20Iwayuru%20Pro%20Yakyuu%20desu%20ne%20%28Japan%29.zip",
+		"size": "201423912",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/14682b5e0a47340242cc3edaa6678850.jpg"
+	},
+	{
+		"name": "21 Card Games (Europe, Australia).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/21%20Card%20Games%20%28Europe%2C%20Australia%29.zip",
+		"size": "47138078",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/2cdecebf4b2b8c5ce5bb1315ecec8062.jpg"
+	},
+	{
+		"name": "24 - The Game (Europe, Australia) (En,Fr,De,Es,It,Nl,Pl,Cs,Hu) (v1.00).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/24%20-%20The%20Game%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPl%2CCs%2CHu%29%20%28v1.00%29.zip",
+		"size": "4813572956",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a21b679eef9be3b2344537789192ae9b.jpg"
+	},
+	{
+		"name": "24 - The Game (Europe, Australia) (En,Fr,De,Es,It,Nl,Pl,Cs,Hu) (v2.00).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/24%20-%20The%20Game%20%28Europe%2C%20Australia%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPl%2CCs%2CHu%29%20%28v2.00%29.zip",
+		"size": "4811101606",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a21b679eef9be3b2344537789192ae9b.jpg"
+	},
+	{
+		"name": "24 - The Game (Europe) (En,Fr,De,Es,It,Nl,Pl,Cs,Hu) (Demo).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/24%20-%20The%20Game%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CNl%2CPl%2CCs%2CHu%29%20%28Demo%29.zip",
+		"size": "1102918617",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a21b679eef9be3b2344537789192ae9b.jpg"
+	},
+	{
+		"name": "24 - The Game (USA) (En,Fr,Es).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/24%20-%20The%20Game%20%28USA%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "3605530382",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a21b679eef9be3b2344537789192ae9b.jpg"
+	},
+	{
+		"name": "25 to Life (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/25%20to%20Life%20%28Europe%29.zip",
+		"size": "1654253566",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5291f995355ed4b4c3e3eeaa64a56ad4.jpg"
+	},
+	{
+		"name": "25 to Life (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/25%20to%20Life%20%28USA%29.zip",
+		"size": "1492562355",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5291f995355ed4b4c3e3eeaa64a56ad4.jpg"
+	},
+	{
+		"name": "3D Kakutou Tkool 2 (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/3D%20Kakutou%20Tkool%202%20%28Japan%29.zip",
+		"size": "389118307",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c22446051c4e0f9eb5585ad590a7f53f.jpg"
+	},
+	{
+		"name": "3D Mahjong + Janpai Tori (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/3D%20Mahjong%20%2B%20Janpai%20Tori%20%28Japan%29.zip",
+		"size": "6969137",
+		"cover_url": ""
+	},
+	{
+		"name": "3LDK - Shiawase ni Narou yo (Japan) (Shokai Genteiban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/3LDK%20-%20Shiawase%20ni%20Narou%20yo%20%28Japan%29%20%28Shokai%20Genteiban%29.zip",
+		"size": "1488600015",
+		"cover_url": ""
+	},
+	{
+		"name": "3LDK - Shiawase ni Narou yo (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/3LDK%20-%20Shiawase%20ni%20Narou%20yo%20%28Japan%29.zip",
+		"size": "1488599992",
+		"cover_url": ""
+	},
+	{
+		"name": "3-nen B-gumi Kinpachi Sensei - Densetsu no Kyoudan ni Tate! (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/3-nen%20B-gumi%20Kinpachi%20Sensei%20-%20Densetsu%20no%20Kyoudan%20ni%20Tate%21%20%28Japan%29.zip",
+		"size": "3568097681",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4bd1b6c2732ef750788e07cc3d4f98dd.jpg"
+	},
+	{
+		"name": "3-nen B-gumi Kinpachi Sensei - Densetsu no Kyoudan ni Tate! Kanzenban (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/3-nen%20B-gumi%20Kinpachi%20Sensei%20-%20Densetsu%20no%20Kyoudan%20ni%20Tate%21%20Kanzenban%20%28Japan%29.zip",
+		"size": "3608592649",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/4bd1b6c2732ef750788e07cc3d4f98dd.jpg"
+	},
+	{
+		"name": "4x4 Evo 2 (Europe) (En,Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/4x4%20Evo%202%20%28Europe%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "259153232",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/9173003064218a5f9e5a2504b53210ad.jpg"
+	},
+	{
+		"name": "4x4 Evo (Europe) (En,Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/4x4%20Evo%20%28Europe%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "439597806",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bc49a3f9f3753e806bf3f0de906d0924.jpg"
+	},
+	{
+		"name": "4x4 Evo (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/4x4%20Evo%20%28USA%29.zip",
+		"size": "431490497",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/bc49a3f9f3753e806bf3f0de906d0924.jpg"
+	},
+	{
+		"name": "50 Cent - Bulletproof (Australia).zip",
+		"region": "Australia",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/50%20Cent%20-%20Bulletproof%20%28Australia%29.zip",
+		"size": "5773462060",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3a6c6c7b6d0b35e256510ed99ce23d7e.jpg"
+	},
+	{
+		"name": "50 Cent - Bulletproof (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/50%20Cent%20-%20Bulletproof%20%28Europe%29.zip",
+		"size": "5781448462",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3a6c6c7b6d0b35e256510ed99ce23d7e.jpg"
+	},
+	{
+		"name": "50 Cent - Bulletproof (France).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/50%20Cent%20-%20Bulletproof%20%28France%29.zip",
+		"size": "5439042969",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3a6c6c7b6d0b35e256510ed99ce23d7e.jpg"
+	},
+	{
+		"name": "50 Cent - Bulletproof (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/50%20Cent%20-%20Bulletproof%20%28USA%29.zip",
+		"size": "5781464183",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/3a6c6c7b6d0b35e256510ed99ce23d7e.jpg"
+	},
+	{
+		"name": "7 Blades (Europe) (En,Fr,De).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20Blades%20%28Europe%29%20%28En%2CFr%2CDe%29.zip",
+		"size": "3619703640",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8758665d059f1ec68da605aa49a0b1ac.jpg"
+	},
+	{
+		"name": "7 Blades (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20Blades%20%28Japan%29.zip",
+		"size": "3879075379",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/8758665d059f1ec68da605aa49a0b1ac.jpg"
+	},
+	{
+		"name": "7 (Seven) - Molmorth no Kiheitai (Japan) (v1.20).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20%28Seven%29%20-%20Molmorth%20no%20Kiheitai%20%28Japan%29%20%28v1.20%29.zip",
+		"size": "1425338589",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/dbb7f0097fe15075a19396229957e7a7.jpg"
+	},
+	{
+		"name": "7 (Seven) - Molmorth no Kiheitai (Japan) (v2.00).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20%28Seven%29%20-%20Molmorth%20no%20Kiheitai%20%28Japan%29%20%28v2.00%29.zip",
+		"size": "1425338593",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/dbb7f0097fe15075a19396229957e7a7.jpg"
+	},
+	{
+		"name": "7 Sins (Europe) (Fr,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20Sins%20%28Europe%29%20%28Fr%2CEs%2CIt%29.zip",
+		"size": "350975741",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/016d1a9ec4760a10dedf95556c8f7a23.jpg"
+	},
+	{
+		"name": "7 Sins (Europe).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20Sins%20%28Europe%29.zip",
+		"size": "351028384",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/016d1a9ec4760a10dedf95556c8f7a23.jpg"
+	},
+	{
+		"name": "7 Sins (Germany).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20Sins%20%28Germany%29.zip",
+		"size": "351620759",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/016d1a9ec4760a10dedf95556c8f7a23.jpg"
+	},
+	{
+		"name": "7 Wonders of the Ancient World (Europe) (En,Fr,De,Es,It).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20Wonders%20of%20the%20Ancient%20World%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29.zip",
+		"size": "156626317",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b089b50538363b44b5c5ff6a79bc639e.jpg"
+	},
+	{
+		"name": "7 Wonders of the Ancient World (USA).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20Wonders%20of%20the%20Ancient%20World%20%28USA%29.zip",
+		"size": "94576742",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/b089b50538363b44b5c5ff6a79bc639e.jpg"
+	},
+	{
+		"name": "989 Sports (USA) (2003).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/989%20Sports%20%28USA%29%20%282003%29.zip",
+		"size": "634844825",
+		"cover_url": ""
+	},
+	{
+		"name": "989 Sports (USA) (2004).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/989%20Sports%20%28USA%29%20%282004%29.zip",
+		"size": "3002759668",
+		"cover_url": ""
+	},
+	{
+		"name": "_summer Double Sharp (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/_summer%20Double%20Sharp%20%28Japan%29.zip",
+		"size": "1923410995",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/55972f0bf0b7074d528a6d77d4b12adb.jpg"
+	},
+	{
+		"name": "007 - Agent Under Fire (Europe) (En,Fr,De,Es,Nl,Sv).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Agent%20Under%20Fire%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CNl%2CSv%29.zip",
+		"size": "3327054737",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6c034f1be5fb0991b6c47485d34e1212.png"
+	},
+	{
+		"name": "3 Title Special Disc - Saru! Get You! 2 & PoPoLoCrois - Hajimari no Bouken & Boku no Natsuyasumi 2 (Japan) (Taikenban).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/3%20Title%20Special%20Disc%20-%20Saru%21%20Get%20You%21%202%20%26%20PoPoLoCrois%20-%20Hajimari%20no%20Bouken%20%26%20Boku%20no%20Natsuyasumi%202%20%28Japan%29%20%28Taikenban%29.zip",
+		"size": "689584108",
+		"cover_url": ""
+	},
+	{
+		"name": "6-gatsu Hatsubai Title Promotion Disc - Aconcagua & Boku no Natsuyasumi & TVDJ (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/6-gatsu%20Hatsubai%20Title%20Promotion%20Disc%20-%20Aconcagua%20%26%20Boku%20no%20Natsuyasumi%20%26%20TVDJ%20%28Japan%29.zip",
+		"size": "652631759",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/c2308ea809a7c99ca670ac2d7d5112c1.jpg"
+	},
+	{
+		"name": "81diver (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/81diver%20%28Japan%29.zip",
+		"size": "34503298",
+		"cover_url": ""
+	},
+	{
+		"name": "2000-2001 Winter Lineup (Japan).zip",
+		"region": "Japan",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2000-2001%20Winter%20Lineup%20%28Japan%29.zip",
+		"size": "3920075023",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/7472a8fc6cf5c335656f114d209d9d59.jpg"
+	},
+	{
+		"name": "187 - Ride or Die (Korea) (En,Fr,Es).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/187%20-%20Ride%20or%20Die%20%28Korea%29%20%28En%2CFr%2CEs%29.zip",
+		"size": "1186963686",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/eebd7630cb41a16ed343ba7140d6c242.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (France) (Demo).zip",
+		"region": "",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28France%29%20%28Demo%29.zip",
+		"size": "468071066",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	},
+	{
+		"name": "007 - Everything or Nothing (Korea).zip",
+		"region": "Korea",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/007%20-%20Everything%20or%20Nothing%20%28Korea%29.zip",
+		"size": "1920312234",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/f11220c36522b0ef428977cf57db089f.jpg"
+	},
+	{
+		"name": "100 Bullets (USA) (Proto) (2004-06-30).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/100%20Bullets%20%28USA%29%20%28Proto%29%20%282004-06-30%29.zip",
+		"size": "873479986",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/6bc1d95e8ef9c9d6cbe4e0075d2a0110.jpg"
+	},
+	{
+		"name": "24 - The Game (Europe) (En,Fr,De,Es,It,Pl,Cs,Hu) (Beta) (2005-11-28).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/24%20-%20The%20Game%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%2CPl%2CCs%2CHu%29%20%28Beta%29%20%282005-11-28%29.zip",
+		"size": "1651420258",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/a21b679eef9be3b2344537789192ae9b.jpg"
+	},
+	{
+		"name": "25 to Life (USA) (Beta) (2005-05-26).zip",
+		"region": "USA",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/25%20to%20Life%20%28USA%29%20%28Beta%29%20%282005-05-26%29.zip",
+		"size": "737678597",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/5291f995355ed4b4c3e3eeaa64a56ad4.jpg"
+	},
+	{
+		"name": "7 Sins (Europe) (Beta) (2004-09-29).zip",
+		"region": "Europe",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/7%20Sins%20%28Europe%29%20%28Beta%29%20%282004-09-29%29.zip",
+		"size": "231093049",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/016d1a9ec4760a10dedf95556c8f7a23.jpg"
+	},
+	{
+		"name": "2002 FIFA World Cup (Asia).zip",
+		"region": "Asia",
+		"url": "https://archive.org/download/sony_playstation2_numberssymbols/2002%20FIFA%20World%20Cup%20%28Asia%29.zip",
+		"size": "2873790331",
+		"cover_url": "https://cdn2.steamgriddb.com/thumb/72cf4882aff86062eec477ec4de21cd9.jpg"
+	}
+]
